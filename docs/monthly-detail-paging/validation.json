@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-21",
+  "productionBaseline": "<private-development-baseline-32>",
+  "device": {
+    "avd": "CsvReadClean",
+    "serial": "emulator-5564",
+    "api": 37
+  },
+  "toolchain": {
+    "jdk": 17,
+    "gradle": "8.7",
+    "agp": "8.6.1",
+    "kotlin": "2.0.21"
+  },
+  "build": {
+    "command": "gradlew.bat test assembleDebug assembleDebugAndroidTest --offline --max-workers=1 --console=plain",
+    "optInProperty": "-PperformanceBaseline=true",
+    "debugUnitTestsPassed": 43,
+    "releaseUnitTestsPassed": 43,
+    "unitTestFailuresErrorsSkipped": 0,
+    "appSha256WithAndWithoutOptIn": "7c3412407dfc42c1a6e00228466be3a6b504d87025422bdad9a509805cbf3ddc",
+    "optInTestApkSha256": "9d93e35227e1e54ad2fdde3b9a0ac5d4943523a9e9c9e4ce2c84b37b4780dc51",
+    "defaultTestApkSha256": "446d36374c6de2b5362847f7120ab9e1561fc25e428848a71711108c73421517",
+    "testClassInAppDex": false,
+    "testClassInDefaultTestDex": false
+  },
+  "performance": {
+    "test": "com.yuanbao.ledger.MonthlyDetailPagingPerformanceTest#compareMonthlyDetail",
+    "pairedRounds": 6,
+    "samples": 12,
+    "warmupSamplesExcluded": 2,
+    "log": "performance.txt",
+    "results": "results.json"
+  },
+  "defaultInstrumentation": {
+    "passed": 10,
+    "tests": [
+      "com.yuanbao.ledger.LedgerNavigationUiTest#yearAndMonthReportsOpenLargeMonthTailAndIncomeComparison",
+      "com.yuanbao.ledger.MonthlyReportExportTest",
+      "com.yuanbao.ledger.CsvPagedExportTest"
+    ],
+    "log": "regression.txt"
+  }
+}

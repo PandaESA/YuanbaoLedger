@@ -1,0 +1,302 @@
+{
+  "date": "2026-11-15",
+  "base_commit": "<private-development-baseline-03>",
+  "unit": {
+    "testDebugUnitTest": {
+      "tests": 30,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "testReleaseUnitTest": {
+      "tests": 30,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "android": {
+    "tests": 50,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "process_death": {
+    "timestamp": "2026-11-15T06:42:45.330305+00:00",
+    "avd": "AndroidLedger_Visual_1114",
+    "serial": "emulator-5558",
+    "cases": [
+      {
+        "format": "csv",
+        "mode": "interrupted",
+        "pid_before": "20129",
+        "pid_after": "20601",
+        "provider_pid": "14220",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "source_sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d",
+        "source_bytes": 35,
+        "partial_bytes": 17,
+        "target": {
+          "id": "doc-049152cc-699f-4bf8-8afd-cb852717aadf",
+          "name": "个人-2026-11-15.csv",
+          "mode": "pause",
+          "uri": "content://com.yuanbao.ledger.test.export-documents/document/doc-049152cc-699f-4bf8-8afd-cb852717aadf",
+          "size": 35,
+          "exists": true,
+          "deleted": false,
+          "blocked": false,
+          "opens": 2,
+          "active": 0,
+          "releases": 2,
+          "writes": 2,
+          "sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d"
+        },
+        "snapshot_removed": true,
+        "feedback": "账单已导出",
+        "passed": true
+      },
+      {
+        "format": "csv",
+        "mode": "completed",
+        "pid_before": "20734",
+        "pid_after": "21194",
+        "provider_pid": "14220",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "source_sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d",
+        "source_bytes": 35,
+        "partial_bytes": 17,
+        "target": {
+          "id": "doc-a9fa700a-27d1-4fe9-bfaa-9b2fd84e6e84",
+          "name": "个人-2026-11-15.csv",
+          "mode": "pause",
+          "uri": "content://com.yuanbao.ledger.test.export-documents/document/doc-a9fa700a-27d1-4fe9-bfaa-9b2fd84e6e84",
+          "size": 35,
+          "exists": true,
+          "deleted": false,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 1,
+          "sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d"
+        },
+        "snapshot_removed": true,
+        "feedback": "账单已导出",
+        "passed": true
+      },
+      {
+        "format": "csv",
+        "mode": "failed",
+        "pid_before": "21323",
+        "pid_after": "21792",
+        "provider_pid": "14220",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "source_sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d",
+        "source_bytes": 35,
+        "partial_bytes": 17,
+        "target": {
+          "id": "doc-a9c1f919-dc19-4fed-84a5-38bde94f84e3",
+          "name": "个人-2026-11-15.csv",
+          "mode": "pause",
+          "uri": "content://com.yuanbao.ledger.test.export-documents/document/doc-a9c1f919-dc19-4fed-84a5-38bde94f84e3",
+          "size": 0,
+          "exists": false,
+          "deleted": true,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 1,
+          "sha256": ""
+        },
+        "snapshot_removed": true,
+        "feedback": "导出失败，请重试",
+        "passed": true
+      },
+      {
+        "format": "csv",
+        "mode": "missing",
+        "pid_before": "21918",
+        "pid_after": "22395",
+        "provider_pid": "14220",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "source_sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d",
+        "source_bytes": 35,
+        "partial_bytes": 17,
+        "target": {
+          "id": "doc-3a56fc75-a4bf-47f3-b177-d4b9147bd518",
+          "name": "个人-2026-11-15.csv",
+          "mode": "pause",
+          "uri": "content://com.yuanbao.ledger.test.export-documents/document/doc-3a56fc75-a4bf-47f3-b177-d4b9147bd518",
+          "size": 0,
+          "exists": false,
+          "deleted": true,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 1,
+          "sha256": ""
+        },
+        "snapshot_removed": true,
+        "feedback": "导出失败，请重试",
+        "passed": true
+      },
+      {
+        "format": "png",
+        "mode": "interrupted",
+        "pid_before": "22529",
+        "pid_after": "23047",
+        "provider_pid": "14220",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "source_sha256": "947e656e97172d9446e7aea70688dba4f3ab6001c0419ec0e5ad4d65ee918737",
+        "source_bytes": 201881,
+        "partial_bytes": 128,
+        "target": {
+          "id": "doc-35b76e89-890b-4db9-bc5b-ef3b0a84e7bd",
+          "name": "2026-11-月账单.png",
+          "mode": "pause",
+          "uri": "content://com.yuanbao.ledger.test.export-documents/document/doc-35b76e89-890b-4db9-bc5b-ef3b0a84e7bd",
+          "size": 201881,
+          "exists": true,
+          "deleted": false,
+          "blocked": false,
+          "opens": 2,
+          "active": 0,
+          "releases": 2,
+          "writes": 26,
+          "sha256": "947e656e97172d9446e7aea70688dba4f3ab6001c0419ec0e5ad4d65ee918737"
+        },
+        "snapshot_removed": true,
+        "feedback": "报告图片已保存",
+        "passed": true
+      },
+      {
+        "format": "png",
+        "mode": "completed",
+        "pid_before": "23191",
+        "pid_after": "23718",
+        "provider_pid": "14220",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "source_sha256": "947e656e97172d9446e7aea70688dba4f3ab6001c0419ec0e5ad4d65ee918737",
+        "source_bytes": 201881,
+        "partial_bytes": 128,
+        "target": {
+          "id": "doc-1f59ae23-796a-4495-a7cf-becd0a616895",
+          "name": "2026-11-月账单.png",
+          "mode": "pause",
+          "uri": "content://com.yuanbao.ledger.test.export-documents/document/doc-1f59ae23-796a-4495-a7cf-becd0a616895",
+          "size": 201881,
+          "exists": true,
+          "deleted": false,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 25,
+          "sha256": "947e656e97172d9446e7aea70688dba4f3ab6001c0419ec0e5ad4d65ee918737"
+        },
+        "snapshot_removed": true,
+        "feedback": "报告图片已保存",
+        "passed": true
+      },
+      {
+        "format": "png",
+        "mode": "failed",
+        "pid_before": "23850",
+        "pid_after": "24342",
+        "provider_pid": "14220",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "source_sha256": "947e656e97172d9446e7aea70688dba4f3ab6001c0419ec0e5ad4d65ee918737",
+        "source_bytes": 201881,
+        "partial_bytes": 128,
+        "target": {
+          "id": "doc-d9bc38f7-fae9-4aa3-b262-54f06bcda923",
+          "name": "2026-11-月账单.png",
+          "mode": "pause",
+          "uri": "content://com.yuanbao.ledger.test.export-documents/document/doc-d9bc38f7-fae9-4aa3-b262-54f06bcda923",
+          "size": 0,
+          "exists": false,
+          "deleted": true,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 1,
+          "sha256": ""
+        },
+        "snapshot_removed": true,
+        "feedback": "保存失败，请重试",
+        "passed": true
+      },
+      {
+        "format": "png",
+        "mode": "missing",
+        "pid_before": "24471",
+        "pid_after": "24990",
+        "provider_pid": "14220",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "source_sha256": "947e656e97172d9446e7aea70688dba4f3ab6001c0419ec0e5ad4d65ee918737",
+        "source_bytes": 201881,
+        "partial_bytes": 128,
+        "target": {
+          "id": "doc-b253f006-fdbd-42c7-9395-45918def893c",
+          "name": "2026-11-月账单.png",
+          "mode": "pause",
+          "uri": "content://com.yuanbao.ledger.test.export-documents/document/doc-b253f006-fdbd-42c7-9395-45918def893c",
+          "size": 0,
+          "exists": false,
+          "deleted": true,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 1,
+          "sha256": ""
+        },
+        "snapshot_removed": true,
+        "feedback": "保存失败，请重试",
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "production_apk": {
+    "sha256": "eefb602841a2a8468a9958390251ea0131cacebaec720024e7ddeaf204c00faa",
+    "bytes": 23035597,
+    "test_components_absent": true
+  },
+  "fixed_toolchain": {
+    "AGP": "8.6.1",
+    "Gradle": "8.7",
+    "Kotlin": "2.0.21",
+    "JDK_JVM": 17
+  },
+  "first_full_android_attempt": {
+    "tests": 50,
+    "failures": 2,
+    "reason": "CSV native tests assumed last saved root was Downloads and the entire snapshot cache was empty"
+  },
+  "native_csv_recheck": {
+    "tests": 2,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "cold_launch": {
+    "passed": true,
+    "pid": "31168",
+    "route": "首页明细列表",
+    "installed_packages": [
+      "package:com.yuanbao.ledger"
+    ]
+  }
+}

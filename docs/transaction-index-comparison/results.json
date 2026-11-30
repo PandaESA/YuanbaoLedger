@@ -1,0 +1,5113 @@
+{
+  "timestamp": "2026-11-19T01:23:55.741760+00:00",
+  "avd": "AndroidLedger_Visual_1114",
+  "serial": "emulator-5558",
+  "apkSha256": "f108c0f4ed162b422680c1ed0d24c3af40c88074f879b02ac984d2b8d2af359a",
+  "testApkSha256": "b46a5293a2a3c3a9dbbf1668384aec1afd16b6708c6e33afa87c415301d74497",
+  "api": 37,
+  "model": "sdk_gphone64_x86_64",
+  "buildType": "debug",
+  "batchSize": 200,
+  "createIndexSql": "CREATE INDEX index_transactions_ledgerId_occurredAt_createdAt ON transactions (ledgerId, occurredAt DESC, createdAt DESC)",
+  "pairs": [
+    {
+      "rows": 10000,
+      "otherLedgerRows": 2000,
+      "pair": 1,
+      "initialOrder": [
+        "current",
+        "candidate",
+        "additive"
+      ],
+      "sqliteVersion": "3.50.6",
+      "journalMode": "wal",
+      "sqliteSynchronous": "1",
+      "indexChanges": {
+        "candidate": {
+          "ms": 14.3429,
+          "walBytes": 296672
+        },
+        "additive": {
+          "ms": 13.2507,
+          "walBytes": 300792
+        }
+      },
+      "spaces": {
+        "current": {
+          "totalBytes": 3145728,
+          "usedPageBytes": 3145728,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        },
+        "candidate": {
+          "totalBytes": 3309568,
+          "usedPageBytes": 3309568,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        },
+        "additive": {
+          "totalBytes": 3428352,
+          "usedPageBytes": 3428352,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        }
+      },
+      "queryPlans": {
+        "current": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        },
+        "candidate": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING COVERING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)"
+          ]
+        },
+        "additive": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING COVERING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)"
+          ]
+        }
+      },
+      "samples": [
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 157.3279
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 134.359
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 126.2208
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 126.1397
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 102.3512
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 110.479
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 94.0857
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 118.2752
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 101.1241
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 105.3497
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 98.7883
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 144.2923
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 13.6876
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 11.4859
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 12.0648
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 12.2029
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 10.9247
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 13.6083
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 11.8851
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 13.9551
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 14.6562
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 15.0229
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 16.3353
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 11.4323
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 69.5907
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 70.4682
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 73.7237
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 76.1996
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 69.1247
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 71.9456
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 82.846
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 60.5864
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 57.6644
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 51.8799
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 55.975
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 66.7756
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 11.3518
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 21.9992
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 10.4826
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 22.2635
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 10.9462
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 9.9111
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 10.0889
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 12.1645
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 20.4462
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 12.0825
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 27.6186
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 11.3273
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 15.7767
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 8.2152
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 7.931
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 8.209
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 11.0423
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 16.5795
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 8.3513
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 17.1777
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 8.6953
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 15.7982
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 8.1274
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 7.7426
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 16.7275
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 17.5905
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 14.4194
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 16.5389
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 30.5957
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 15.2582
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 24.1852
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 18.759
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 13.6117
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 16.6773
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 18.0062
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 13.4682
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 15.9778
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 17.9298
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 13.9413
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 26.8687
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 17.774
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 13.9813
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 21.4271
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 18.0944
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 13.2187
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 16.0725
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 16.9784
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 13.0449
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 15.5116
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 20.6446
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 14.4418
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 16.0046
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 16.9869
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 18.6583
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 15.4886
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 18.8298
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 14.1762
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 18.6487
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 16.8608
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 14.4618
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 15.7902
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 19.934
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 14.2446
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 19.0114
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 18.8614
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 13.3074
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 16.297
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 15.9102
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 13.3765
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 16.007
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 16.3798
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 14.85
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 15.8983
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 18.1659
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 13.0906
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 19.0127
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 16.8816
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 14.2308
+        }
+      ]
+    },
+    {
+      "rows": 10000,
+      "otherLedgerRows": 2000,
+      "pair": 2,
+      "initialOrder": [
+        "candidate",
+        "additive",
+        "current"
+      ],
+      "sqliteVersion": "3.50.6",
+      "journalMode": "wal",
+      "sqliteSynchronous": "1",
+      "indexChanges": {
+        "candidate": {
+          "ms": 13.6117,
+          "walBytes": 296672
+        },
+        "additive": {
+          "ms": 13.5397,
+          "walBytes": 300792
+        }
+      },
+      "spaces": {
+        "current": {
+          "totalBytes": 3158016,
+          "usedPageBytes": 3158016,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        },
+        "candidate": {
+          "totalBytes": 3321856,
+          "usedPageBytes": 3321856,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        },
+        "additive": {
+          "totalBytes": 3440640,
+          "usedPageBytes": 3440640,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        }
+      },
+      "queryPlans": {
+        "current": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        },
+        "candidate": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING COVERING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)"
+          ]
+        },
+        "additive": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING COVERING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)"
+          ]
+        }
+      },
+      "samples": [
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 96.8734
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 111.6636
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 112.2316
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 99.4332
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 131.0768
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 90.2426
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 122.4224
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 101.1228
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 104.6586
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 93.2367
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 104.9486
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 126.7687
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 13.6191
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 9.8857
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 10.7601
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 10.9613
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 11.8205
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 9.5191
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 12.0393
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 10.8438
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 18.4128
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 10.5035
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 9.885
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 12.1146
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 66.7712
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 59.608
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 56.4032
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 59.6225
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 56.8727
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 62.424
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 53.1769
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 55.9006
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 54.8202
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 55.4776
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 61.1403
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 57.5341
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 27.325
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 14.2584
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 14.4016
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 12.3095
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 12.0704
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 21.1171
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 11.7945
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 23.1458
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 14.4207
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 23.582
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 11.2267
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 10.8294
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 16.4468
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 21.5824
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 26.4507
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 8.8491
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 17.53
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 9.641
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 22.8431
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 9.8244
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 9.9414
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 10.0505
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 12.3182
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 24.1944
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 23.7367
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 49.484
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 25.2281
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 46.3631
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 32.9367
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 23.7515
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 20.5972
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 24.0512
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 13.5486
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 15.9326
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 18.6622
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 15.9406
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 28.1676
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 18.3297
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 17.4571
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 19.504
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 17.8449
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 14.4451
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 16.0296
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 16.7616
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 13.1163
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 17.0977
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 22.6421
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 14.9002
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 21.5727
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 18.1309
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 13.0105
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 16.0827
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 16.795
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 12.8074
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 15.7022
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 17.1358
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 13.1395
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 15.2995
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 16.6816
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 17.6371
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 19.209
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 18.854
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 13.528
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 17.3012
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 16.6519
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 13.6422
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 15.9873
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 20.2448
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 13.9443
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 15.8236
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 20.7971
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 13.4255
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 16.7109
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 16.4866
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 12.9336
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 15.9062
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 17.6425
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 14.0163
+        }
+      ]
+    },
+    {
+      "rows": 10000,
+      "otherLedgerRows": 2000,
+      "pair": 3,
+      "initialOrder": [
+        "additive",
+        "current",
+        "candidate"
+      ],
+      "sqliteVersion": "3.50.6",
+      "journalMode": "wal",
+      "sqliteSynchronous": "1",
+      "indexChanges": {
+        "additive": {
+          "ms": 12.4055,
+          "walBytes": 300792
+        },
+        "candidate": {
+          "ms": 14.2638,
+          "walBytes": 296672
+        }
+      },
+      "spaces": {
+        "current": {
+          "totalBytes": 3149824,
+          "usedPageBytes": 3149824,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        },
+        "candidate": {
+          "totalBytes": 3313664,
+          "usedPageBytes": 3313664,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        },
+        "additive": {
+          "totalBytes": 3432448,
+          "usedPageBytes": 3432448,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        }
+      },
+      "queryPlans": {
+        "current": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        },
+        "candidate": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING COVERING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)"
+          ]
+        },
+        "additive": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING COVERING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)"
+          ]
+        }
+      },
+      "samples": [
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 95.8909
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 113.1697
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 104.4383
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 103.0614
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 95.2325
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 94.8582
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 105.325
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 94.3463
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 121.687
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 99.6748
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 121.3462
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 97.7367
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 11.5515
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 11.5818
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 10.2072
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 13.2849
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 10.3624
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 8.8374
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 10.2245
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 9.3699
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 11.2222
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 12.0476
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 13.0406
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 12.0074
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 66.3877
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 58.5462
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 60.0945
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 59.2565
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 59.1313
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 57.9769
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 53.7618
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 68.2343
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 60.6089
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 62.7692
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 60.9266
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 61.6918
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 12.2467
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 13.0462
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 20.7721
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 12.9798
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 21.1404
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 13.704
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 28.0413
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 16.4399
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 12.2648
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 13.7764
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 13.2828
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 42.2243
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 11.2143
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 14.7942
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 10.4048
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 14.1447
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 6.9457
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 8.3787
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 7.4501
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 8.0773
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 14.3768
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 8.7255
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 14.0205
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 9.4457
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 16.286
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 26.0068
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 13.7575
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 15.5483
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 16.5318
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 13.4068
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 16.3108
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 25.8207
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 14.4547
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 28.034
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 17.8141
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 13.6851
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 17.0826
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 22.0694
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 15.3979
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 24.3148
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 26.1029
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 19.001
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 22.4597
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 37.8873
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 20.3749
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 18.7979
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 20.4217
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 13.7174
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 16.2386
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 17.8089
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 15.8818
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 19.9805
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 17.3077
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 14.1272
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 18.2822
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 16.754
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 14.0269
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 17.7787
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 16.8756
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 14.128
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 22.1612
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 18.2797
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 14.1492
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 16.9896
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 18.7915
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 15.1636
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 18.2211
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 23.6672
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 15.3897
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 19.8864
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 20.7499
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 13.6912
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 16.4976
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 17.9552
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 14.2365
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 15.8849
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 19.8452
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 14.1062
+        }
+      ]
+    },
+    {
+      "rows": 50000,
+      "otherLedgerRows": 10000,
+      "pair": 1,
+      "initialOrder": [
+        "current",
+        "candidate",
+        "additive"
+      ],
+      "sqliteVersion": "3.50.6",
+      "journalMode": "wal",
+      "sqliteSynchronous": "1",
+      "indexChanges": {
+        "candidate": {
+          "ms": 149.4554,
+          "walBytes": 1450272
+        },
+        "additive": {
+          "ms": 110.4376,
+          "walBytes": 1437912
+        }
+      },
+      "spaces": {
+        "current": {
+          "totalBytes": 16056320,
+          "usedPageBytes": 16056320,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        },
+        "candidate": {
+          "totalBytes": 16871424,
+          "usedPageBytes": 16871424,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        },
+        "additive": {
+          "totalBytes": 17465344,
+          "usedPageBytes": 17465344,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        }
+      },
+      "queryPlans": {
+        "current": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        },
+        "candidate": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING COVERING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)"
+          ]
+        },
+        "additive": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING COVERING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)"
+          ]
+        }
+      },
+      "samples": [
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 1879.1941
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 1219.8288
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 1449.5305
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 1271.6861
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 1345.6422
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 1875.5287
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 1285.9279
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 1718.8936
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 1100.7233
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 1772.5602
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 1087.9629
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 1127.8891
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 33.6055
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 24.2258
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 32.4798
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 26.2526
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 23.6254
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 30.2234
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 33.9995
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 30.8025
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 26.6779
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 43.5283
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 27.4288
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 23.7108
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 457.5211
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 422.7688
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 418.3509
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 422.082
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 423.0421
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 488.5548
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 416.3038
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 510.6844
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 433.5043
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 531.3531
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 422.8605
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 429.9303
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 40.6093
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 98.7402
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 39.3872
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 100.8455
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 37.2201
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 36.4323
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 38.6106
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 41.7177
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 105.5046
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 50.3222
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 109.9876
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 46.9817
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 47.9732
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 12.2763
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 11.2604
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 10.6669
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 11.3067
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 49.5633
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 10.921
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 45.6411
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 11.1481
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 44.5506
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 12.1929
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 11.2441
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 22.2862
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 22.4295
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 14.013
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 16.4535
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 25.5188
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 14.6758
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 16.7451
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 23.8422
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 15.5718
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 15.2296
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 23.9544
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 15.1232
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 14.654
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 22.8343
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 14.5941
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 15.5
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 19.9468
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 14.2236
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 14.8224
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 25.3083
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 14.1652
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 16.3226
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 15.7583
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 12.9913
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 15.7509
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 23.5603
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 13.8212
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 19.9651
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 16.6194
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 12.958
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 14.5148
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 21.5643
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 13.817
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 15.4461
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 23.1962
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 14.7157
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 15.6868
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 23.3018
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 15.1629
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 15.6078
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 24.3594
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 16.1129
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 16.2823
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 19.8159
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 14.1086
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 14.956
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 22.4228
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 14.5227
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 16.1079
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 15.3568
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 12.939
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 14.5475
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 21.3313
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 14.2084
+        }
+      ]
+    },
+    {
+      "rows": 50000,
+      "otherLedgerRows": 10000,
+      "pair": 2,
+      "initialOrder": [
+        "candidate",
+        "additive",
+        "current"
+      ],
+      "sqliteVersion": "3.50.6",
+      "journalMode": "wal",
+      "sqliteSynchronous": "1",
+      "indexChanges": {
+        "candidate": {
+          "ms": 72.1425,
+          "walBytes": 1450272
+        },
+        "additive": {
+          "ms": 78.9069,
+          "walBytes": 1437912
+        }
+      },
+      "spaces": {
+        "current": {
+          "totalBytes": 16056320,
+          "usedPageBytes": 16056320,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        },
+        "candidate": {
+          "totalBytes": 16871424,
+          "usedPageBytes": 16871424,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        },
+        "additive": {
+          "totalBytes": 17465344,
+          "usedPageBytes": 17465344,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        }
+      },
+      "queryPlans": {
+        "current": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        },
+        "candidate": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING COVERING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)"
+          ]
+        },
+        "additive": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING COVERING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)"
+          ]
+        }
+      },
+      "samples": [
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 980.113
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 1007.5951
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 1615.2868
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 998.3276
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 1637.0743
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 977.0242
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 1668.6735
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 1032.6232
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 1031.2808
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 1026.4111
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 1023.4844
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 1611.4318
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 25.0248
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 25.9813
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 46.2425
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 25.3029
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 36.7761
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 26.5888
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 31.1165
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 37.2675
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 24.2044
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 26.4291
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 32.5158
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 32.3203
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 461.8669
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 395.5074
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 511.9759
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 415.2427
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 491.436
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 420.7555
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 521.9061
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 407.293
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 410.7632
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 429.6306
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 424.7372
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 510.6897
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 103.78
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 37.8632
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 42.9934
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 36.5098
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 42.7459
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 100.2027
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 43.038
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 102.6685
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 40.1406
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 105.219
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 39.8469
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 35.7498
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 19.615
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 22.2741
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 133.0683
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 16.5395
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 123.6847
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 16.9945
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 44.6578
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 11.7032
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 10.4474
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 11.1552
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 14.5334
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 47.8739
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 16.3633
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 25.0649
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 14.1082
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 16.4603
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 25.0891
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 14.2582
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 34.3309
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 21.1086
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 13.0216
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 15.3081
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 21.6608
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 13.678
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 14.0695
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 19.8459
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 13.4526
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 14.7104
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 20.4499
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 13.086
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 15.2551
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 14.923
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 13.4126
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 14.3769
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 22.4844
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 13.5555
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 14.3489
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 20.9604
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 15.814
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 14.3826
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 21.0481
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 14.5122
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 13.862
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 20.922
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 14.3333
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 20.1694
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 16.8469
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 12.6414
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 14.6714
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 21.522
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 14.6924
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 15.2332
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 19.7406
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 14.2818
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 14.6047
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 20.8465
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 14.3347
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 15.4292
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 18.1835
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 13.1704
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 14.9137
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 20.1197
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 14.4083
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 15.7615
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 22.0517
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 14.7637
+        }
+      ]
+    },
+    {
+      "rows": 50000,
+      "otherLedgerRows": 10000,
+      "pair": 3,
+      "initialOrder": [
+        "additive",
+        "current",
+        "candidate"
+      ],
+      "sqliteVersion": "3.50.6",
+      "journalMode": "wal",
+      "sqliteSynchronous": "1",
+      "indexChanges": {
+        "additive": {
+          "ms": 73.1191,
+          "walBytes": 1437912
+        },
+        "candidate": {
+          "ms": 92.9451,
+          "walBytes": 1450272
+        }
+      },
+      "spaces": {
+        "current": {
+          "totalBytes": 16056320,
+          "usedPageBytes": 16056320,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        },
+        "candidate": {
+          "totalBytes": 16871424,
+          "usedPageBytes": 16871424,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        },
+        "additive": {
+          "totalBytes": 17465344,
+          "usedPageBytes": 17465344,
+          "freePageBytes": 0,
+          "pageSize": 4096
+        }
+      },
+      "queryPlans": {
+        "current": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY"
+          ]
+        },
+        "candidate": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING COVERING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)"
+          ]
+        },
+        "additive": {
+          "all": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "month": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "year": [
+            "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+            "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+          ],
+          "yearSummaries": [
+            "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ],
+          "dayCounts": [
+            "SEARCH transactions USING COVERING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)"
+          ]
+        }
+      },
+      "samples": [
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 1018.0873
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 1620.3078
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 1037.3773
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 1648.0744
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 1037.3321
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 1026.0754
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 1052.0156
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 1095.6848
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 1688.0396
+        },
+        {
+          "operation": "all",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 1000.2686
+        },
+        {
+          "operation": "all",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 1664.1284
+        },
+        {
+          "operation": "all",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 1042.6148
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 24.4191
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 35.5842
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 40.3599
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 34.9895
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 25.9479
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 33.8755
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 28.9818
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 23.6206
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 41.9071
+        },
+        {
+          "operation": "month",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 26.9985
+        },
+        {
+          "operation": "month",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 30.7473
+        },
+        {
+          "operation": "month",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 38.9101
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 408.6555
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 503.6006
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 418.6066
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 517.7853
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 437.6946
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 441.4611
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 427.1369
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 415.7454
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 495.4951
+        },
+        {
+          "operation": "year",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 420.203
+        },
+        {
+          "operation": "year",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 537.7024
+        },
+        {
+          "operation": "year",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 429.1787
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 43.1993
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 42.7505
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 108.4938
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 51.9578
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 121.1845
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 51.8814
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 113.3888
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 37.4742
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 42.3346
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 44.9732
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 51.3659
+        },
+        {
+          "operation": "yearSummaries",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 112.5452
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 11.9312
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 56.0954
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 13.9654
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 52.9983
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 13.2769
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 11.895
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 11.6794
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 12.5985
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 60.4771
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 13.5092
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 56.8824
+        },
+        {
+          "operation": "dayCounts",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 12.2581
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 15.541
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 23.1494
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 0,
+          "elapsedMs": 15.5863
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 38.8708
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 19.7653
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 0,
+          "elapsedMs": 16.0298
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 17.8961
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 25.8172
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 0,
+          "elapsedMs": 19.7217
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 16.5307
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 20.9743
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 1,
+          "elapsedMs": 15.1622
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 16.0573
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 23.6202
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 1,
+          "elapsedMs": 14.5871
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 15.2419
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 22.0544
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 1,
+          "elapsedMs": 14.0486
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 15.7805
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 23.097
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 2,
+          "elapsedMs": 14.6788
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 15.5061
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 23.5606
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 2,
+          "elapsedMs": 14.3393
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 14.0783
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 15.1657
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 2,
+          "elapsedMs": 12.7373
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 15.5755
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 22.1528
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 3,
+          "elapsedMs": 14.2797
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 18.3421
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 16.4956
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 3,
+          "elapsedMs": 12.4427
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 14.3618
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 22.3131
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 3,
+          "elapsedMs": 14.5764
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 16.1465
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 19.4849
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 4,
+          "elapsedMs": 13.2768
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 14.6005
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 23.8991
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 4,
+          "elapsedMs": 14.8001
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 14.8777
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 20.8485
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 4,
+          "elapsedMs": 13.7658
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 14.9793
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 22.5449
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "candidate",
+          "iteration": 5,
+          "elapsedMs": 13.8457
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 15.3512
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 22.8984
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "additive",
+          "iteration": 5,
+          "elapsedMs": 15.4548
+        },
+        {
+          "operation": "insertBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 15.3644
+        },
+        {
+          "operation": "updateDateBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 15.7455
+        },
+        {
+          "operation": "deleteBatch",
+          "arm": "current",
+          "iteration": 5,
+          "elapsedMs": 12.9091
+        }
+      ]
+    }
+  ],
+  "fixturesRemoved": true,
+  "summary": [
+    {
+      "rows": 10000,
+      "operations": {
+        "all": {
+          "currentMedianMs": 119.811,
+          "candidate": {
+            "pairedSamples": 12,
+            "medianMs": 99.956,
+            "medianPairedChangePercent": -14.1,
+            "fasterPairs": 11
+          },
+          "additive": {
+            "pairedSamples": 12,
+            "medianMs": 101.013,
+            "medianPairedChangePercent": -16.2,
+            "fasterPairs": 11
+          }
+        },
+        "month": {
+          "currentMedianMs": 12.578,
+          "candidate": {
+            "pairedSamples": 12,
+            "medianMs": 11.165,
+            "medianPairedChangePercent": -10.1,
+            "fasterPairs": 9
+          },
+          "additive": {
+            "pairedSamples": 12,
+            "medianMs": 11.197,
+            "medianPairedChangePercent": -13.3,
+            "fasterPairs": 11
+          }
+        },
+        "year": {
+          "currentMedianMs": 58.901,
+          "candidate": {
+            "pairedSamples": 12,
+            "medianMs": 59.613,
+            "medianPairedChangePercent": 2.0,
+            "fasterPairs": 4
+          },
+          "additive": {
+            "pairedSamples": 12,
+            "medianMs": 64.578,
+            "medianPairedChangePercent": 5.8,
+            "fasterPairs": 2
+          }
+        },
+        "yearSummaries": {
+          "currentMedianMs": 12.123,
+          "candidate": {
+            "pairedSamples": 12,
+            "medianMs": 22.705,
+            "medianPairedChangePercent": 95.0,
+            "fasterPairs": 0
+          },
+          "additive": {
+            "pairedSamples": 12,
+            "medianMs": 12.278,
+            "medianPairedChangePercent": 2.8,
+            "fasterPairs": 5
+          }
+        },
+        "dayCounts": {
+          "currentMedianMs": 16.189,
+          "candidate": {
+            "pairedSamples": 12,
+            "medianMs": 9.07,
+            "medianPairedChangePercent": -48.4,
+            "fasterPairs": 12
+          },
+          "additive": {
+            "pairedSamples": 12,
+            "medianMs": 8.787,
+            "medianPairedChangePercent": -46.5,
+            "fasterPairs": 12
+          }
+        },
+        "insertBatch": {
+          "currentMedianMs": 16.268,
+          "candidate": {
+            "pairedSamples": 18,
+            "medianMs": 16.85,
+            "medianPairedChangePercent": -1.9,
+            "fasterPairs": 10
+          },
+          "additive": {
+            "pairedSamples": 18,
+            "medianMs": 18.723,
+            "medianPairedChangePercent": 7.0,
+            "fasterPairs": 4
+          }
+        },
+        "updateDateBatch": {
+          "currentMedianMs": 17.682,
+          "candidate": {
+            "pairedSamples": 18,
+            "medianMs": 20.089,
+            "medianPairedChangePercent": 16.2,
+            "fasterPairs": 3
+          },
+          "additive": {
+            "pairedSamples": 18,
+            "medianMs": 18.397,
+            "medianPairedChangePercent": 6.6,
+            "fasterPairs": 4
+          }
+        },
+        "deleteBatch": {
+          "currentMedianMs": 13.833,
+          "candidate": {
+            "pairedSamples": 18,
+            "medianMs": 14.343,
+            "medianPairedChangePercent": 6.2,
+            "fasterPairs": 6
+          },
+          "additive": {
+            "pairedSamples": 18,
+            "medianMs": 13.979,
+            "medianPairedChangePercent": 0.2,
+            "fasterPairs": 9
+          }
+        }
+      },
+      "indexCosts": {
+        "candidate": {
+          "medianSpaceDeltaBytes": {
+            "totalBytes": 163840,
+            "usedPageBytes": 163840,
+            "freePageBytes": 0
+          },
+          "indexChangeMedianMs": 14.264,
+          "indexChangeMedianWalBytes": 296672
+        },
+        "additive": {
+          "medianSpaceDeltaBytes": {
+            "totalBytes": 282624,
+            "usedPageBytes": 282624,
+            "freePageBytes": 0
+          },
+          "indexChangeMedianMs": 13.251,
+          "indexChangeMedianWalBytes": 300792
+        }
+      }
+    },
+    {
+      "rows": 50000,
+      "operations": {
+        "all": {
+          "currentMedianMs": 1666.401,
+          "candidate": {
+            "pairedSamples": 12,
+            "medianMs": 1039.996,
+            "medianPairedChangePercent": -37.2,
+            "fasterPairs": 12
+          },
+          "additive": {
+            "pairedSamples": 12,
+            "medianMs": 1028.678,
+            "medianPairedChangePercent": -36.8,
+            "fasterPairs": 12
+          }
+        },
+        "month": {
+          "currentMedianMs": 34.297,
+          "candidate": {
+            "pairedSamples": 12,
+            "medianMs": 26.633,
+            "medianPairedChangePercent": -22.0,
+            "fasterPairs": 9
+          },
+          "additive": {
+            "pairedSamples": 12,
+            "medianMs": 25.642,
+            "medianPairedChangePercent": -22.0,
+            "fasterPairs": 10
+          }
+        },
+        "year": {
+          "currentMedianMs": 510.687,
+          "candidate": {
+            "pairedSamples": 12,
+            "medianMs": 424.999,
+            "medianPairedChangePercent": -15.3,
+            "fasterPairs": 12
+          },
+          "additive": {
+            "pairedSamples": 12,
+            "medianMs": 417.327,
+            "medianPairedChangePercent": -17.7,
+            "fasterPairs": 12
+          }
+        },
+        "yearSummaries": {
+          "currentMedianMs": 42.748,
+          "candidate": {
+            "pairedSamples": 12,
+            "medianMs": 105.362,
+            "medianPairedChangePercent": 142.3,
+            "fasterPairs": 0
+          },
+          "additive": {
+            "pairedSamples": 12,
+            "medianMs": 39.617,
+            "medianPairedChangePercent": -6.7,
+            "fasterPairs": 9
+          }
+        },
+        "dayCounts": {
+          "currentMedianMs": 51.281,
+          "candidate": {
+            "pairedSamples": 12,
+            "medianMs": 12.226,
+            "medianPairedChangePercent": -76.1,
+            "fasterPairs": 12
+          },
+          "additive": {
+            "pairedSamples": 12,
+            "medianMs": 11.913,
+            "medianPairedChangePercent": -76.9,
+            "fasterPairs": 12
+          }
+        },
+        "insertBatch": {
+          "currentMedianMs": 16.214,
+          "candidate": {
+            "pairedSamples": 18,
+            "medianMs": 14.947,
+            "medianPairedChangePercent": -4.9,
+            "fasterPairs": 16
+          },
+          "additive": {
+            "pairedSamples": 18,
+            "medianMs": 15.33,
+            "medianPairedChangePercent": -7.5,
+            "fasterPairs": 15
+          }
+        },
+        "updateDateBatch": {
+          "currentMedianMs": 18.834,
+          "candidate": {
+            "pairedSamples": 18,
+            "medianMs": 22.821,
+            "medianPairedChangePercent": 23.8,
+            "fasterPairs": 0
+          },
+          "additive": {
+            "pairedSamples": 18,
+            "medianMs": 22.629,
+            "medianPairedChangePercent": 22.1,
+            "fasterPairs": 0
+          }
+        },
+        "deleteBatch": {
+          "currentMedianMs": 13.224,
+          "candidate": {
+            "pairedSamples": 18,
+            "medianMs": 14.46,
+            "medianPairedChangePercent": 7.4,
+            "fasterPairs": 2
+          },
+          "additive": {
+            "pairedSamples": 18,
+            "medianMs": 14.558,
+            "medianPairedChangePercent": 11.6,
+            "fasterPairs": 2
+          }
+        }
+      },
+      "indexCosts": {
+        "candidate": {
+          "medianSpaceDeltaBytes": {
+            "totalBytes": 815104,
+            "usedPageBytes": 815104,
+            "freePageBytes": 0
+          },
+          "indexChangeMedianMs": 92.945,
+          "indexChangeMedianWalBytes": 1450272
+        },
+        "additive": {
+          "medianSpaceDeltaBytes": {
+            "totalBytes": 1409024,
+            "usedPageBytes": 1409024,
+            "freePageBytes": 0
+          },
+          "indexChangeMedianMs": 78.907,
+          "indexChangeMedianWalBytes": 1437912
+        }
+      }
+    }
+  ]
+}

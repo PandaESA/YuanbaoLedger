@@ -1,0 +1,31 @@
+AGP 8.6.1 / Gradle 8.7 / Kotlin 2.0.21 / JDK 17; Java and Kotlin JVM target 17.
+Command: gradlew.bat test assembleDebug assembleDebugAndroidTest connectedDebugAndroidTest --max-workers=1 --console=plain
+Result: BUILD SUCCESSFUL
+Debug unit tests: 35 passed; 0 failures/errors/skips.
+Release unit tests: 35 passed; 0 failures/errors/skips.
+Instrumentation: 74 passed; 0 failures/errors/skips.
+New instrumentation: 4 database + 7 bill/chart interactions + 1 delayed-ledger form.
+After the full suite, screenshot-only synchronization was refined and all 7 interaction tests passed again.
+Small screen (720x1280, density 320, font 1.5): 3 passed.
+Landscape (1280x720, density 320, font 1.0; orientation asserted): 3 passed.
+CSV picker regression: 2 tests passed in each of 2 consecutive runs.
+Income date/memo/history regression: 1 passed.
+Canonical APK SHA-256: 9519a76218d9f0da2b786978703b0530f2e32f385fb4d2996814b6e6ed449c58
+
+Instrumentation by class:
+com.yuanbao.ledger.AccountTypeDataTest: 2 passed
+com.yuanbao.ledger.AssetSnapshotMigrationTest: 1 passed
+com.yuanbao.ledger.ChartAssetUiTest: 2 passed
+com.yuanbao.ledger.CsvExportLifecycleTest: 2 passed
+com.yuanbao.ledger.CsvExportStateTest: 4 passed
+com.yuanbao.ledger.DefaultCategorySeedTest: 5 passed
+com.yuanbao.ledger.ExportGenerationInterruptionTest: 12 passed
+com.yuanbao.ledger.ExportWriteInterruptionTest: 8 passed
+com.yuanbao.ledger.LedgerNavigationUiTest: 9 passed
+com.yuanbao.ledger.MonthlyReportExportTest: 7 passed
+com.yuanbao.ledger.MonthlyReportLifecycleTest: 1 passed
+com.yuanbao.ledger.PageVisualAuditTest: 4 passed
+com.yuanbao.ledger.RecordFormLoadingUiTest: 1 passed
+com.yuanbao.ledger.StartupUiTest: 5 passed
+com.yuanbao.ledger.TransactionInteractionUiTest: 7 passed
+com.yuanbao.ledger.TransactionMutationTest: 4 passed

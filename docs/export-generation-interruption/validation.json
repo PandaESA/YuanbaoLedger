@@ -1,0 +1,202 @@
+{
+  "date": "2026-11-15",
+  "base_commit": "<private-development-baseline-02>",
+  "unit": {
+    "testDebugUnitTest": {
+      "tests": 30,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "testReleaseUnitTest": {
+      "tests": 30,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "android": {
+    "tests": 62,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "generation_instrumentation": {
+    "tests": 12,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "pre_fix_cleanup_reproductions": {
+    "tests": 2,
+    "failures": 2,
+    "message": "Interrupted generation must remove its own partial snapshot"
+  },
+  "process_death": {
+    "timestamp": "2026-11-15T08:05:49.821983+00:00",
+    "avd": "AndroidLedger_Visual_1114",
+    "serial": "emulator-5558",
+    "cases": [
+      {
+        "format": "csv",
+        "mode": "early",
+        "worker_event": "PAUSED|DefaultDispatcher-worker-1|25",
+        "pid_before": "2129",
+        "pid_after": "2996",
+        "provider_pid": "32726",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "staging_bytes": 0,
+        "staging_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "snapshot_published_before_kill": false,
+        "feedback": "CSV生成已中断，请重新导出",
+        "retry_and_cancel_passed": true,
+        "own_cache_cleaned": true,
+        "target": null,
+        "passed": true
+      },
+      {
+        "format": "csv",
+        "mode": "partial",
+        "worker_event": "PAUSED|DefaultDispatcher-worker-1|29",
+        "pid_before": "3455",
+        "pid_after": "3868",
+        "provider_pid": "32726",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "staging_bytes": 35,
+        "staging_sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d",
+        "snapshot_published_before_kill": false,
+        "feedback": "CSV生成已中断，请重新导出",
+        "retry_and_cancel_passed": true,
+        "own_cache_cleaned": true,
+        "target": null,
+        "passed": true
+      },
+      {
+        "format": "csv",
+        "mode": "completed",
+        "worker_event": "PAUSED|DefaultDispatcher-worker-1|29",
+        "pid_before": "4162",
+        "pid_after": "4551",
+        "provider_pid": "32726",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "staging_bytes": 35,
+        "staging_sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d",
+        "snapshot_published_before_kill": true,
+        "feedback": "账单已导出",
+        "retry_and_cancel_passed": false,
+        "own_cache_cleaned": true,
+        "target": {
+          "id": "doc-0ddf0b6c-9199-4172-b596-844c5124a293",
+          "name": "个人-2026-11-15.csv",
+          "mode": "normal",
+          "uri": "content://com.yuanbao.ledger.test.export-documents/document/doc-0ddf0b6c-9199-4172-b596-844c5124a293",
+          "size": 35,
+          "exists": true,
+          "deleted": false,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 1,
+          "sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d"
+        },
+        "passed": true
+      },
+      {
+        "format": "png",
+        "mode": "early",
+        "worker_event": "PAUSED|DefaultDispatcher-worker-2|25",
+        "pid_before": "4772",
+        "pid_after": "5220",
+        "provider_pid": "32726",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "staging_bytes": 0,
+        "staging_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "snapshot_published_before_kill": false,
+        "feedback": "图片生成已中断，请重新导出",
+        "retry_and_cancel_passed": true,
+        "own_cache_cleaned": true,
+        "target": null,
+        "passed": true
+      },
+      {
+        "format": "png",
+        "mode": "partial",
+        "worker_event": "PAUSED|DefaultDispatcher-worker-1|29",
+        "pid_before": "5455",
+        "pid_after": "5849",
+        "provider_pid": "32726",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "staging_bytes": 201881,
+        "staging_sha256": "947e656e97172d9446e7aea70688dba4f3ab6001c0419ec0e5ad4d65ee918737",
+        "snapshot_published_before_kill": false,
+        "feedback": "图片生成已中断，请重新导出",
+        "retry_and_cancel_passed": true,
+        "own_cache_cleaned": true,
+        "target": null,
+        "passed": true
+      },
+      {
+        "format": "png",
+        "mode": "completed",
+        "worker_event": "PAUSED|DefaultDispatcher-worker-2|29",
+        "pid_before": "6067",
+        "pid_after": "6487",
+        "provider_pid": "32726",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "staging_bytes": 201881,
+        "staging_sha256": "947e656e97172d9446e7aea70688dba4f3ab6001c0419ec0e5ad4d65ee918737",
+        "snapshot_published_before_kill": true,
+        "feedback": "报告图片已保存",
+        "retry_and_cancel_passed": false,
+        "own_cache_cleaned": true,
+        "target": {
+          "id": "doc-ce71ee84-4d1e-406c-b651-5184bb47bd50",
+          "name": "2026-11-月账单.png",
+          "mode": "normal",
+          "uri": "content://com.yuanbao.ledger.test.export-documents/document/doc-ce71ee84-4d1e-406c-b651-5184bb47bd50",
+          "size": 201881,
+          "exists": true,
+          "deleted": false,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 25,
+          "sha256": "947e656e97172d9446e7aea70688dba4f3ab6001c0419ec0e5ad4d65ee918737"
+        },
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "production_apk": {
+    "sha256": "b7ca3ff258084add42f63802bd1e37ba8990ae13548ebbacf67deb482917a66e",
+    "bytes": 23038053,
+    "host_gate_and_test_providers_absent": true
+  },
+  "fixed_toolchain": {
+    "AGP": "8.6.1",
+    "Gradle": "8.7",
+    "Kotlin": "2.0.21",
+    "JDK_JVM": 17
+  },
+  "known_build_warnings": [
+    "KAPT main-source fallback to 1.9",
+    "Incremental KAPT processor options not recognized; tracked in AGENTS.md"
+  ],
+  "cold_launch": {
+    "passed": true,
+    "pid": "8133",
+    "route": "首页明细列表",
+    "installed_packages": [
+      "package:com.yuanbao.ledger"
+    ]
+  }
+}

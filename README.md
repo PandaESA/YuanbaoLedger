@@ -1,0 +1,121 @@
+# 元宝记账
+
+[![License Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
+<img src="app/src/main/res/drawable-xxxhdpi/ic_yuanbao_foreground.webp" alt="元宝记账应用图标" width="112" align="right">
+
+元宝记账是一款离线优先的 Android 记账应用。你可以记录日常收支，为不同用途建立独立账本，查看预算、资产和月度报告。日常记账无需注册或联网。
+
+[下载安装](#下载安装) · [功能](#主要功能) · [数据备份与更新](#数据备份与更新) · [本地开发](#本地开发) · [反馈](#反馈) · [开源协议](#开源协议)
+
+## 应用截图
+
+| 收支明细 | 新增账单 | 收支图表 | 月度报告 |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/readme/home.png" alt="按日期分组的收支明细和月度汇总" width="190"> | <img src="docs/readme/record.png" alt="选择支出类别和输入记账金额" width="190"> | <img src="docs/readme/charts.png" alt="月度支出趋势和分类排行" width="190"> | <img src="docs/readme/monthly-report.png" alt="月度账单的收支结余和分类环图" width="190"> |
+
+截图取自 Android 模拟器，账本和交易均为虚构样例。
+
+## 下载安装
+
+**公开 Release APK 下载地址待补充。** 目前可按[本地开发](#本地开发)的步骤构建 Debug APK。
+
+- 手机须运行 **Android 8.0（API 26）或更高版本**。项目的编译和目标 API 均为 35。现有验收记录覆盖 Android 9 和 Android 17 模拟器中的部分场景，最低版本真机和部分厂商系统仍待验证。
+- **安装到手机**时，将 APK 传到手机并用文件管理器打开。若系统提示，按提示允许当前来源安装应用，再确认安装。Debug APK 适合本地试用。已安装旧版时，请先阅读[覆盖更新说明](#覆盖更新)。
+- **首次打开**时，应用自动建立人民币「个人」账本。点底栏「记账」，选择收入或支出、类别和金额后保存。
+
+## 主要功能
+
+| 功能 | 可以做什么 |
+| --- | --- |
+| 收支明细 | 新增、查看、编辑和删除账单，可指定日期并填写备注。明细按天分组，支持切换月份和复用当前账本、当前类别的最近备注。 |
+| 多账本与类别 | 创建、切换和管理账本，每个账本单独选择币种，金额按原币显示及统计。支持自定义类别及图标、拖动排序、停用和恢复类别。 |
+| 统计与报告 | 按周、月、年查看收支趋势、分类占比和排行，进入分类查看对应账单。支持年度汇总和单月报告，月度汇总可保存为 PNG 或通过系统分享。 |
+| 预算与资产 | 设置月度、年度的总预算和分类预算，查看支出与剩余额度。管理现金、银行卡和负债等账户，查看资产、负债及净资产的历史趋势。 |
+| 导入、导出与个性化 | 导入和导出账单 CSV，导出并恢复单个账本的备份 CSV。支持选择主题色和默认记账类型。 |
+
+## 数据备份与更新
+
+### 本地存储与迁移
+
+账本、账单、类别、预算、资产及历史快照保存在应用私有目录下的 Room（SQLite）数据库中。主题色和默认记账类型由 SharedPreferences 保存。当前应用未对数据库额外加密。卸载应用或清除应用存储前，请先将所需数据导出至应用外并核对文件。
+
+当前数据库为 **v8**，注册了 v1 至 v8 的逐版本迁移，未启用缺少迁移时清库重建的回退策略。v4 → v5 的资产历史由旧记录按创建时间和已有余额回填，无法补回当时未记录的余额变化。[迁移实现](app/src/main/java/com/yuanbao/ledger/data/local/AppDatabase.kt) · [已导出的 Room schema](app/schemas)
+
+### 备份与恢复
+
+在「我的 → 设置」中操作。CSV 文件以 UTF-8 明文保存，请妥善保管。
+
+| 入口 | 内容与限制 |
+| --- | --- |
+| 数据导出 | 保存当前账本的账单 CSV，包含日期、类型、类别、金额和备注。适合在表格中查看，也可重新导入。 |
+| 导出账本备份 CSV | v2 格式包含单个账本的资料、账单及相关类别、资产账户和历史快照。预算、独立的历史备注列表及全局应用偏好不在该文件中。多个账本需逐个导出。 |
+| 导入 CSV | 支持五列账单 CSV 和本应用的账本备份 CSV。选择已有或新建目标账本及文件，预览后确认。恢复资产账户和历史快照时，如目标已有资产数据，需确认替换。 |
+
+- **系统备份与换机**由 Android 管理。项目配置允许系统备份和迁移数据库及偏好文件，实际能否恢复取决于设备、系统设置和备份服务。OneDrive 自动备份和恢复目前暂停。[Android 自动备份说明](https://developer.android.com/identity/data/autobackup)
+- **月报 PNG**保存的是月度统计。迁移逐笔账单请使用 CSV。
+
+### 覆盖更新
+
+覆盖安装需要相同的应用 ID、兼容的签名证书和系统允许的版本号，升级后还需有适用的 Room 迁移。正式发布的签名与校验流程见[签名与发布说明](RELEASE_SIGNING.md)。Debug APK 由 Gradle 使用调试签名。若系统拒绝覆盖安装，请先导出并核对数据，再考虑卸载重装。
+
+既有验收在 Android 9 模拟器上使用同一测试签名完成了 Room 6 → 8 的覆盖更新，核对了账本、账单、预算、资产和应用偏好。正式发布签名、其他设备及未来版本仍需单独验证。[Android 应用签名说明](https://developer.android.com/studio/publish/app-signing)
+
+## 本地开发
+
+### 技术栈与项目结构
+
+项目为单一 `:app` 模块，使用 Kotlin、Jetpack Compose 和 Material 3 构建界面。Compose 通过 ViewModel 和 Kotlin Flow 读取页面状态，仓储负责访问 Room、处理导入导出数据，Hilt 提供依赖注入。
+
+| 路径 | 用途 |
+| --- | --- |
+| [应用源码](app/src/main/java/com/yuanbao/ledger) | `ui/` 存放界面组件和 ViewModel，`domain/` 存放领域模型、接口与统计和 CSV 逻辑，`data/` 存放仓储、DAO 与迁移，`di/` 存放依赖注入配置。 |
+| [应用资源](app/src/main/res) · [开屏素材](splash-preview) | 应用图标、主题、备份规则和打包到本地的开屏动画。 |
+| [本地测试](app/src/test) · [Android 仪器测试](app/src/androidTest) | 业务计算、数据库迁移以及 UI 和导入导出流程。 |
+
+### 环境与构建
+
+1. 获取仓库源码，用 Android Studio 打开根目录。将 Gradle JDK 设为 **JDK 17**，并在 SDK Manager 安装 **Android SDK Platform 35** 和 **Platform-Tools**。
+2. 让 Android Studio 同步项目并配置本机 SDK 路径，或在命令行环境设置 `ANDROID_HOME` 指向 SDK。使用仓库自带的 Gradle Wrapper，版本以 [AGP 配置](build.gradle.kts)和 [Wrapper 配置](gradle/wrapper/gradle-wrapper.properties)为准。首次同步需能访问 Gradle 分发地址和依赖仓库。
+3. 在项目根目录构建 Debug APK 并运行本地单元测试。
+
+   **Windows PowerShell**
+
+   ```powershell
+   .\gradlew.bat :app:assembleDebug :app:test
+   ```
+
+   **macOS / Linux**
+
+   ```sh
+   sh ./gradlew :app:assembleDebug :app:test
+   ```
+
+生成的安装包位于 `app/build/outputs/apk/debug/app-debug.apk`。可按上文在手机上安装，或用 Android Studio 的 **Run** 安装到模拟器或已开启 USB 调试的设备。在独立测试设备上可执行 `:app:connectedDebugAndroidTest` 运行仪器测试，例如 Windows 下使用 `.\gradlew.bat :app:connectedDebugAndroidTest`。
+
+需要用自己的密钥生成可持续覆盖安装的个人构建时，按[日常开发与个人构建](RELEASE_SIGNING.md#日常开发与个人构建)设置个人签名。个人 Release 使用应用 ID `com.yuanbao.ledger.personal`。
+
+## 已知限制与开发计划
+
+- **导出失败**时，若系统文件提供器无法清理目标，可能留下不完整的文件。第三方云盘、微信等接收方及较旧 Android 真机仍待专项验收。[写入验收记录](EXPORT_WRITE_RELIABILITY.md) · [分享验收记录](REPORT_SHARE_RELIABILITY.md)
+- **设备适配**已在常规屏幕、小屏大字体和横屏模拟器上验收。真机、较旧 WebView、平板、折叠屏和多窗口仍待验证。
+- **大账本性能**已有万笔级 Debug 模拟器测量。后续重点是低端真机的 Release 帧率、长期内存和导出表现。[性能基线](LARGE_LEDGER_PERFORMANCE.md)
+- **停用内置类别**会影响所有账本的可选类别。历史账单保留原类别，自定义类别按账本保存。
+
+## 反馈
+
+请在本项目的 Issues 中搜索已有问题，再提交 Bug 或功能建议。Bug 请附应用版本、系统版本、设备型号、复现步骤及实际和预期结果。功能建议可说明使用场景和期望行为。公开反馈前请遮盖账单、账户和其他个人信息。
+
+## 开源协议
+
+Copyright 2026 PandaESA
+
+PandaESA 有权授权的项目代码、构建脚本和文档采用 Apache-2.0。[完整许可证](LICENSE)
+
+当前应用图标和新版开屏图层已获准随项目源码及 APK 分发，素材的授权沿用各自的条款。第三方组件遵循各自的上游条款。[第三方许可证与版权声明](THIRD_PARTY_NOTICES.md)
+
+在 App 的「我的 → 设置 → 关于 → 开源许可」可以离线查阅协议原文和第三方声明。
+
+## 致谢
+
+感谢 Kotlin 与协程、AndroidX（Compose、Material 3、Room、AndroidX Test）、Dagger/Hilt、Gradle 和 JUnit 4 的维护者与贡献者。[Kotlin](https://kotlinlang.org/) · [Android Jetpack](https://developer.android.com/jetpack) · [Dagger/Hilt](https://dagger.dev/hilt/) · [Gradle](https://gradle.org/) · [JUnit 4](https://junit.org/junit4/)

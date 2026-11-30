@@ -1,0 +1,227 @@
+{
+  "date": "2026-11-15",
+  "feature": "bill actions and chart data inspection",
+  "baseCommit": "<private-development-baseline-41>",
+  "canonicalToolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "kotlin": "2.0.21",
+    "jdk": "17.0.20",
+    "javaTarget": 17,
+    "kotlinTarget": 17,
+    "validationWorkspace": "isolated worktree; build configuration unchanged from base commit"
+  },
+  "command": "gradlew.bat test assembleDebug assembleDebugAndroidTest connectedDebugAndroidTest --max-workers=1 --console=plain",
+  "commandPassed": true,
+  "unitTests": {
+    "Debug": {
+      "tests": 35,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "Release": {
+      "tests": 35,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "instrumentationTests": {
+    "tests": 74,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "postFullScreenshotSynchronizationTests": {
+    "tests": 7,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "newTests": {
+    "chartSelectionUnitTests": 5,
+    "databaseInstrumentationTests": 4,
+    "transactionAndChartUiTests": 7,
+    "delayedLedgerUiTests": 1
+  },
+  "profileTests": {
+    "small": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "landscape": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "incomeRegressionTests": {
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "pickerConsecutiveRuns": [
+    {
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "localWorkspace": {
+    "preexistingAgp": "8.13.2",
+    "preexistingGradle": "8.13",
+    "changesPreserved": true,
+    "toolchainFilesIncludedInCommit": false,
+    "testAndBothDebugApksBuilt": true,
+    "finalTestApkRecompiledAfterLocatorFixes": true
+  },
+  "device": {
+    "avd": "AndroidLedger_Visual_1114",
+    "serial": "emulator-5558",
+    "api": 37,
+    "normalPixels": [
+      1080,
+      2400
+    ],
+    "densityDpi": 420,
+    "fontScale": 1.0,
+    "smallPixels": [
+      720,
+      1280
+    ],
+    "smallDensityDpi": 320,
+    "smallFontScale": 1.5,
+    "landscapePixels": [
+      1280,
+      720
+    ],
+    "landscapeDensityDpi": 320,
+    "landscapeOrientationAsserted": true,
+    "settingsRestored": true
+  },
+  "artifact": {
+    "path": "artifacts/AndroidLedger-debug.apk",
+    "bytes": 23518380,
+    "sha256": "9519a76218d9f0da2b786978703b0530f2e32f385fb4d2996814b6e6ed449c58",
+    "coldLaunch": {
+      "passed": true,
+      "pendingVisualReview": false,
+      "apkSha256": "9519a76218d9f0da2b786978703b0530f2e32f385fb4d2996814b6e6ed449c58",
+      "installSucceeded": true,
+      "launchStatus": "ok",
+      "processRunning": true,
+      "resumedActivity": "com.yuanbao.ledger/.MainActivity",
+      "deviceSettingsRestored": true,
+      "testPackageInstalled": false,
+      "homepageVisuallyConfirmed": true,
+      "launchState": "COLD"
+    }
+  },
+  "resolvedDuringValidation": [
+    "Delayed initial ledger left the reusable record form loading forever; now resolves once and retains that ledger for the draft.",
+    "Three export repository fakes updated for the new bill mutation interface.",
+    "Transaction fixtures now seed before Activity/Room subscriptions start.",
+    "Foreground category/memo locators disambiguate newly clickable background bill rows.",
+    "Small/landscape tests scroll to controls and assert tooltip visibility; landscape verifies configuration orientation.",
+    "DocumentsUI selection clicks a clickable ancestor, with one freshly located touch fallback only while the drawer remains visible."
+  ],
+  "databaseSchemaChanged": false,
+  "oneDriveArchiveChanged": false,
+  "originalIdeStagingPreserved": true,
+  "limits": [
+    "Only the dedicated API 37 emulator was used; real phones, older Android and other form factors remain pending in AGENTS.md.",
+    "Existing KAPT/SDK compatibility warnings remain tracked in BUILD_TOOL_WARNINGS.md."
+  ],
+  "screenshots": [
+    {
+      "path": "docs/transaction-interactions/standard/01-long-press-menu.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "7a786c2eb2648abf4c639d75725227331b26a7d427ef33e10ed712194ba2b582"
+    },
+    {
+      "path": "docs/transaction-interactions/standard/02-transaction-detail.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "ee13dda93fd1fd7721bb4c98a59a82e8ff1506f8c02c6d630404bbb68655388c"
+    },
+    {
+      "path": "docs/transaction-interactions/standard/03-edit-prefilled.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "76ce4ca44d6b065a40808cb5544e176fa5c574cd548d84f0c8fa60e0ff3e5a78"
+    },
+    {
+      "path": "docs/transaction-interactions/standard/04-delete-confirmation.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "31f44ede1e982b68a5545e6ece26e2a3092c8a01eadf18163b8bda98c226f714"
+    },
+    {
+      "path": "docs/transaction-interactions/standard/05-chart-first-point.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "a02c2273c9375541464a57e5d55704703013b21471a90b6b954f7057843805a8"
+    },
+    {
+      "path": "docs/transaction-interactions/standard/06-chart-last-point.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "f5e958e821dbcdec718cc28905d7f242353c22c68d51681217cd34300413caaf"
+    },
+    {
+      "path": "docs/transaction-interactions/standard/07-pie-selection.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "1240badb083daedf08f0c88f7321a93824060e39595ed1ec91d15e51eae9f4f9"
+    },
+    {
+      "path": "docs/transaction-interactions/standard/08-asset-date-readout.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "31fa7ca867745dfe9c66a94f765e7fcd013b88391ef6f087f1380ee255061190"
+    },
+    {
+      "path": "docs/transaction-interactions/small/03-edit-prefilled.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "f0dcc860dbc916d0ebf1b828d2a1acff48e32a9651e598ba3f56336e38f23b53"
+    },
+    {
+      "path": "docs/transaction-interactions/small/07-pie-selection.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "47493acead81b08ade72e8256a85cdf0fd517559cc241f106184a5f5fd288ed5"
+    },
+    {
+      "path": "docs/transaction-interactions/landscape/02-transaction-detail.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "3f3e0a9db09469878b8a29cb9e4bf8e4c68935aef74986717e750dbcf9bbff68"
+    },
+    {
+      "path": "docs/transaction-interactions/landscape/03-edit-prefilled.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "7bd6f1d56758c6d26c37c66e8d04b2b427a5e83620864b90125e40ae7650bf75"
+    },
+    {
+      "path": "docs/transaction-interactions/landscape/06-chart-last-point.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "c24724439ccb325fb79ba5f9fb14509c2489ac8524da4bb8a1a60449ca2849b8"
+    }
+  ]
+}

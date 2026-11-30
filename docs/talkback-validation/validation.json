@@ -1,0 +1,860 @@
+{
+  "date": "2026-11-27",
+  "baseline_commit": "<private-development-baseline-12>",
+  "device": {
+    "api": 37,
+    "android": 17,
+    "size": [
+      1080,
+      2400
+    ],
+    "dpi": 420,
+    "talkback": "17.0.0.889642762",
+    "spoken_service_bound": true
+  },
+  "apk_sha256": {
+    "baseline": "f9b630c85f20791db7efb58f08a974be1b92246c5e86cf2652ad79cf1018ee80",
+    "debug": "746cb142d9a3b39b84d6d17379906c0ead0e7c2a08f80eca93e8664b7f86ed5f",
+    "regression_test_debug": "45fc987e4cd758e6c256eb866c635a5813d34baad68fd1b3d7800c8bf9464cf2"
+  },
+  "coverage": [
+    "record",
+    "ledger switch",
+    "trend reading",
+    "settings and single-choice theme"
+  ],
+  "unit_tests": {
+    "debug": {
+      "tests": 44,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0
+    },
+    "release": {
+      "tests": 44,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0
+    }
+  },
+  "android_regression_tests_passed": 5,
+  "room_readback": {
+    "schema": 8,
+    "test_ledger": [
+      [
+        "餐饮",
+        "EXPENSE",
+        1234,
+        "2026-11-27"
+      ],
+      [
+        "工资",
+        "INCOME",
+        5678,
+        "2026-11-27"
+      ]
+    ],
+    "personal_record_in_fen": 4567
+  },
+  "baseline_captions": [
+    {
+      "step": "底栏记账按钮",
+      "caption": "记账. 记账. Out of list 首页明细列表",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "432 2137 648 2326"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "基线收入金额缺失",
+      "caption": "记账金额",
+      "focus": {
+        "class": "android.widget.HorizontalScrollView",
+        "package": "com.yuanbao.ledger",
+        "description": "记账金额",
+        "text": "56.78",
+        "selected": false,
+        "checked": false,
+        "bounds": "0 1413 1080 1560"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "可长按图表",
+      "caption": "支出 金额趋势 可长按图表",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "description": "支出 金额趋势 可长按图表",
+        "selected": false,
+        "checked": false,
+        "bounds": "231 891 1038 1285"
+      },
+      "screenshot": "baseline-trend-gesture-label"
+    }
+  ],
+  "validated_captions": [
+    {
+      "step": "TalkBack-Audit",
+      "caption": "TalkBack-Audit",
+      "focus": {
+        "class": "android.widget.TextView",
+        "package": "com.yuanbao.ledger",
+        "text": "TalkBack-Audit",
+        "selected": false,
+        "checked": false,
+        "bounds": "163 178 917 252"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "首页捷径 账单",
+      "caption": "账单",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "42 576 291 739"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "首页连续右滑 预算",
+      "caption": "预算",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "291 576 540 739"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "首页连续右滑 资产管家",
+      "caption": "资产管家",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "540 576 789 739"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "首页连续右滑 账本",
+      "caption": "账本",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "789 576 1038 739"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "切换账本 button",
+      "caption": "切换账本. Button",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "42 152 168 278"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "TalkBack-Audit selected",
+      "caption": "Selected. TalkBack-Audit. 人民币（CNY）. Out of list 首页明细列表. Window 元宝记账",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "state": "Selected",
+        "selected": false,
+        "checked": true,
+        "bounds": "53 315 1026 463"
+      },
+      "screenshot": "final-ledger-selected"
+    },
+    {
+      "step": "个人 not selected",
+      "caption": "Not selected. 个人. 人民币（CNY）",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "state": "Not selected",
+        "selected": false,
+        "checked": false,
+        "bounds": "53 485 1026 633"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "切到账本后焦点回到切换入口",
+      "caption": "切换账本. Button. In list 首页明细列表",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "42 152 168 278"
+      },
+      "screenshot": "final-ledger-return"
+    },
+    {
+      "step": "个人",
+      "caption": "个人",
+      "focus": {
+        "class": "android.widget.TextView",
+        "package": "com.yuanbao.ledger",
+        "text": "个人",
+        "selected": false,
+        "checked": false,
+        "bounds": "163 174 917 256"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "记账 button",
+      "caption": "记账. Button. Out of list 首页明细列表",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "432 2137 648 2326"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "支出",
+      "caption": "支出. Tab",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "32 136 464 288"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "餐饮",
+      "caption": "餐饮",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "32 314 277 519"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "4",
+      "caption": "4",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "0 1873 270 2017"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "5",
+      "caption": "5",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "270 1873 540 2017"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "Period",
+      "caption": "Period",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "0 2161 270 2305"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "6",
+      "caption": "6",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "540 1873 810 2017"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "7",
+      "caption": "7",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "0 1729 270 1873"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "记账金额 45.67",
+      "caption": "45.67. 记账金额",
+      "focus": {
+        "class": "android.widget.HorizontalScrollView",
+        "package": "com.yuanbao.ledger",
+        "description": "记账金额",
+        "text": "45.67",
+        "state": "45.67",
+        "selected": false,
+        "checked": false,
+        "bounds": "0 1413 1080 1560"
+      },
+      "screenshot": "final-record-amount"
+    },
+    {
+      "step": "保存账单 完成",
+      "caption": "保存账单. 完成",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "810 2161 1080 2305"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "餐饮 −¥45.67",
+      "caption": "账单 667. 餐饮. −¥45.67",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "0 975 1080 1154"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "切换账本",
+      "caption": "切换账本. Button",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "42 152 168 278"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "TalkBack-Audit not selected",
+      "caption": "Not selected. TalkBack-Audit. 人民币（CNY）. Out of list 首页明细列表. Window 元宝记账",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "state": "Not selected",
+        "selected": false,
+        "checked": false,
+        "bounds": "53 485 1026 633"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "切换账本",
+      "caption": "切换账本. Button. In list 首页明细列表",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "42 152 168 278"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "工资 +¥56.78",
+      "caption": "账单 666. 工资. +¥56.78",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "0 975 1080 1154"
+      },
+      "screenshot": "final-income-detail"
+    },
+    {
+      "step": "餐饮 −¥12.34",
+      "caption": "账单 665. 餐饮. −¥12.34",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "0 1157 1080 1336"
+      },
+      "screenshot": "final-expense-detail"
+    },
+    {
+      "step": "图表",
+      "caption": "Not selected. 图表. 图表. Out of list 首页明细列表",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "state": "Not selected",
+        "selected": false,
+        "checked": false,
+        "bounds": "216 2158 432 2305"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "切换图表收支类型 支出",
+      "caption": "切换图表收支类型. 支出 ▾. Button. In list 收支图表列表",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "434 168 646 289"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "图表周期 周",
+      "caption": "图表周期 周. 周. Tab",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "42 289 374 415"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "支出 金额趋势 button",
+      "caption": "支出 金额趋势 可长按图表. Button",
+      "focus": {
+        "class": "android.widget.Button",
+        "package": "com.yuanbao.ledger",
+        "description": "支出 金额趋势 可长按图表",
+        "selected": false,
+        "checked": false,
+        "bounds": "231 781 1038 1175"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "11月23日 ¥0.00",
+      "caption": "2026年11月23日：¥0.00. In list",
+      "focus": {
+        "class": "android.widget.TextView",
+        "package": "com.yuanbao.ledger",
+        "text": "2026年11月23日：¥0.00",
+        "selected": false,
+        "checked": false,
+        "bounds": "183 897 586 950"
+      },
+      "screenshot": "final-trend-zero"
+    },
+    {
+      "step": "11月24日 ¥0.00",
+      "caption": "2026年11月24日：¥0.00",
+      "focus": {
+        "class": "android.widget.TextView",
+        "package": "com.yuanbao.ledger",
+        "text": "2026年11月24日：¥0.00",
+        "selected": false,
+        "checked": false,
+        "bounds": "183 992 586 1045"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "11月25日 ¥0.00",
+      "caption": "2026年11月25日：¥0.00",
+      "focus": {
+        "class": "android.widget.TextView",
+        "package": "com.yuanbao.ledger",
+        "text": "2026年11月25日：¥0.00",
+        "selected": false,
+        "checked": false,
+        "bounds": "183 1087 586 1140"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "11月26日 ¥0.00",
+      "caption": "2026年11月26日：¥0.00",
+      "focus": {
+        "class": "android.widget.TextView",
+        "package": "com.yuanbao.ledger",
+        "text": "2026年11月26日：¥0.00",
+        "selected": false,
+        "checked": false,
+        "bounds": "183 1182 586 1235"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "11月27日 ¥12.34",
+      "caption": "2026年11月27日：¥12.34",
+      "focus": {
+        "class": "android.widget.TextView",
+        "package": "com.yuanbao.ledger",
+        "text": "2026年11月27日：¥12.34",
+        "selected": false,
+        "checked": false,
+        "bounds": "183 1277 606 1330"
+      },
+      "screenshot": "final-trend-expense-value"
+    },
+    {
+      "step": "关闭图表数据",
+      "caption": "关闭图表数据. Button. Out of list",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "614 1605 897 1731"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "趋势列表关闭后返回图表",
+      "caption": "支出 金额趋势 可长按图表. Button. In list 收支图表列表",
+      "focus": {
+        "class": "android.widget.Button",
+        "package": "com.yuanbao.ledger",
+        "description": "支出 金额趋势 可长按图表",
+        "selected": false,
+        "checked": false,
+        "bounds": "231 781 1038 1175"
+      },
+      "screenshot": "final-trend-focus-return"
+    },
+    {
+      "step": "切换图表收支类型 支出",
+      "caption": "切换图表收支类型. 支出 ▾. Button",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "434 168 646 289"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "收入",
+      "caption": "收入",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "42 441 336 567"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "切换图表收支类型 收入",
+      "caption": "切换图表收支类型. 收入 ▾. Button. In list 收支图表列表",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "434 168 646 289"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "总收入 56.78",
+      "caption": "总收入：¥56.78",
+      "focus": {
+        "class": "android.widget.TextView",
+        "package": "com.yuanbao.ledger",
+        "text": "总收入：¥56.78",
+        "selected": false,
+        "checked": false,
+        "bounds": "42 607 352 670"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "收入 金额趋势 Button",
+      "caption": "收入 金额趋势 可长按图表. Button",
+      "focus": {
+        "class": "android.widget.Button",
+        "package": "com.yuanbao.ledger",
+        "description": "收入 金额趋势 可长按图表",
+        "selected": false,
+        "checked": false,
+        "bounds": "231 781 1038 1175"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "11月27日 ¥56.78",
+      "caption": "2026年11月27日：¥56.78. In list",
+      "focus": {
+        "class": "android.widget.TextView",
+        "package": "com.yuanbao.ledger",
+        "text": "2026年11月27日：¥56.78",
+        "selected": false,
+        "checked": false,
+        "bounds": "183 1277 606 1330"
+      },
+      "screenshot": "final-trend-income-value"
+    },
+    {
+      "step": "关闭图表数据",
+      "caption": "关闭图表数据. Button. Out of list",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "614 1605 897 1731"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "收入逐日数据关闭后返回图表",
+      "caption": "收入 金额趋势 可长按图表. Button. In list 收支图表列表",
+      "focus": {
+        "class": "android.widget.Button",
+        "package": "com.yuanbao.ledger",
+        "description": "收入 金额趋势 可长按图表",
+        "selected": false,
+        "checked": false,
+        "bounds": "231 781 1038 1175"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "工资 100.0% ¥56.78",
+      "caption": "查看分类账单 37. 工资. 100.0%. ¥56.78",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "0 1476 1080 1655"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "我的",
+      "caption": "Not selected. 我的. 我的. Out of list 收支图表列表",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "state": "Not selected",
+        "selected": false,
+        "checked": false,
+        "bounds": "864 2158 1080 2305"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "设置",
+      "caption": "设置. ›. In list 我的列表",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "42 987 1038 1149"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "返回我的 button",
+      "caption": "返回我的. Button",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "33 148 159 274"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "设置顺序 记账类别",
+      "caption": "记账类别. ›. In list 设置列表",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "42 325 1037 487"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "设置顺序 默认记账类型",
+      "caption": "默认记账类型. ›",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "42 490 1037 652"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "设置顺序 个性装扮",
+      "caption": "个性装扮. ›",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "42 655 1037 817"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "主题色 橙色",
+      "caption": "Selected. 主题色 橙色. Radio button. 5 of 10. In list. 10 items",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "state": "Selected",
+        "selected": false,
+        "checked": true,
+        "bounds": "451 1014 630 1198"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "Baby Pink 未选中",
+      "caption": "Not selected. 主题色 Baby Pink. Radio button. 7 of 10",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "state": "Not selected",
+        "selected": false,
+        "checked": false,
+        "bounds": "251 1219 430 1399"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "主题色 粉色",
+      "caption": "Not selected. 主题色 粉色. Radio button. 6 of 10",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "state": "Not selected",
+        "selected": false,
+        "checked": false,
+        "bounds": "651 1014 830 1198"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "Baby Pink 已选中",
+      "caption": "Selected. 主题色 Baby Pink. Radio button. 7 of 10",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "state": "Selected",
+        "selected": false,
+        "checked": true,
+        "bounds": "251 1219 430 1399"
+      },
+      "screenshot": "final-theme-selected"
+    },
+    {
+      "step": "完成 button",
+      "caption": "完成. Button. Out of list",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "745 1672 897 1798"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "主题弹窗关闭后返回个性装扮",
+      "caption": "个性装扮. ›. In list 设置列表",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "42 655 1037 817"
+      },
+      "screenshot": "final-theme-return"
+    },
+    {
+      "step": "返回我的 button",
+      "caption": "返回我的. Button. Out of list 设置列表",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "33 148 159 274"
+      },
+      "screenshot": null
+    },
+    {
+      "step": "设置关闭后返回设置入口",
+      "caption": "设置. ›. In list 我的列表",
+      "focus": {
+        "class": "android.view.View",
+        "package": "com.yuanbao.ledger",
+        "selected": false,
+        "checked": false,
+        "bounds": "42 987 1038 1149"
+      },
+      "screenshot": null
+    }
+  ],
+  "screenshots_sha256": {
+    "final-record-amount.png": "3393ea0fc5675d074fdad3e592275c1c8b140183b7cdafe2e10caea231a56016",
+    "final-ledger-selected.png": "1187d625facd9a68fcfae8eb1937ebb521a44bab28975c1ecf7c6df2afabd329",
+    "final-ledger-return.png": "9581e6a13d8b37b5313a7dfa4ff981309fd723dcc3728d57f18c8ac5b7533065",
+    "final-income-detail.png": "be32e2f763c920f0b03861e28d71af880e65fecb7cab77b942ab542ca19c459d",
+    "final-expense-detail.png": "d3ed214e9e3cf08243813fbef8b994f53489867ffff94c6702764f87445816ff",
+    "final-trend-zero.png": "a21083318d95eb19993a36d9b8f8767acaf7441ef6ca12a9eab220c1fef638a4",
+    "final-trend-expense-value.png": "9fe3e23682e42993a27a8233796c350c61dcba9a9b1a22ca111815ec8ef5249f",
+    "final-trend-income-value.png": "5bab5dc39cde072daa1221e805a3bef04b9e472d89fc4673d9c93b236ce0f5f9",
+    "final-trend-focus-return.png": "e1d36a7056dafa66eca6e7926ff546c1d2faeec8f10ba92247cb85a3bc94c5d1",
+    "final-theme-selected.png": "1d3069987e60cee51ecac307809ba29c1706b0fd1f19c2a65730232d6dc02371",
+    "final-theme-return.png": "a5d1a80121061028bd0bef2b0b803e6ab05db24c4050076df1ef3fc2c22c2e59"
+  }
+}

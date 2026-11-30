@@ -1,0 +1,293 @@
+{
+  "api": 37,
+  "device": "Pixel Fold",
+  "font_scale": 1.5,
+  "fold_lock_behavior": "null",
+  "app_sha256": "15fc9cdeeba11a4aecf4133d8155ad17724f013d4f642e5915d88eaf19cddccd",
+  "test_sha256": "211783e2d4231169f273895c4ad127803043d703dec3c2cf68219ecdeb28077e",
+  "posture_requests": [
+    {
+      "test": "reportKeepsMonthAndScrollAndSavesFromPicker",
+      "posture": "OPENED",
+      "active_physical_size": "2208x1840"
+    },
+    {
+      "test": "reportKeepsMonthAndScrollAndSavesFromPicker",
+      "posture": "CLOSED",
+      "active_physical_size": "1080x2092"
+    },
+    {
+      "test": "reportKeepsMonthAndScrollAndSavesFromPicker",
+      "posture": "OPENED",
+      "active_physical_size": "2208x1840"
+    },
+    {
+      "test": "detailKeepsScrolledBillAcrossDisplays",
+      "posture": "OPENED",
+      "active_physical_size": "2208x1840"
+    },
+    {
+      "test": "detailKeepsScrolledBillAcrossDisplays",
+      "posture": "CLOSED",
+      "active_physical_size": "1080x2092"
+    },
+    {
+      "test": "detailKeepsScrolledBillAcrossDisplays",
+      "posture": "OPENED",
+      "active_physical_size": "2208x1840"
+    },
+    {
+      "test": "csvPickerCancelsOnOuterScreenAndReturnsToSettings",
+      "posture": "OPENED",
+      "active_physical_size": "2208x1840"
+    },
+    {
+      "test": "csvPickerCancelsOnOuterScreenAndReturnsToSettings",
+      "posture": "CLOSED",
+      "active_physical_size": "1080x2092"
+    },
+    {
+      "test": "csvPickerCancelsOnOuterScreenAndReturnsToSettings",
+      "posture": "OPENED",
+      "active_physical_size": "2208x1840"
+    },
+    {
+      "test": "recordKeepsDraftAndSavesOnceAcrossDisplays",
+      "posture": "OPENED",
+      "active_physical_size": "2208x1840"
+    },
+    {
+      "test": "recordKeepsDraftAndSavesOnceAcrossDisplays",
+      "posture": "CLOSED",
+      "active_physical_size": "1080x2092"
+    },
+    {
+      "test": "recordKeepsDraftAndSavesOnceAcrossDisplays",
+      "posture": "OPENED",
+      "active_physical_size": "2208x1840"
+    }
+  ],
+  "windows": {
+    "csvPickerCancelsOnOuterScreenAndReturnsToSettings": {
+      "start": {
+        "logical_display_id": 0,
+        "bounds_px": [
+          2208,
+          1840
+        ],
+        "size_dp": [
+          841,
+          701
+        ],
+        "smallest_width_dp": 701
+      },
+      "after-picker": {
+        "logical_display_id": 0,
+        "bounds_px": [
+          1080,
+          2092
+        ],
+        "size_dp": [
+          411,
+          797
+        ],
+        "smallest_width_dp": 411
+      },
+      "unfold": {
+        "logical_display_id": 0,
+        "bounds_px": [
+          2208,
+          1840
+        ],
+        "size_dp": [
+          841,
+          701
+        ],
+        "smallest_width_dp": 701
+      }
+    },
+    "detailKeepsScrolledBillAcrossDisplays": {
+      "start": {
+        "logical_display_id": 0,
+        "bounds_px": [
+          2208,
+          1840
+        ],
+        "size_dp": [
+          841,
+          701
+        ],
+        "smallest_width_dp": 701
+      },
+      "fold": {
+        "logical_display_id": 0,
+        "bounds_px": [
+          1080,
+          2092
+        ],
+        "size_dp": [
+          411,
+          797
+        ],
+        "smallest_width_dp": 411
+      },
+      "unfold": {
+        "logical_display_id": 0,
+        "bounds_px": [
+          2208,
+          1840
+        ],
+        "size_dp": [
+          841,
+          701
+        ],
+        "smallest_width_dp": 701
+      }
+    },
+    "recordKeepsDraftAndSavesOnceAcrossDisplays": {
+      "start": {
+        "logical_display_id": 0,
+        "bounds_px": [
+          2208,
+          1840
+        ],
+        "size_dp": [
+          841,
+          701
+        ],
+        "smallest_width_dp": 701
+      },
+      "fold": {
+        "logical_display_id": 0,
+        "bounds_px": [
+          1080,
+          2092
+        ],
+        "size_dp": [
+          411,
+          797
+        ],
+        "smallest_width_dp": 411
+      },
+      "unfold": {
+        "logical_display_id": 0,
+        "bounds_px": [
+          2208,
+          1840
+        ],
+        "size_dp": [
+          841,
+          701
+        ],
+        "smallest_width_dp": 701
+      }
+    },
+    "reportKeepsMonthAndScrollAndSavesFromPicker": {
+      "start": {
+        "logical_display_id": 0,
+        "bounds_px": [
+          2208,
+          1840
+        ],
+        "size_dp": [
+          841,
+          701
+        ],
+        "smallest_width_dp": 701
+      },
+      "fold": {
+        "logical_display_id": 0,
+        "bounds_px": [
+          1080,
+          2092
+        ],
+        "size_dp": [
+          411,
+          797
+        ],
+        "smallest_width_dp": 411
+      },
+      "after-picker": {
+        "logical_display_id": 0,
+        "bounds_px": [
+          2208,
+          1840
+        ],
+        "size_dp": [
+          841,
+          701
+        ],
+        "smallest_width_dp": 701
+      }
+    }
+  },
+  "screenshots": {
+    "detail-inner.png": {
+      "size_px": [
+        2208,
+        1840
+      ],
+      "sha256": "0eee6abece1f7311758b87b699eb3fe06e8ee8275a71887078daa9ad773cc5bc"
+    },
+    "detail-outer.png": {
+      "size_px": [
+        1080,
+        2092
+      ],
+      "sha256": "d489849bae51d990c8ecc82a424ea9b73da41a9fa57a7f60c98b9c157d8f97e2"
+    },
+    "picker-inner.png": {
+      "size_px": [
+        2208,
+        1840
+      ],
+      "sha256": "38a3065c2aba7ada91bf7c977ae4313843654f03b9d9ee855617f25aefa53f16"
+    },
+    "picker-outer.png": {
+      "size_px": [
+        1080,
+        2092
+      ],
+      "sha256": "eb6c1f7dc496cc391988689799f5f039184eadcae5ac4f4a75d9018907c13059"
+    },
+    "record-inner.png": {
+      "size_px": [
+        2208,
+        1840
+      ],
+      "sha256": "aad6c9090dcd33c76e3972ea16c67e82a5bfb47c37216a92c41a76a41d908804"
+    },
+    "record-outer.png": {
+      "size_px": [
+        1080,
+        2092
+      ],
+      "sha256": "8661b117f0f0426f195621e8a11dbc991f0c80183126679ee287b224a47ec4ec"
+    },
+    "report-outer.png": {
+      "size_px": [
+        1080,
+        2092
+      ],
+      "sha256": "37d0347bd6d83f387ab65b0e9615922b5bc3b234759a561f4855c44a9f90814b"
+    }
+  },
+  "passed": 4,
+  "success": true,
+  "settings_restored": true,
+  "posture_restored": true,
+  "unit_tests": {
+    "debug": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "release": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  }
+}

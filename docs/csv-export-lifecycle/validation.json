@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-15",
+  "base_commit": "<private-development-baseline-01>",
+  "unit_tests": {
+    "testDebugUnitTest": {
+      "tests": 30,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "testReleaseUnitTest": {
+      "tests": 30,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "instrumentation": {
+    "tests": 42,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "csv_focused_tests": 6,
+  "focused_recheck_with_memo": 7,
+  "process_restore": {
+    "timestamp": "2026-11-15T04:56:26.284108+00:00",
+    "avd": "AndroidLedger_Visual_1114",
+    "serial": "emulator-5558",
+    "cases": [
+      {
+        "mode": "save",
+        "format": "CSV",
+        "pid_before": "6122",
+        "pid_after": "6586",
+        "pending_csv_sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d",
+        "pending_csv_removed": true,
+        "settings_and_feedback_visible": true,
+        "saved_csv_sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d",
+        "saved_csv_bytes": 35,
+        "data_rows": 0,
+        "destination": "/sdcard/Download/_ledger-csv-lifecycle-20261115-125453.csv"
+      },
+      {
+        "mode": "cancel",
+        "format": "CSV",
+        "pid_before": "6715",
+        "pid_after": "7071",
+        "pending_csv_sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d",
+        "pending_csv_removed": true,
+        "settings_and_feedback_visible": true
+      }
+    ],
+    "passed": true
+  },
+  "apk_sha256": "76a708425aa163007af020b669d9eb5c983ff7a72d0e6b825402cf65bb1aa687",
+  "toolchain": {
+    "AGP": "8.6.1",
+    "Gradle": "8.7",
+    "Kotlin": "2.0.21",
+    "JDK": "17",
+    "JVM target": "17"
+  },
+  "scope": "Real process death occurs while the destination picker is open. Host audit uses an empty ledger; native recreation tests verify populated cross-year and ledger-isolation data. Generation/write-time process death remains follow-up work."
+}

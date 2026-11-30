@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-23",
+  "productionBaseline": "<private-development-baseline-07>",
+  "productionCleanup": "detachCanvasThenRecycle",
+  "toolchain": { "jdk": 17, "gradle": "8.7", "agp": "8.6.1", "kotlin": "2.0.21" },
+  "build": {
+    "command": "gradlew.bat test assembleDebug assembleDebugAndroidTest --offline --max-workers=1 --console=plain",
+    "debugUnitTestsPassed": 43,
+    "releaseUnitTestsPassed": 43,
+    "unitTestFailuresErrorsSkipped": 0,
+    "roomSchemaVersion": 8,
+    "roomSchemaSha256": "daa9a151c476c08bd5a3b5bbbb4a881d609aa4167cc5a1029a646763daf0b05e",
+    "comparisonAppSha256": "c4e56d6eb2ab014eed7935d90c3625e21cef265f6833ab70f0329051af54f01f",
+    "adoptedAppSha256WithAndWithoutOptIn": "e644b6eb10d9daba63848c737899ae931e21cb94b9449f058de22027a1454e93",
+    "defaultTestApkSha256": "99da086af92ed6e0e11d6350a6f3e458ea568435be758439b2dbc3b17f0e3254",
+    "optInTestApkSha256": "08f9f901a24225555905fd0efe676a79f3b781e2b50c8648060ecadd1c93828a",
+    "comparisonCaseInAppDex": false,
+    "comparisonCaseInDefaultTestDex": false
+  },
+  "measurement": {
+    "test": "LargeLedgerPerformanceTest#compareReportExportMemory",
+    "api37": {
+      "avd": "CsvReadClean",
+      "serial": "emulator-5564",
+      "buildId": "CE2A.260420.019",
+      "screen": "1080x2400",
+      "densityDpi": 420,
+      "smokeRoundsPassed": 4,
+      "independentProcesses": 8,
+      "pairedBlocks": 4,
+      "roundsPerProcess": 4,
+      "roundsPassed": 32,
+      "idleAtHomeMs": 30000,
+      "pngBytes": 353241
+    },
+    "api28": {
+      "avd": "AndroidLedger_Index_API28",
+      "serial": "emulator-5568",
+      "spotCheckProcesses": 2,
+      "spotCheckRoundsPassed": 4,
+      "pngBytes": 347890
+    },
+    "pngBytesIdenticalBetweenPathsOnEachApi": true,
+    "originalBusinessTablesAndSelectionPreserved": true,
+    "originalExportCacheRestoredByApp": true,
+    "results": "results.json"
+  },
+  "regression": {
+    "api37": {
+      "passed": 14,
+      "tests": [
+        "MonthlyReportExportTest",
+        "MonthlyReportLifecycleTest",
+        "MonthlyReportShareLifecycleTest",
+        "BillReportLayersTest#monthlyAggregatesAndPngMatchTheFullRowsIncludingCrossYearChanges",
+        "ExportGenerationInterruptionTest#pngRotationDuringRenderingPreservesOneWriterAndItsBytes",
+        "ExportGenerationInterruptionTest#pngRenderFailureRemovesPartialOutputAndAllowsRetry"
+      ]
+    },
+    "api28": {
+      "passed": 2,
+      "tests": [
+        "BillReportLayersTest#monthlyAggregatesAndPngMatchTheFullRowsIncludingCrossYearChanges",
+        "MonthlyReportExportTest#rendersFullPngAndSharesOnlyTheReportWithReadAccess"
+      ]
+    }
+  }
+}

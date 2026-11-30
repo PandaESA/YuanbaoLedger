@@ -1,0 +1,421 @@
+{
+  "api": 37,
+  "device": "sdk_gphone64_x86_64",
+  "buildType": "debug",
+  "month": "2026-11",
+  "backendSamples": [
+    {
+      "rows": 10000,
+      "alongsideDetails": false,
+      "yearSummaryMs": 12.162551,
+      "summaryRows": 3,
+      "round": 0
+    },
+    {
+      "rows": 10000,
+      "alongsideDetails": true,
+      "currentYearMs": 137.882869,
+      "previousYearMs": 209.76105,
+      "currentYearRows": 4579,
+      "previousYearRows": 5004,
+      "achievementDaysMs": 12.880203,
+      "monthlyGroupingMs": 33.323938,
+      "yearSummaryMs": 38.938481,
+      "summaryRows": 3,
+      "round": 0
+    },
+    {
+      "rows": 50000,
+      "alongsideDetails": false,
+      "yearSummaryMs": 100.003682,
+      "summaryRows": 3,
+      "round": 0
+    },
+    {
+      "rows": 50000,
+      "alongsideDetails": true,
+      "currentYearMs": 1300.556666,
+      "previousYearMs": 1273.769765,
+      "currentYearRows": 22913,
+      "previousYearRows": 25003,
+      "achievementDaysMs": 71.993644,
+      "monthlyGroupingMs": 122.97068,
+      "yearSummaryMs": 170.588402,
+      "summaryRows": 3,
+      "round": 0
+    },
+    {
+      "rows": 50000,
+      "alongsideDetails": true,
+      "currentYearMs": 532.943038,
+      "previousYearMs": 581.004977,
+      "currentYearRows": 22913,
+      "previousYearRows": 25003,
+      "achievementDaysMs": 17.33371,
+      "monthlyGroupingMs": 65.784658,
+      "yearSummaryMs": 103.640751,
+      "summaryRows": 3,
+      "round": 1
+    },
+    {
+      "rows": 50000,
+      "alongsideDetails": false,
+      "yearSummaryMs": 59.03832,
+      "summaryRows": 3,
+      "round": 1
+    },
+    {
+      "rows": 10000,
+      "alongsideDetails": true,
+      "currentYearMs": 255.615882,
+      "previousYearMs": 253.009887,
+      "currentYearRows": 4579,
+      "previousYearRows": 5004,
+      "achievementDaysMs": 255.407192,
+      "monthlyGroupingMs": 16.982548,
+      "yearSummaryMs": 252.330079,
+      "summaryRows": 3,
+      "round": 1
+    },
+    {
+      "rows": 10000,
+      "alongsideDetails": false,
+      "yearSummaryMs": 41.366691,
+      "summaryRows": 3,
+      "round": 1
+    },
+    {
+      "rows": 10000,
+      "alongsideDetails": false,
+      "yearSummaryMs": 21.074181,
+      "summaryRows": 3,
+      "round": 2
+    },
+    {
+      "rows": 10000,
+      "alongsideDetails": true,
+      "currentYearMs": 102.523424,
+      "previousYearMs": 61.12659,
+      "currentYearRows": 4579,
+      "previousYearRows": 5004,
+      "achievementDaysMs": 12.618905,
+      "monthlyGroupingMs": 8.654192,
+      "yearSummaryMs": 26.007615,
+      "summaryRows": 3,
+      "round": 2
+    },
+    {
+      "rows": 50000,
+      "alongsideDetails": false,
+      "yearSummaryMs": 52.779962,
+      "summaryRows": 3,
+      "round": 2
+    },
+    {
+      "rows": 50000,
+      "alongsideDetails": true,
+      "currentYearMs": 550.658367,
+      "previousYearMs": 630.381994,
+      "currentYearRows": 22913,
+      "previousYearRows": 25003,
+      "achievementDaysMs": 20.13804,
+      "monthlyGroupingMs": 48.134892,
+      "yearSummaryMs": 93.00755,
+      "summaryRows": 3,
+      "round": 2
+    },
+    {
+      "rows": 50000,
+      "alongsideDetails": true,
+      "currentYearMs": 683.974281,
+      "previousYearMs": 703.720967,
+      "currentYearRows": 22913,
+      "previousYearRows": 25003,
+      "achievementDaysMs": 23.485799,
+      "monthlyGroupingMs": 45.959188,
+      "yearSummaryMs": 139.620248,
+      "summaryRows": 3,
+      "round": 3
+    },
+    {
+      "rows": 50000,
+      "alongsideDetails": false,
+      "yearSummaryMs": 60.321782,
+      "summaryRows": 3,
+      "round": 3
+    },
+    {
+      "rows": 10000,
+      "alongsideDetails": true,
+      "currentYearMs": 179.93011,
+      "previousYearMs": 133.300075,
+      "currentYearRows": 4579,
+      "previousYearRows": 5004,
+      "achievementDaysMs": 133.260209,
+      "monthlyGroupingMs": 23.829647,
+      "yearSummaryMs": 150.161409,
+      "summaryRows": 3,
+      "round": 3
+    },
+    {
+      "rows": 10000,
+      "alongsideDetails": false,
+      "yearSummaryMs": 72.758769,
+      "summaryRows": 3,
+      "round": 3
+    },
+    {
+      "rows": 10000,
+      "alongsideDetails": false,
+      "yearSummaryMs": 13.679986,
+      "summaryRows": 3,
+      "round": 4
+    },
+    {
+      "rows": 10000,
+      "alongsideDetails": true,
+      "currentYearMs": 77.919321,
+      "previousYearMs": 54.783881,
+      "currentYearRows": 4579,
+      "previousYearRows": 5004,
+      "achievementDaysMs": 11.531098,
+      "monthlyGroupingMs": 13.722813,
+      "yearSummaryMs": 17.7451,
+      "summaryRows": 3,
+      "round": 4
+    },
+    {
+      "rows": 50000,
+      "alongsideDetails": false,
+      "yearSummaryMs": 40.354796,
+      "summaryRows": 3,
+      "round": 4
+    },
+    {
+      "rows": 50000,
+      "alongsideDetails": true,
+      "currentYearMs": 492.072937,
+      "previousYearMs": 550.449309,
+      "currentYearRows": 22913,
+      "previousYearRows": 25003,
+      "achievementDaysMs": 16.91128,
+      "monthlyGroupingMs": 45.981415,
+      "yearSummaryMs": 100.575725,
+      "summaryRows": 3,
+      "round": 4
+    },
+    {
+      "rows": 50000,
+      "alongsideDetails": true,
+      "currentYearMs": 573.230825,
+      "previousYearMs": 640.69456,
+      "currentYearRows": 22913,
+      "previousYearRows": 25003,
+      "achievementDaysMs": 17.395096,
+      "monthlyGroupingMs": 61.728757,
+      "yearSummaryMs": 91.392702,
+      "summaryRows": 3,
+      "round": 5
+    },
+    {
+      "rows": 50000,
+      "alongsideDetails": false,
+      "yearSummaryMs": 40.946139,
+      "summaryRows": 3,
+      "round": 5
+    },
+    {
+      "rows": 10000,
+      "alongsideDetails": true,
+      "currentYearMs": 293.745072,
+      "previousYearMs": 308.62347,
+      "currentYearRows": 4579,
+      "previousYearRows": 5004,
+      "achievementDaysMs": 314.532412,
+      "monthlyGroupingMs": 36.257806,
+      "yearSummaryMs": 282.223798,
+      "summaryRows": 3,
+      "round": 5
+    },
+    {
+      "rows": 10000,
+      "alongsideDetails": false,
+      "yearSummaryMs": 53.518438,
+      "summaryRows": 3,
+      "round": 5
+    }
+  ],
+  "uiSamples": [
+    {
+      "rows": 10000,
+      "round": 0,
+      "reopen": false,
+      "shellMs": 1354.274603,
+      "annualDataMs": 1361.293204
+    },
+    {
+      "rows": 10000,
+      "round": 0,
+      "reopen": true,
+      "shellMs": 928.704244,
+      "annualDataMs": 935.275121
+    },
+    {
+      "rows": 50000,
+      "round": 0,
+      "reopen": false,
+      "shellMs": 614.815246,
+      "annualDataMs": 632.424679
+    },
+    {
+      "rows": 50000,
+      "round": 0,
+      "reopen": true,
+      "shellMs": 937.639284,
+      "annualDataMs": 948.623132
+    },
+    {
+      "rows": 50000,
+      "round": 1,
+      "reopen": false,
+      "shellMs": 555.306691,
+      "annualDataMs": 708.424033
+    },
+    {
+      "rows": 50000,
+      "round": 1,
+      "reopen": true,
+      "shellMs": 901.968458,
+      "annualDataMs": 907.314042
+    },
+    {
+      "rows": 10000,
+      "round": 1,
+      "reopen": false,
+      "shellMs": 573.625551,
+      "annualDataMs": 578.999775
+    },
+    {
+      "rows": 10000,
+      "round": 1,
+      "reopen": true,
+      "shellMs": 961.122251,
+      "annualDataMs": 989.26088
+    },
+    {
+      "rows": 10000,
+      "round": 2,
+      "reopen": false,
+      "shellMs": 739.463044,
+      "annualDataMs": 757.293925
+    },
+    {
+      "rows": 10000,
+      "round": 2,
+      "reopen": true,
+      "shellMs": 869.19028,
+      "annualDataMs": 875.918352
+    },
+    {
+      "rows": 50000,
+      "round": 2,
+      "reopen": false,
+      "shellMs": 592.647969,
+      "annualDataMs": 607.204516
+    },
+    {
+      "rows": 50000,
+      "round": 2,
+      "reopen": true,
+      "shellMs": 893.125251,
+      "annualDataMs": 896.294293
+    },
+    {
+      "rows": 50000,
+      "round": 3,
+      "reopen": false,
+      "shellMs": 506.590878,
+      "annualDataMs": 648.517348
+    },
+    {
+      "rows": 50000,
+      "round": 3,
+      "reopen": true,
+      "shellMs": 799.004509,
+      "annualDataMs": 824.168769
+    },
+    {
+      "rows": 10000,
+      "round": 3,
+      "reopen": false,
+      "shellMs": 652.984607,
+      "annualDataMs": 671.285545
+    },
+    {
+      "rows": 10000,
+      "round": 3,
+      "reopen": true,
+      "shellMs": 668.906197,
+      "annualDataMs": 675.211789
+    },
+    {
+      "rows": 10000,
+      "round": 4,
+      "reopen": false,
+      "shellMs": 621.302466,
+      "annualDataMs": 637.673293
+    },
+    {
+      "rows": 10000,
+      "round": 4,
+      "reopen": true,
+      "shellMs": 709.977754,
+      "annualDataMs": 712.582511
+    },
+    {
+      "rows": 50000,
+      "round": 4,
+      "reopen": false,
+      "shellMs": 570.129078,
+      "annualDataMs": 578.368128
+    },
+    {
+      "rows": 50000,
+      "round": 4,
+      "reopen": true,
+      "shellMs": 785.075377,
+      "annualDataMs": 786.997246
+    },
+    {
+      "rows": 50000,
+      "round": 5,
+      "reopen": false,
+      "shellMs": 505.319669,
+      "annualDataMs": 663.579848
+    },
+    {
+      "rows": 50000,
+      "round": 5,
+      "reopen": true,
+      "shellMs": 782.153537,
+      "annualDataMs": 786.150871
+    },
+    {
+      "rows": 10000,
+      "round": 5,
+      "reopen": false,
+      "shellMs": 643.631265,
+      "annualDataMs": 652.627197
+    },
+    {
+      "rows": 10000,
+      "round": 5,
+      "reopen": true,
+      "shellMs": 640.46867,
+      "annualDataMs": 642.641935
+    }
+  ],
+  "passed": true,
+  "originalDataUnchanged": true,
+  "originalSelectionRestored": true
+}

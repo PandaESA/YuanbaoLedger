@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.yuanbao.ledger.AccountTypeDataTest" tests="95" failures="1" errors="0" skipped="0" time="696.369" timestamp="2026-11-20T01:42:52" hostname="localhost">
+  <properties>
+    <property name="device" value="LedgerFeature(AVD) - 17" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="migrationKeepsNamesBalancesAndHistoryWithConservativeLegacyTypes" classname="com.yuanbao.ledger.AccountTypeDataTest" time="0.132" />
+  <testcase name="accountTypeSurvivesRenameAndBalancesRemainLedgerScoped" classname="com.yuanbao.ledger.AccountTypeDataTest" time="0.023" />
+  <testcase name="migrationBackfillsTimestampedBalancesPerLedger" classname="com.yuanbao.ledger.AssetSnapshotMigrationTest" time="0.08" />
+  <testcase name="duplicateNamedCategoriesHaveSeparateRankingsAndDrilldown" classname="com.yuanbao.ledger.ChartAssetUiTest" time="15.422" />
+  <testcase name="accountChoicesValidatePrecisionAndDisplayNegativeNetWorth" classname="com.yuanbao.ledger.ChartAssetUiTest" time="17.503">
+    <failure>java.lang.AssertionError: Failed: assertExists.
+Reason: Expected exactly '1' node but could not find any node that satisfies: (ContentDescription = '账户分组 CREDIT_CARD' (ignoreCase: false))
+
+at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow(SemanticsNodeInteraction.kt:178)
+at androidx.compose.ui.test.SemanticsNodeInteraction.fetchOneOrThrow$default(SemanticsNodeInteraction.kt:150)
+at androidx.compose.ui.test.SemanticsNodeInteraction.assertExists(SemanticsNodeInteraction.kt:125)
+at androidx.compose.ui.test.SemanticsNodeInteraction.assertExists$default(SemanticsNodeInteraction.kt:124)
+at com.yuanbao.ledger.ChartAssetUiTest.accountChoicesValidatePrecisionAndDisplayNegativeNetWorth(ChartAssetUiTest.kt:106)
+</failure>
+  </testcase>
+  <testcase name="recreatedActivitySavesAllSelectedLedgerRowsToRealDocument" classname="com.yuanbao.ledger.CsvExportLifecycleTest" time="19.542" />
+  <testcase name="recreatedActivityCancelsSelectionAndAllowsRetry" classname="com.yuanbao.ledger.CsvExportLifecycleTest" time="15.722" />
+  <testcase name="restoredSelectionWritesOriginalSnapshotWithoutRequeryOrDuplicatePreparation" classname="com.yuanbao.ledger.CsvExportStateTest" time="0.113" />
+  <testcase name="missingCachedSnapshotIsRetryableAndNeverReportsSuccess" classname="com.yuanbao.ledger.CsvExportStateTest" time="0.058" />
+  <testcase name="interruptedPreparationAfterRestoreDoesNotLeaveExportDisabled" classname="com.yuanbao.ledger.CsvExportStateTest" time="0.004" />
+  <testcase name="writeFailureRemovesSnapshotAndPermitsNewExport" classname="com.yuanbao.ledger.CsvExportStateTest" time="0.083" />
+  <testcase name="requiresReviewAgainWhenCategoryOrDuplicatesChange" classname="com.yuanbao.ledger.CsvImportDataTest" time="0.032" />
+  <testcase name="migratesV6AndV7AndPreservesExistingBills" classname="com.yuanbao.ledger.CsvImportDataTest" time="0.157" />
+  <testcase name="failedWriteRollsBackNewLedgerCategoryBillsAndReceipt" classname="com.yuanbao.ledger.CsvImportDataTest" time="0.031" />
+  <testcase name="rejectsOverflowInAffectedYearAndCrossYearWeek" classname="com.yuanbao.ledger.CsvImportDataTest" time="0.057" />
+  <testcase name="flagsOnlyExistingMultiplicityAndRejectsExactRepeatPerLedger" classname="com.yuanbao.ledger.CsvImportDataTest" time="0.034" />
+  <testcase name="writesNormalBillsAndKeepsExistingBudgetAssetAndOtherLedgerScoped" classname="com.yuanbao.ledger.CsvImportDataTest" time="0.056" />
+  <testcase name="checksTargetCurrencyBeforeReviewAndWrite" classname="com.yuanbao.ledger.CsvImportDataTest" time="0.032" />
+  <testcase name="guideInvalidFileRetryReviewAndRealBillsAcrossActivityRecreation" classname="com.yuanbao.ledger.CsvImportUiTest" time="25.521" />
+  <testcase name="yearBillSummariesIncludeAllYearsAndKeepLedgersSeparate" classname="com.yuanbao.ledger.DefaultCategorySeedTest" time="0.234" />
+  <testcase name="seedsReferenceCategoriesOnceForANewInstall" classname="com.yuanbao.ledger.DefaultCategorySeedTest" time="0.03" />
+  <testcase name="reportDayCountsIncludeAllHistoryButExcludeOtherLedgersAndFutureDates" classname="com.yuanbao.ledger.DefaultCategorySeedTest" time="0.124" />
+  <testcase name="disabledCategoriesCanBeRestoredAndStayOutOfTheRecordPicker" classname="com.yuanbao.ledger.DefaultCategorySeedTest" time="0.06" />
+  <testcase name="addsMissingDefaultsToAnExistingInstallWithoutChangingItsOrder" classname="com.yuanbao.ledger.DefaultCategorySeedTest" time="0.058" />
+  <testcase name="restoredGenerationNeverDeletesFilesOutsideItsOwnCacheDirectory" classname="com.yuanbao.ledger.ExportGenerationInterruptionTest" time="8.085" />
+  <testcase name="pngRotationDuringRenderingPreservesOneWriterAndItsBytes" classname="com.yuanbao.ledger.ExportGenerationInterruptionTest" time="8.617" />
+  <testcase name="interruptedPngGenerationRemovesItsPartialSnapshot" classname="com.yuanbao.ledger.ExportGenerationInterruptionTest" time="7.803" />
+  <testcase name="completedCsvRestoresFromAnOlderPreparingCheckpointWithoutRequery" classname="com.yuanbao.ledger.ExportGenerationInterruptionTest" time="7.702" />
+  <testcase name="completedPngRestoresItsShareActionWithoutRenderingAgain" classname="com.yuanbao.ledger.ExportGenerationInterruptionTest" time="8.067" />
+  <testcase name="pngRenderFailureRemovesPartialOutputAndAllowsRetry" classname="com.yuanbao.ledger.ExportGenerationInterruptionTest" time="7.353" />
+  <testcase name="interruptedCsvGenerationRemovesItsPartialSnapshot" classname="com.yuanbao.ledger.ExportGenerationInterruptionTest" time="7.65" />
+  <testcase name="csvRotationDuringQueryPreservesOneGenerationAndTheOriginalRows" classname="com.yuanbao.ledger.ExportGenerationInterruptionTest" time="8.891" />
+  <testcase name="completedPngRestoresItsSaveActionWithoutRenderingAgain" classname="com.yuanbao.ledger.ExportGenerationInterruptionTest" time="8.831" />
+  <testcase name="csvQueryFailureCleansItsOperationAndAllowsRetry" classname="com.yuanbao.ledger.ExportGenerationInterruptionTest" time="7.539" />
+  <testcase name="interruptedStagedCsvIsCleanedAndCanBeRetried" classname="com.yuanbao.ledger.ExportGenerationInterruptionTest" time="7.388" />
+  <testcase name="interruptedStagedPngIsCleanedAndCanBeRetried" classname="com.yuanbao.ledger.ExportGenerationInterruptionTest" time="7.446" />
+  <testcase name="pngFailedWriteRemovesNewPartialDocumentAndAllowsRetry" classname="com.yuanbao.ledger.ExportWriteInterruptionTest" time="7.737" />
+  <testcase name="pngProviderRefusingCleanupReportsIncompleteTarget" classname="com.yuanbao.ledger.ExportWriteInterruptionTest" time="8.244" />
+  <testcase name="pngCompletedBackgroundWriteRestoresItsOutcome" classname="com.yuanbao.ledger.ExportWriteInterruptionTest" time="7.445" />
+  <testcase name="csvProviderRefusingCleanupReportsIncompleteTarget" classname="com.yuanbao.ledger.ExportWriteInterruptionTest" time="7.589" />
+  <testcase name="pngRotationWhileWritingPreservesTheRunningCopy" classname="com.yuanbao.ledger.ExportWriteInterruptionTest" time="8.554" />
+  <testcase name="csvRotationWhileWritingPreservesTheRunningCopy" classname="com.yuanbao.ledger.ExportWriteInterruptionTest" time="7.421" />
+  <testcase name="csvCompletedBackgroundWriteRestoresItsOutcome" classname="com.yuanbao.ledger.ExportWriteInterruptionTest" time="8.081" />
+  <testcase name="csvFailedWriteRemovesNewPartialDocumentAndAllowsRetry" classname="com.yuanbao.ledger.ExportWriteInterruptionTest" time="8.1" />
+  <testcase name="retainsLegacyYenAmountsAndRejectsNewFractionsInBudgetsAndAssets" classname="com.yuanbao.ledger.LedgerCurrencyDataTest" time="0.005" />
+  <testcase name="everyCurrencyPersistsWithItsAndroidPrecision" classname="com.yuanbao.ledger.LedgerCurrencyDataTest" time="0.062" />
+  <testcase name="selectsCurrenciesFromTheFullListAndRecordsWholeAndDecimalAmounts" classname="com.yuanbao.ledger.LedgerCurrencyUiTest" time="20.112" />
+  <testcase name="deletingActiveLedgerClearsOnlyItsDataAndSelectsAReplacement" classname="com.yuanbao.ledger.LedgerManagementDataTest" time="0.207" />
+  <testcase name="aFailedDeletionRestoresTransactionsAndMemos" classname="com.yuanbao.ledger.LedgerManagementDataTest" time="0.068" />
+  <testcase name="updatesDetailsInPlaceAndProtectsCurrencyOnceAmountsExist" classname="com.yuanbao.ledger.LedgerManagementDataTest" time="0.046" />
+  <testcase name="longPressEditsLedgerAndRequiresConfirmationBeforeDeleting" classname="com.yuanbao.ledger.LedgerManagementUiTest" time="14.279" />
+  <testcase name="referenceCategoriesCanBeDisabledAndRestoredFromManager" classname="com.yuanbao.ledger.LedgerNavigationUiTest" time="11.271" />
+  <testcase name="changingBudgetPeriodClearsUnsavedDraft" classname="com.yuanbao.ledger.LedgerNavigationUiTest" time="10.404" />
+  <testcase name="detailMonthPickerSelectsYearAndMonthWithoutKeyboardInput" classname="com.yuanbao.ledger.LedgerNavigationUiTest" time="8.438" />
+  <testcase name="assetDeleteRequiresConfirmationAndCancelKeepsAsset" classname="com.yuanbao.ledger.LedgerNavigationUiTest" time="12.029" />
+  <testcase name="yearAndMonthReportsOpenLargeMonthTailAndIncomeComparison" classname="com.yuanbao.ledger.LedgerNavigationUiTest" time="16.159" />
+  <testcase name="incomeRecordKeepsSelectedDateAndMemoAndOffersMemoHistory" classname="com.yuanbao.ledger.LedgerNavigationUiTest" time="14.695" />
+  <testcase name="budgetPageOpensAsFullScreenAndReturnsToDetail" classname="com.yuanbao.ledger.LedgerNavigationUiTest" time="8.916" />
+  <testcase name="recordShowsEmptyStateWhenAllIncomeCategoriesAreDisabled" classname="com.yuanbao.ledger.LedgerNavigationUiTest" time="15.213" />
+  <testcase name="annualBillPickerChangesYearWithoutKeyboardInput" classname="com.yuanbao.ledger.LedgerNavigationUiTest" time="10.171" />
+  <testcase name="interruptedGenerationAfterRestorationOffersRetry" classname="com.yuanbao.ledger.MonthlyReportExportTest" time="3.859" />
+  <testcase name="cancellingDocumentSelectionLeavesNoPartialFileAndAllowsRetry" classname="com.yuanbao.ledger.MonthlyReportExportTest" time="2.993" />
+  <testcase name="writeFailureIsReportedAndAllowsRetry" classname="com.yuanbao.ledger.MonthlyReportExportTest" time="3.773" />
+  <testcase name="restoredPendingSaveWritesOriginalPngAfterDisplayedMonthChanges" classname="com.yuanbao.ledger.MonthlyReportExportTest" time="4.808" />
+  <testcase name="saveButtonWritesTheGeneratedPngToTheChosenDocument" classname="com.yuanbao.ledger.MonthlyReportExportTest" time="2.11" />
+  <testcase name="rendersFullPngAndSharesOnlyTheReportWithReadAccess" classname="com.yuanbao.ledger.MonthlyReportExportTest" time="2.126" />
+  <testcase name="missingCachedPngAfterRestorationReportsRetryInsteadOfSuccess" classname="com.yuanbao.ledger.MonthlyReportExportTest" time="4.211" />
+  <testcase name="pendingDocumentCancellationSurvivesActivityRecreation" classname="com.yuanbao.ledger.MonthlyReportLifecycleTest" time="12.078" />
+  <testcase name="cancellingShareAfterCallerRecreationKeepsTheSnapshotAndRestoresButtons" classname="com.yuanbao.ledger.MonthlyReportShareLifecycleTest" time="17.964" />
+  <testcase name="unsharedReportCannotBeOpenedByTheReceivingUid" classname="com.yuanbao.ledger.MonthlyReportShareLifecycleTest" time="6.753" />
+  <testcase name="chooserAndReceiverRotationPreserveOneReadOnlyOriginalAttachment" classname="com.yuanbao.ledger.MonthlyReportShareLifecycleTest" time="18.006" />
+  <testcase name="allBudgetInputsRejectPrecisionLossAndOverflow" classname="com.yuanbao.ledger.PageVisualAuditTest" time="16.43" />
+  <testcase name="longNamesAndLargeAmountsRemainReadable" classname="com.yuanbao.ledger.PageVisualAuditTest" time="22.906" />
+  <testcase name="referencePagesRemainReachable" classname="com.yuanbao.ledger.PageVisualAuditTest" time="45.926" />
+  <testcase name="homeDiscoverAndSettingsShowRealLedgerData" classname="com.yuanbao.ledger.PageVisualAuditTest" time="35.627" />
+  <testcase name="lateLedgerLoadsCategoriesAndExistingDraftKeepsItsLedger" classname="com.yuanbao.ledger.RecordFormLoadingUiTest" time="4.601" />
+  <testcase name="backgroundPauseAndRecreationContinueAtCurrentProgress" classname="com.yuanbao.ledger.StartupUiTest" time="9.163" />
+  <testcase name="coldLaunchPlaysOfflineSceneAndReleasesWebViewBeforeHomeUse" classname="com.yuanbao.ledger.StartupUiTest" time="7.031" />
+  <testcase name="localAssetAllowlistRejectsFilesExternalHostsAndUnrelatedAppAssets" classname="com.yuanbao.ledger.StartupUiTest" time="0.006" />
+  <testcase name="missingPackagedPageFallsBackWithoutBlockingTheApp" classname="com.yuanbao.ledger.StartupUiTest" time="2.339" />
+  <testcase name="backDuringStartupEntersHomeAndResumeDoesNotReplay" classname="com.yuanbao.ledger.StartupUiTest" time="3.849" />
+  <testcase name="exportedSchemaMatchesFreshInstallAndKeepsAllBusinessRows" classname="com.yuanbao.ledger.TransactionIndexMigrationTest" time="0.261" />
+  <testcase name="realDaoQueriesUseTheExpectedIndexesAfterUpgrade" classname="com.yuanbao.ledger.TransactionIndexMigrationTest" time="0.119" />
+  <testcase name="productionOpenerMigratesV6AndKeepsTieOrderAndLedgerBoundaries" classname="com.yuanbao.ledger.TransactionIndexMigrationTest" time="0.124" />
+  <testcase name="chartLongPressAndDragShowExactDatesZeroAndLastPointAndResetOnPeriodChange" classname="com.yuanbao.ledger.TransactionInteractionUiTest" time="8.059" />
+  <testcase name="deleteCanBeCancelledFromMenuAndConfirmedFromDetail" classname="com.yuanbao.ledger.TransactionInteractionUiTest" time="8.743" />
+  <testcase name="pieAndCategoryTrendSupportLongPress" classname="com.yuanbao.ledger.TransactionInteractionUiTest" time="8.037" />
+  <testcase name="assetChartShowsFullDatesAndResetsAfterChangingPeriod" classname="com.yuanbao.ledger.TransactionInteractionUiTest" time="8.377" />
+  <testcase name="editChangesTypeCategoryAmountDateAndMemoWithoutInserting" classname="com.yuanbao.ledger.TransactionInteractionUiTest" time="11.487" />
+  <testcase name="disabledOriginalCategoryRemainsSelectedAndSaveUpdatesSameBill" classname="com.yuanbao.ledger.TransactionInteractionUiTest" time="7.991" />
+  <testcase name="menuDetailAndEditReuseFormAndRetainDraftAcrossRecreation" classname="com.yuanbao.ledger.TransactionInteractionUiTest" time="9.002" />
+  <testcase name="updatePreservesIdentityAndCreationAndRefreshesAllAggregates" classname="com.yuanbao.ledger.TransactionMutationTest" time="0.004" />
+  <testcase name="retainedDisabledCategoryCanBeEditedButCannotBeAssignedToAnotherBill" classname="com.yuanbao.ledger.TransactionMutationTest" time="0.034" />
+  <testcase name="crossLedgerUpdateDeleteAndMismatchedCategoriesAreRejected" classname="com.yuanbao.ledger.TransactionMutationTest" time="0.021" />
+  <testcase name="repeatedEditsKeepTenMemosInTheirCategoryAndLedger" classname="com.yuanbao.ledger.TransactionMutationTest" time="0.083" />
+</testsuite>

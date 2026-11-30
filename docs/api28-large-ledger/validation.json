@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-22",
+  "productionBaseline": "<private-development-baseline-04>",
+  "device": {
+    "avd": "AndroidLedger_Index_API28",
+    "serial": "emulator-5568",
+    "api": 28,
+    "buildId": "PSR1.180720.122",
+    "screen": "1080x1920",
+    "densityDpi": 420,
+    "virtualCpuCount": 4,
+    "ramGiB": 2,
+    "gpu": "swiftshader_indirect",
+    "sqlite": "3.22.0"
+  },
+  "toolchain": { "jdk": 17, "gradle": "8.7", "agp": "8.6.1", "kotlin": "2.0.21" },
+  "build": {
+    "command": "gradlew.bat test assembleDebug assembleDebugAndroidTest --offline --max-workers=1 --console=plain",
+    "debugUnitTestsPassed": 43,
+    "releaseUnitTestsPassed": 43,
+    "unitTestFailuresErrorsSkipped": 0,
+    "roomSchemaVersion": 8,
+    "roomSchemaSha256": "daa9a151c476c08bd5a3b5bbbb4a881d609aa4167cc5a1029a646763daf0b05e",
+    "appSha256WithAndWithoutOptIn": "398799abe8e260382f7f2c0d7a844d76c57dee089dfbf0526c1eb87655f1b903",
+    "defaultTestApkSha256": "99da086af92ed6e0e11d6350a6f3e458ea568435be758439b2dbc3b17f0e3254",
+    "optInSuiteTestApkSha256": "435933e407aee3d61f22aa51efa8cde0852014b6c311810f9e1dabd3d582c0a3",
+    "optInCsvRetestApkSha256": "6c5b25644a93f97b4d76ed7bfaa53140e244ac7f8414232e13bc057deb1f4db2",
+    "performanceClassInAppDex": false,
+    "performanceClassInDefaultTestDex": false
+  },
+  "measurement": {
+    "groupsPassed": 9,
+    "groupsFailed": 0,
+    "systemColdLaunches": 6,
+    "instrumentedColdLaunches": 6,
+    "sameProcessActivityRestarts": 6,
+    "chartNavigationSamples": 18,
+    "monthReportNavigationSamples": 6,
+    "budgetNavigationSamples": 42,
+    "spreadCsvSamplesAfterSplash": 6,
+    "denseCsvPairedRoundsPerSize": 5,
+    "orderedMonthReportRowsVerified": 10000,
+    "originalBusinessTablesAndSelectionVerified": true,
+    "setupAttemptFailure": "Restricted host process could not read the emulator console identity. Retried before sampling.",
+    "csvRetest": "Retained only the six samples measured after the app startup overlay finished.",
+    "results": "results.json"
+  },
+  "regression": {
+    "api28": {
+      "passed": 6,
+      "tests": [
+        "BillReportLayersTest#pagingRefreshesSummaryAndWindowTogetherAfterMovingAndDeletingRows",
+        "BillReportLayersTest#chartCategoryWindowRefreshesAfterCrossPeriodEditAndDelete",
+        "BudgetOverviewDataTest",
+        "CsvPagedExportTest",
+        "CsvExportLifecycleTest#recreatedActivitySavesAllSelectedLedgerRowsToRealDocument"
+      ]
+    },
+    "api37": {
+      "passed": 1,
+      "tests": ["CsvExportLifecycleTest#recreatedActivitySavesAllSelectedLedgerRowsToRealDocument"]
+    }
+  }
+}

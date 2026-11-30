@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="com.yuanbao.ledger.MonthlyReportShareLifecycleTest" tests="3" failures="0" errors="0" skipped="0"><testcase name="cancellingShareAfterCallerRecreationKeepsTheSnapshotAndRestoresButtons" classname="com.yuanbao.ledger.MonthlyReportShareLifecycleTest" time="14.879" />
+  <testcase name="unsharedReportCannotBeOpenedByTheReceivingUid" classname="com.yuanbao.ledger.MonthlyReportShareLifecycleTest" time="6.926" />
+  <testcase name="chooserAndReceiverRotationPreserveOneReadOnlyOriginalAttachment" classname="com.yuanbao.ledger.MonthlyReportShareLifecycleTest" time="13.019" />
+  </testsuite>

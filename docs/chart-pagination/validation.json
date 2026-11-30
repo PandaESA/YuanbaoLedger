@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-21",
+  "productionBaseline": "<private-development-baseline-19>",
+  "toolchain": { "jdk": 17, "gradle": "8.7", "agp": "8.6.1", "kotlin": "2.0.21" },
+  "build": {
+    "command": "gradlew.bat test assembleDebug assembleDebugAndroidTest --offline --max-workers=1 --console=plain",
+    "debugUnitTestsPassed": 43,
+    "releaseUnitTestsPassed": 43,
+    "unitTestFailuresErrorsSkipped": 0,
+    "appSha256WithAndWithoutOptIn": "17bbb0646f48d19c545e77b92377279e2fd10d41c139186c39a2cb73560b7e95",
+    "optInTestApkSha256": "db19c98c836bef38f0ed2196093e76a984819bbbff41684aa54dc6cfc9f6a148",
+    "defaultTestApkSha256": "bf6893b563740a8a84f205218e97d9ad69dd3a8f2ae4d338177f603f430e1116",
+    "schemaVersion": 8,
+    "schemaSha256": "daa9a151c476c08bd5a3b5bbbb4a881d609aa4167cc5a1029a646763daf0b05e",
+    "performanceClassInAppDex": false,
+    "performanceClassInDefaultTestDex": false
+  },
+  "measurement": {
+    "avd": "CsvReadClean",
+    "serial": "emulator-5564",
+    "api": 37,
+    "backendSamples": 36,
+    "uiSamples": 18,
+    "currencyPeriodAndTypeCases": 12,
+    "crossPeriodMutationVerified": true,
+    "categoryPeriodSwitchVerified": true,
+    "originalBusinessTablesAndSelectionPreserved": true,
+    "tests": [
+      "ChartReadPerformanceTest#compareChartReads",
+      "ChartReadPerformanceTest#measureProductionChartNavigation"
+    ],
+    "baseline": "../chart-read-readiness/results.json",
+    "results": "results.json"
+  },
+  "instrumentation": {
+    "api37": {
+      "avd": "CsvReadClean",
+      "passed": 21,
+      "tests": [
+        "BillReportLayersTest",
+        "ChartAssetUiTest",
+        "TransactionInteractionUiTest#chartLongPressAndDragShowExactDatesZeroAndLastPointAndResetOnPeriodChange",
+        "TransactionInteractionUiTest#pieAndCategoryTrendSupportLongPress",
+        "TransactionInteractionUiTest#assetChartShowsFullDatesAndResetsAfterChangingPeriod",
+        "TransactionMutationTest",
+        "LedgerCurrencyUiTest",
+        "LedgerNavigationUiTest#yearAndMonthReportsOpenLargeMonthTailAndIncomeComparison",
+        "MonthlyReportLifecycleTest",
+        "RecordFormLoadingUiTest"
+      ]
+    },
+    "api28": {
+      "avd": "AndroidLedger_Index_API28",
+      "passed": 2,
+      "tests": [
+        "BillReportLayersTest#chartCategoryWindowRefreshesAfterCrossPeriodEditAndDelete",
+        "BillReportLayersTest#pagingRefreshesSummaryAndWindowTogetherAfterMovingAndDeletingRows"
+      ]
+    }
+  }
+}

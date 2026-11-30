@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-18",
+  "baseCommit": "<private-development-baseline-31>",
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "kotlin": "2.0.21",
+    "jdk": "17.0.20",
+    "jvmTarget": 17
+  },
+  "benchmark": {
+    "runs": 3,
+    "measurements": 618,
+    "groups": 52,
+    "warmBackendSamplesPerGroup": 15,
+    "uiSamplesPerGroup": 9,
+    "ledgerSelectionSamplesPerGroup": 3,
+    "allDataPreservationChecksPassed": true
+  },
+  "regularCommand": "gradlew.bat test assembleDebug assembleDebugAndroidTest connectedDebugAndroidTest --max-workers=1 --console=plain",
+  "regularCommandPassed": true,
+  "unitTests": {
+    "Debug": {
+      "tests": 35,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "Release": {
+      "tests": 35,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "instrumentationTests": {
+    "tests": 77,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "production": {
+    "apkSha256": "f108c0f4ed162b422680c1ed0d24c3af40c88074f879b02ac984d2b8d2af359a",
+    "measurementClassesAbsent": true,
+    "noNetworkPermission": true
+  },
+  "defaultTestApk": {
+    "sha256": "83721fd0f32574368f1c9c6c4d11c76d7b3300537d98f6c82f8df6f6d399a79d",
+    "performanceClassAbsent": true,
+    "discoveredTests": 77
+  },
+  "measurementTestApk": {
+    "sha256": "512953b76b59c5d28d5e4066fa96cba7f6a8103b59f5d631a04f466eb9ca07c0",
+    "explicitProperty": "performanceBaseline=true"
+  },
+  "productionBusinessSourceAndSchemasUnchanged": true,
+  "noDatabaseIndexOrVersionChange": true,
+  "oneDriveRemainsArchived": true,
+  "limits": [
+    "Debug instrumented emulator, warm app/database, not a Release/device SLA",
+    "Median/p95 across finite samples, not a statistical confidence interval",
+    "Managed/native heap peaks are 20ms sampled lower bounds; PSS is before/after only",
+    "FrameMetrics samples span observed app/dialog windows; exclude first-draw frames; not FPS",
+    "CSV validation and PNG decoding occur outside the timed operation",
+    "Direct LazyColumn tail jump measures composition/access, not traversal of every row"
+  ]
+}

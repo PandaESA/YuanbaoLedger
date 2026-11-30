@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-21",
+  "productionBaseline": "<private-development-baseline-26>",
+  "toolchain": { "jdk": 17, "gradle": "8.7", "agp": "8.6.1", "kotlin": "2.0.21" },
+  "build": {
+    "command": "gradlew.bat test assembleDebug assembleDebugAndroidTest --offline --max-workers=1 --console=plain",
+    "debugUnitTestsPassed": 43,
+    "releaseUnitTestsPassed": 43,
+    "unitTestFailuresErrorsSkipped": 0,
+    "appSha256WithAndWithoutOptIn": "0972fcf242e16515a1fa831a74579f5034c3c85a399fbaea44f085cc5d029cac",
+    "optInTestApkSha256": "2d6c3d096c88b12dd106a3e871ea643c0a16527a1c22f4dd3810b2fbba5449da",
+    "defaultTestApkSha256": "3078bf6f89b9030744e01ddbf646e4a024580f096dcdae16fb84d635e8b54bf4",
+    "schemaVersion": 8,
+    "schemaSha256": "daa9a151c476c08bd5a3b5bbbb4a881d609aa4167cc5a1029a646763daf0b05e",
+    "homePerformanceClassInAppDex": false,
+    "homePerformanceClassInDefaultTestDex": false
+  },
+  "measurement": {
+    "avd": "CsvReadClean",
+    "serial": "emulator-5564",
+    "systemColdStarts": 6,
+    "instrumentedColdStarts": 6,
+    "instrumentedSwitches": 24,
+    "isolatedReadSamples": 24,
+    "secondPageJumps": 6,
+    "lastBillJumps": 6,
+    "immediateRecordVerified": true,
+    "scrolledPositionAfterActivityRecreationVerified": true,
+    "fullCsvRowsVerified": 10000,
+    "results": "results.json",
+    "baseline": "../detail-home-readiness/results.json"
+  },
+  "instrumentation": {
+    "api37": {
+      "avd": "CsvReadClean",
+      "passed": 28,
+      "tests": [
+        "BillReportLayersTest",
+        "RecordFormLoadingUiTest",
+        "LedgerCurrencyUiTest",
+        "LedgerManagementDataTest",
+        "LedgerManagementUiTest",
+        "LedgerNavigationUiTest#budgetPageOpensAsFullScreenAndReturnsToDetail",
+        "LedgerNavigationUiTest#detailMonthPickerSelectsYearAndMonthWithoutKeyboardInput",
+        "LedgerNavigationUiTest#changingBudgetPeriodClearsUnsavedDraft",
+        "LedgerNavigationUiTest#yearAndMonthReportsOpenLargeMonthTailAndIncomeComparison",
+        "TransactionInteractionUiTest#menuDetailAndEditReuseFormAndRetainDraftAcrossRecreation",
+        "TransactionInteractionUiTest#deleteCanBeCancelledFromMenuAndConfirmedFromDetail",
+        "TransactionInteractionUiTest#disabledOriginalCategoryRemainsSelectedAndSaveUpdatesSameBill",
+        "TransactionInteractionUiTest#chartLongPressAndDragShowExactDatesZeroAndLastPointAndResetOnPeriodChange",
+        "TransactionInteractionUiTest#pieAndCategoryTrendSupportLongPress",
+        "ChartAssetUiTest",
+        "PageVisualAuditTest#homeDiscoverAndSettingsShowRealLedgerData",
+        "CsvPagedExportTest",
+        "CsvExportLifecycleTest#recreatedActivitySavesAllSelectedLedgerRowsToRealDocument"
+      ]
+    },
+    "api28": {
+      "avd": "AndroidLedger_Index_API28",
+      "passed": 2,
+      "tests": [
+        "BillReportLayersTest#homeRefreshesDayTotalsAndSecondPageAfterCrossMonthEditAndDelete",
+        "BillReportLayersTest#homeDayAndMonthAmountsKeepExactLongArithmetic"
+      ]
+    }
+  }
+}

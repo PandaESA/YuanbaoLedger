@@ -1,0 +1,155 @@
+{
+  "date": "2026-11-26",
+  "baseline_commit": "<private-development-baseline-15>",
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "kotlin": "2.0.21",
+    "jdk": 17
+  },
+  "unit_tests": {
+    "debug": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "release": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "apk_sha256": {
+    "app_debug": "b944ed0bb5b2ac0d44eef3e6c17f6646334fce2cfe28f495ded797974c4bb46a",
+    "android_test_debug": "2cf5b44369803dab3e5d03cff7a88d58405333e56dc93353bcb17e2f0fa4a2c1"
+  },
+  "instrumentation_passed": 20,
+  "core_regression": [
+    {
+      "api": 28,
+      "profile": "landscape",
+      "passed": 4,
+      "settings_restored": true
+    },
+    {
+      "api": 37,
+      "profile": "portrait",
+      "passed": 4,
+      "settings_restored": true
+    }
+  ],
+  "devices": [
+    {
+      "api": 28,
+      "font_scale": 2.0,
+      "display": {
+        "size": "Physical size: 1080x1920",
+        "density": "Physical density: 420"
+      },
+      "profiles": {
+        "landscape": {
+          "passed": 5,
+          "success": true
+        },
+        "portrait": {
+          "passed": 5,
+          "success": true
+        }
+      },
+      "settings_restored": true
+    },
+    {
+      "api": 37,
+      "font_scale": 2.0,
+      "display": {
+        "size": "Physical size: 1080x2400",
+        "density": "Physical density: 420"
+      },
+      "profiles": {
+        "landscape": {
+          "passed": 5,
+          "success": true
+        },
+        "portrait": {
+          "passed": 5,
+          "success": true
+        }
+      },
+      "settings_restored": true
+    }
+  ],
+  "screenshots": {
+    "android9-portrait-profile.png": {
+      "api": 28,
+      "profile": "portrait",
+      "sha256": "97733fa79857355de7152abb71656c753daa06a106f6af603a7c4a38576dde55",
+      "width": 1080,
+      "height": 1920
+    },
+    "android9-portrait-category-list.png": {
+      "api": 28,
+      "profile": "portrait",
+      "sha256": "376150ff477f6a53481221a6ac33a485e5e3ded43c21026e27f9792ed66af67b",
+      "width": 1080,
+      "height": 1920
+    },
+    "android9-portrait-transaction-detail.png": {
+      "api": 28,
+      "profile": "portrait",
+      "sha256": "1aa34d91feb9bdb597b5c148e34576d9c0ea9d50e2280e71fa52979321d99ae4",
+      "width": 1080,
+      "height": 1920
+    },
+    "android9-landscape-default-type.png": {
+      "api": 28,
+      "profile": "landscape",
+      "sha256": "c1b804b5f97c1811a0a6382cd4ca7e3ddc21857616f0a33a46569a3a63a68707",
+      "width": 1920,
+      "height": 1080
+    },
+    "android9-landscape-transaction-edit.png": {
+      "api": 28,
+      "profile": "landscape",
+      "sha256": "6861da6e979d5c72ad9e705c98a389e473e7bd26adc6278d1e6f8c87d3a43829",
+      "width": 1920,
+      "height": 1080
+    },
+    "android17-portrait-discover-bills.png": {
+      "api": 37,
+      "profile": "portrait",
+      "sha256": "cbe87cb00c7fdf11c438c9e5a8daa798ace412de3dbcab8d6cd6ca9b4bece846",
+      "width": 1080,
+      "height": 2400
+    },
+    "android17-portrait-transaction-delete.png": {
+      "api": 37,
+      "profile": "portrait",
+      "sha256": "ed64e6f6c57b4be9c2751fc8d8594a2b3ad390e72d88dab3db2af66d140b12d5",
+      "width": 1080,
+      "height": 2400
+    },
+    "android17-landscape-theme-picker.png": {
+      "api": 37,
+      "profile": "landscape",
+      "sha256": "04abd664e0994b3f8a83418d12af9c48b26fa2be82c4e5f921bccd0469c38702",
+      "width": 2400,
+      "height": 1080
+    },
+    "android17-landscape-annual-bills.png": {
+      "api": 37,
+      "profile": "landscape",
+      "sha256": "bedeb239be3393c5f67ebece31aa951801adce611cd0338066e4f12e87922ec0",
+      "width": 2400,
+      "height": 1080
+    },
+    "android17-landscape-monthly-bills.png": {
+      "api": 37,
+      "profile": "landscape",
+      "sha256": "446365fb9479ef33a0b55e0a5ea49a0c58394a66611c7d6852ce31b66acd790f",
+      "width": 2400,
+      "height": 1080
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "device": {
+    "avd": "AndroidLedger_Minimum_API26",
+    "api": 26,
+    "release": "8.0.0",
+    "build": "OSR1.180418.026",
+    "abi": "x86_64",
+    "size": "Physical size: 1080x1920",
+    "density": "Physical density: 420"
+  },
+  "app_sha256": "f9b630c85f20791db7efb58f08a974be1b92246c5e86cf2652ad79cf1018ee80",
+  "passed": true,
+  "no_network_before_install": true,
+  "install_passed": true,
+  "first_startup": "ANIMATION",
+  "first_launch_offline": true,
+  "native_date_back_preserved_date": true,
+  "native_date_selected": "2026-11-15",
+  "ime_cancel_discarded_draft": true,
+  "ime_completion_kept_memo": true,
+  "database": {
+    "schema_version": 8,
+    "ledgers": 1,
+    "selected_ledger": "个人",
+    "currency": "CNY",
+    "bills": 1,
+    "category": "餐饮",
+    "type": "EXPENSE",
+    "amount_in_fen": 1234,
+    "date": "2026-11-15",
+    "note": "offline-api26"
+  },
+  "second_startup": "ANIMATION",
+  "first_pid": 4663,
+  "second_pid": 5710,
+  "reopened_offline": true,
+  "screenshots": {
+    "01-first-ledger.png": "a8d1d65422856145c6e0be51b1b48ccf43e9d4016550466bbdbbc1779b0bf9fb",
+    "02-native-date-picker.png": "4c169c67c6aa7e9d3c4a3b6a865716cf2b416f5755efe476481d312bd5007fe9",
+    "03-ime-cancel.png": "1d35ff1b044315b1ed9c3e71c3ea27d35d1151d5d1bda93362462def21d2ddf2",
+    "04-ime-complete.png": "df54b52d09dcc3a70e80fdfe7fa71038a6e39abd5a5d103be52def1646c0b6cc",
+    "05-saved-transaction.png": "b974a0663169fc727d79f35b29133fc9831d2d35951a878089a089b1991ebd0f",
+    "06-reopened-transaction.png": "b974a0663169fc727d79f35b29133fc9831d2d35951a878089a089b1991ebd0f"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "api": 37,
+  "model": "sdk_gphone64_x86_64",
+  "datasets": [
+    {
+      "rows": 10000,
+      "fingerprint": {
+        "bytes": 2054766,
+        "sha256": "779f51e92fb9873184fc1839326bd5498d4dc66581641a267c35f96cacd5a98b"
+      },
+      "sqlite": "3.50.6",
+      "fullListMs": [
+        208.210405,
+        247.712859,
+        240.24721,
+        210.856293,
+        215.079093
+      ],
+      "pagedMs": [
+        178.013075,
+        172.048536,
+        151.946337,
+        144.994793,
+        134.858774
+      ],
+      "fullListMedianMs": 215.079093,
+      "pagedMedianMs": 151.946337,
+      "queryPlans": {
+        "firstPage": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ],
+        "laterPage": [
+          "MERGE (UNION ALL)",
+          "LEFT",
+          "MERGE (UNION ALL)",
+          "LEFT",
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt=? AND createdAt=? AND rowid>?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+          "RIGHT",
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt=? AND createdAt<?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+          "RIGHT",
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ]
+      }
+    },
+    {
+      "rows": 50000,
+      "fingerprint": {
+        "bytes": 6958486,
+        "sha256": "99667e977ad2b1645e264b6131c879be37f8f231078233d4f927e407f6d7c02d"
+      },
+      "sqlite": "3.50.6",
+      "fullListMs": [
+        766.023472,
+        729.179584,
+        761.76193,
+        743.090769,
+        847.429593
+      ],
+      "pagedMs": [
+        461.283681,
+        484.705733,
+        479.642293,
+        479.245882,
+        490.112258
+      ],
+      "fullListMedianMs": 761.76193,
+      "pagedMedianMs": 479.642293,
+      "queryPlans": {
+        "firstPage": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ],
+        "laterPage": [
+          "MERGE (UNION ALL)",
+          "LEFT",
+          "MERGE (UNION ALL)",
+          "LEFT",
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt=? AND createdAt=? AND rowid>?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+          "RIGHT",
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt=? AND createdAt<?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+          "RIGHT",
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ]
+      }
+    }
+  ]
+}

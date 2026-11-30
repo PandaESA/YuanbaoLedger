@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eebf50">
+  <title>元宝 · 开屏动画</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="animation.js" defer></script>
+</head>
+<body>
+  <main class="studio">
+    <section class="preview" aria-label="开屏动画预览">
+      <div class="preview-caption"><span class="live-dot"></span> 元宝记账 <span class="caption-divider">/</span> 开屏动画 <span class="aspect-label">9 : 16</span></div>
+      <div class="viewport" id="viewport" tabindex="0" aria-label="动画画面，空格播放或暂停，左右方向键逐帧查看">
+        <svg id="scene" class="scene" viewBox="0 0 941 1672" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="金色元宝渐显下移，托盘与水面同步升起，天空、太阳、两侧山雾、花枝与落叶依次入场，组成金色山水画面">
+          <defs id="scene-defs">
+            <radialGradient id="contact-shadow">
+              <stop offset="0" stop-color="#58320b" stop-opacity=".55"/>
+              <stop offset=".47" stop-color="#66370c" stop-opacity=".28"/>
+              <stop offset="1" stop-color="#66370c" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="flare-light"><stop stop-color="#ffffff"/><stop offset=".16" stop-color="#fffde0" stop-opacity=".95"/><stop offset="1" stop-color="#fff6c0" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="941" height="1672" fill="#eebf50"/>
+          <g id="layers"></g>
+          <g id="flare" opacity="0" aria-hidden="true">
+            <circle cx="577" cy="943" r="89" fill="url(#flare-light)"/>
+            <path d="M577 893 L580 938 L616 904 L583 943 L626 946 L582 949 L577 993 L573 950 L539 976 L570 945 L535 941 L572 939 Z" fill="#ffffed"/>
+          </g>
+        </svg>
+        <div class="load-state" id="load-state" role="status">正在准备画面<span class="loading-dots"> ···</span></div>
+        <button class="exit-clean" id="exit-clean" title="返回预览（Esc）" aria-label="返回预览">↙</button>
+      </div>
+      <div class="preview-foot"><span>金色山水 · 分层入场</span><span>5.20 秒</span></div>
+    </section>
+
+    <aside class="console" aria-label="播放控制">
+      <div class="eyebrow"><span class="eyebrow-line"></span> YUANBAO / MOTION STUDY</div>
+      <h1>金光入画<span class="title-dot">。</span></h1>
+      <p class="intro">从一枚元宝开始，<br>让山水缓缓入场。</p>
+      <div class="stage-list" aria-label="动画阶段">
+        <button class="stage-step" data-seek="650"><span class="step-index">01</span><span>元宝渐显<small>金色中，浮现一枚元宝</small></span><span class="step-time">0.25 s</span></button>
+        <button class="stage-step" data-seek="1550"><span class="step-index">02</span><span>元宝归位<small>托盘、水面与元宝同步归位</small></span><span class="step-time">1.10 s</span></button>
+        <button class="stage-step" data-seek="2450"><span class="step-index">03</span><span>山水推进<small>远近错落，依次展开</small></span><span class="step-time">1.45 s</span></button>
+        <button class="stage-step" data-seek="3350"><span class="step-index">04</span><span>花枝入画<small>花枝、落叶与金光收尾</small></span><span class="step-time">2.67 s</span></button>
+        <button class="stage-step" data-seek="5200"><span class="step-index">05</span><span>定格山水<small>各层归位，停在完整构图</small></span><span class="step-time">4.20 s</span></button>
+      </div>
+      <div class="transport">
+        <div class="timeline-label"><span id="phase-label" aria-live="polite">准备画面</span><span class="timecode"><output id="elapsed">0.00</output><span> / 5.20 s</span></span></div>
+        <input type="range" id="timeline" min="0" max="5200" step="10" value="0" aria-label="动画进度" aria-valuetext="0.00 秒">
+        <div class="control-row">
+          <button class="button button-primary" id="play" disabled><span id="play-icon">Ⅱ</span><span id="play-label">暂停</span></button>
+          <button class="button button-secondary" id="replay" disabled><span aria-hidden="true">↻</span> 重播</button>
+          <label class="loop-toggle"><input type="checkbox" id="loop"><span class="toggle-track"></span>循环</label>
+        </div>
+        <div class="secondary-row"><label class="speed-label">速度<select id="speed" aria-label="播放速度"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select></label><button class="text-button" id="clean">纯净播放 <span aria-hidden="true">↗</span></button></div>
+      </div>
+      <p class="keyboard-hint">空格 播放 / 暂停 <span>·</span> ← → 微调进度</p>
+      <div class="console-footer"><span class="footer-mark">元</span><span>独立 HTML 演示<small>本地播放 · 无需联网</small></span><span class="version">01 / 2026</span></div>
+    </aside>
+  </main>
+  <noscript><p class="noscript">请启用 JavaScript 以播放动画。</p></noscript>
+</body>
+</html>

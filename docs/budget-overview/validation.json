@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-22",
+  "productionBaseline": "<private-development-baseline-17>",
+  "device": { "avd": "CsvReadClean", "serial": "emulator-5564", "api": 37 },
+  "toolchain": { "jdk": 17, "gradle": "8.7", "agp": "8.6.1", "kotlin": "2.0.21" },
+  "build": {
+    "command": "gradlew.bat test assembleDebug assembleDebugAndroidTest --offline --max-workers=1 --console=plain",
+    "debugUnitTestsPassed": 43,
+    "releaseUnitTestsPassed": 43,
+    "unitTestFailuresErrorsSkipped": 0,
+    "roomSchemaVersion": 8,
+    "roomSchemaSha256": "daa9a151c476c08bd5a3b5bbbb4a881d609aa4167cc5a1029a646763daf0b05e",
+    "appSha256WithAndWithoutOptIn": "398799abe8e260382f7f2c0d7a844d76c57dee089dfbf0526c1eb87655f1b903",
+    "optInTestApkSha256": "904e6c2216a24a2d07040c26485c9aea8a4aad30bbe4d291694ae2b094fc8f59",
+    "defaultTestApkSha256": "bb18351dccd1d5eb678ad2ad8e315b68c40a71c607e6f9d59b0eb787cd4d0899",
+    "performanceClassInAppDex": false,
+    "performanceClassInDefaultTestDex": false,
+    "performanceClassInOptInTestDex": true
+  },
+  "measurement": {
+    "backendSamples": 24,
+    "uiSamples": 42,
+    "currencyAndPeriodCases": 8,
+    "expenseQueriesPerVisiblePeriod": 1,
+    "businessTablesPreserved": true,
+    "originalSelectionRestored": true,
+    "discoverAndBudgetAfterEditAndDeleteVerified": true,
+    "tests": [
+      "BudgetReadPerformanceTest#compareBudgetReads",
+      "BudgetReadPerformanceTest#measureProductionBudgetNavigation"
+    ],
+    "results": "results.json"
+  },
+  "defaultInstrumentation": {
+    "passed": 14,
+    "tests": [
+      "BudgetOverviewDataTest",
+      "LedgerNavigationUiTest#budgetPageOpensAsFullScreenAndReturnsToDetail",
+      "LedgerNavigationUiTest#changingBudgetPeriodClearsUnsavedDraft",
+      "PageVisualAuditTest#homeDiscoverAndSettingsShowRealLedgerData",
+      "PageVisualAuditTest#allBudgetInputsRejectPrecisionLossAndOverflow",
+      "PageVisualAuditTest#longNamesAndLargeAmountsRemainReadable",
+      "LedgerCurrencyDataTest",
+      "TransactionMutationTest",
+      "CsvImportDataTest#writesNormalBillsAndKeepsExistingBudgetAssetAndOtherLedgerScoped",
+      "LedgerManagementDataTest#deletingActiveLedgerClearsOnlyItsDataAndSelectsAReplacement"
+    ]
+  }
+}

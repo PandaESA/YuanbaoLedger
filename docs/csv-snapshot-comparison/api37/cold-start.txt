@@ -1,0 +1,9 @@
+Stopping: com.yuanbao.ledger
+Starting: Intent { cmp=com.yuanbao.ledger/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.yuanbao.ledger/.MainActivity
+TotalTime: 8630
+WaitTime: 8635
+Complete
+Ledger home semantics visible

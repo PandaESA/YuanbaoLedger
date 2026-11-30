@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-19",
+  "baseCommit": "<private-development-baseline-11>",
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "kotlin": "2.0.21",
+    "jdk": "17.0.20"
+  },
+  "migration": {
+    "fromVersion": 6,
+    "toVersion": 7,
+    "index": {
+      "name": "index_transactions_ledgerId_occurredAt_createdAt",
+      "unique": false,
+      "columnNames": [
+        "ledgerId",
+        "occurredAt",
+        "createdAt"
+      ],
+      "orders": [
+        "ASC",
+        "DESC",
+        "DESC"
+      ],
+      "createSql": "CREATE INDEX IF NOT EXISTS `index_transactions_ledgerId_occurredAt_createdAt` ON `${TABLE_NAME}` (`ledgerId` ASC, `occurredAt` DESC, `createdAt` DESC)"
+    },
+    "testResults": [
+      {
+        "api": 28,
+        "sqlite": "3.22.0",
+        "testsPassed": 3
+      },
+      {
+        "api": 37,
+        "sqlite": "3.50.6",
+        "testsPassed": 3
+      }
+    ],
+    "onlyEntityDiffIsAnAdditiveIndex": true
+  },
+  "indexBenchmark": {
+    "samples": 684,
+    "scales": [
+      10000,
+      50000
+    ],
+    "api": 37,
+    "fixturesRemoved": true
+  },
+  "ledgerBenchmark": {
+    "samples": 618,
+    "runs": 3,
+    "api": 37,
+    "allBusinessRowsAndSelectionPreserved": true
+  },
+  "unitTests": {
+    "Debug": {
+      "tests": 35,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "Release": {
+      "tests": 35,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "api37FullInstrumentation": {
+    "tests": 80,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "apk": {
+    "sha256": "c7e0fcb32c1555d28715cd0ba5103a6e8c6dec3dedcab8da754ae0d253ed429a",
+    "performanceClassesAbsent": true,
+    "migrationTestAbsent": true,
+    "coldLaunchReachedLedgerHome": true
+  },
+  "ordinaryTestApk": {
+    "performanceClassesAbsent": true
+  }
+}

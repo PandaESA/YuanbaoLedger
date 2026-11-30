@@ -1,0 +1,6205 @@
+{
+  "run": "run2",
+  "api": 37,
+  "device": "sdk_gphone64_x86_64",
+  "buildType": "debug",
+  "repetitions": 5,
+  "managedHeapSampleIntervalMs": 20,
+  "harnessVersion": 2,
+  "pssSampling": "before\/after only, outside elapsed interval",
+  "scope": "Debug instrumented process; warm app\/DB; no cold-storage or physical-device claim",
+  "measurements": [
+    {
+      "dataset": "spread-1000",
+      "phase": "query.all",
+      "iteration": 0,
+      "elapsedMs": 15.4485,
+      "before": {
+        "pssKiB": 237485,
+        "managedBytes": 16559040,
+        "nativeBytes": 28372272,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 239139,
+        "managedBytes": 7110656,
+        "nativeBytes": 28452640,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 17509360,
+      "sampledPeakNativeBytes": 28420592,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "query.all",
+      "iteration": 1,
+      "elapsedMs": 13.5783,
+      "before": {
+        "pssKiB": 225896,
+        "managedBytes": 7176192,
+        "nativeBytes": 27980160,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 231125,
+        "managedBytes": 8159280,
+        "nativeBytes": 27980272,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 8159280,
+      "sampledPeakNativeBytes": 27988032,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "query.all",
+      "iteration": 2,
+      "elapsedMs": 14.5986,
+      "before": {
+        "pssKiB": 231129,
+        "managedBytes": 8159280,
+        "nativeBytes": 27980272,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 232033,
+        "managedBytes": 9109600,
+        "nativeBytes": 27980320,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 9109600,
+      "sampledPeakNativeBytes": 27988080,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "query.all",
+      "iteration": 3,
+      "elapsedMs": 12.7993,
+      "before": {
+        "pssKiB": 232037,
+        "managedBytes": 9109600,
+        "nativeBytes": 27980320,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 232933,
+        "managedBytes": 10059920,
+        "nativeBytes": 27980368,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 10059920,
+      "sampledPeakNativeBytes": 27988128,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "query.all",
+      "iteration": 4,
+      "elapsedMs": 13.1086,
+      "before": {
+        "pssKiB": 232933,
+        "managedBytes": 10059920,
+        "nativeBytes": 27980368,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 233829,
+        "managedBytes": 11010240,
+        "nativeBytes": 27980416,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 11010240,
+      "sampledPeakNativeBytes": 27988176,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "query.yearSummaries",
+      "iteration": 0,
+      "elapsedMs": 7.059,
+      "before": {
+        "pssKiB": 233925,
+        "managedBytes": 11043008,
+        "nativeBytes": 27501088,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 234009,
+        "managedBytes": 11108592,
+        "nativeBytes": 27501200,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 11108592,
+      "sampledPeakNativeBytes": 27508960,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "query.yearSummaries",
+      "iteration": 1,
+      "elapsedMs": 5.5183,
+      "before": {
+        "pssKiB": 234009,
+        "managedBytes": 11108592,
+        "nativeBytes": 27501200,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 234029,
+        "managedBytes": 11141408,
+        "nativeBytes": 27501248,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 11141408,
+      "sampledPeakNativeBytes": 27509008,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "query.yearSummaries",
+      "iteration": 2,
+      "elapsedMs": 6.1144,
+      "before": {
+        "pssKiB": 234033,
+        "managedBytes": 11141408,
+        "nativeBytes": 27501248,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 234101,
+        "managedBytes": 11174224,
+        "nativeBytes": 27501296,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 11174224,
+      "sampledPeakNativeBytes": 27509056,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "query.yearSummaries",
+      "iteration": 3,
+      "elapsedMs": 5.9977,
+      "before": {
+        "pssKiB": 234105,
+        "managedBytes": 11206992,
+        "nativeBytes": 27501296,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 234125,
+        "managedBytes": 11272576,
+        "nativeBytes": 27501344,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 11272576,
+      "sampledPeakNativeBytes": 27509104,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "query.yearSummaries",
+      "iteration": 4,
+      "elapsedMs": 5.5714,
+      "before": {
+        "pssKiB": 234129,
+        "managedBytes": 11272576,
+        "nativeBytes": 27501344,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 234153,
+        "managedBytes": 11338160,
+        "nativeBytes": 27501392,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 11338160,
+      "sampledPeakNativeBytes": 27509152,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "report.queryTwoYears",
+      "iteration": 0,
+      "elapsedMs": 26.2703,
+      "before": {
+        "pssKiB": 235057,
+        "managedBytes": 12255664,
+        "nativeBytes": 27501648,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 235977,
+        "managedBytes": 13271520,
+        "nativeBytes": 27501920,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 13271520,
+      "sampledPeakNativeBytes": 27988640,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "report.queryTwoYears",
+      "iteration": 1,
+      "elapsedMs": 25.6053,
+      "before": {
+        "pssKiB": 235977,
+        "managedBytes": 13271520,
+        "nativeBytes": 27501920,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 237473,
+        "managedBytes": 6991872,
+        "nativeBytes": 27504816,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 14221840,
+      "sampledPeakNativeBytes": 27989744,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "report.queryTwoYears",
+      "iteration": 2,
+      "elapsedMs": 26.799,
+      "before": {
+        "pssKiB": 230509,
+        "managedBytes": 7024640,
+        "nativeBytes": 27464592,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 231449,
+        "managedBytes": 8106032,
+        "nativeBytes": 27464640,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 8106032,
+      "sampledPeakNativeBytes": 27951584,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "report.queryTwoYears",
+      "iteration": 3,
+      "elapsedMs": 26.2201,
+      "before": {
+        "pssKiB": 231453,
+        "managedBytes": 8106032,
+        "nativeBytes": 27464640,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 232357,
+        "managedBytes": 9023584,
+        "nativeBytes": 27464752,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 9023584,
+      "sampledPeakNativeBytes": 27951696,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "report.queryTwoYears",
+      "iteration": 4,
+      "elapsedMs": 23.4186,
+      "before": {
+        "pssKiB": 232361,
+        "managedBytes": 9023584,
+        "nativeBytes": 27464752,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 233269,
+        "managedBytes": 9973904,
+        "nativeBytes": 27464800,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 9973904,
+      "sampledPeakNativeBytes": 27951488,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 0,
+      "elapsedMs": 14.9429,
+      "before": {
+        "pssKiB": 234377,
+        "managedBytes": 11022480,
+        "nativeBytes": 27466912,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 234517,
+        "managedBytes": 11186368,
+        "nativeBytes": 27467088,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 11186368,
+      "sampledPeakNativeBytes": 27475088,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 1,
+      "elapsedMs": 14.9034,
+      "before": {
+        "pssKiB": 234521,
+        "managedBytes": 11186368,
+        "nativeBytes": 27467088,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 234657,
+        "managedBytes": 11350256,
+        "nativeBytes": 27467200,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 11350256,
+      "sampledPeakNativeBytes": 27474960,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 2,
+      "elapsedMs": 7.3194,
+      "before": {
+        "pssKiB": 234661,
+        "managedBytes": 11350256,
+        "nativeBytes": 27467200,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 234797,
+        "managedBytes": 11514144,
+        "nativeBytes": 27467312,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 11514144,
+      "sampledPeakNativeBytes": 27475072,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 3,
+      "elapsedMs": 6.7131,
+      "before": {
+        "pssKiB": 234801,
+        "managedBytes": 11546912,
+        "nativeBytes": 27467312,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 234933,
+        "managedBytes": 11710800,
+        "nativeBytes": 27467360,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 11710800,
+      "sampledPeakNativeBytes": 27475120,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 4,
+      "elapsedMs": 6.5693,
+      "before": {
+        "pssKiB": 234937,
+        "managedBytes": 11710800,
+        "nativeBytes": 27467360,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 235073,
+        "managedBytes": 11874688,
+        "nativeBytes": 27467472,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 11874688,
+      "sampledPeakNativeBytes": 27475232,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 0,
+      "elapsedMs": 27.3615,
+      "before": {
+        "pssKiB": 235237,
+        "managedBytes": 12038720,
+        "nativeBytes": 27467664,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 235389,
+        "managedBytes": 12235584,
+        "nativeBytes": 27467712,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 12235584,
+      "sampledPeakNativeBytes": 27475472,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 1,
+      "elapsedMs": 28.2846,
+      "before": {
+        "pssKiB": 235393,
+        "managedBytes": 12235584,
+        "nativeBytes": 27467712,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 235549,
+        "managedBytes": 12399680,
+        "nativeBytes": 27468080,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 12399680,
+      "sampledPeakNativeBytes": 27475840,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 2,
+      "elapsedMs": 12.7851,
+      "before": {
+        "pssKiB": 235553,
+        "managedBytes": 12399680,
+        "nativeBytes": 27468080,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 235709,
+        "managedBytes": 12596528,
+        "nativeBytes": 27468128,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 12596528,
+      "sampledPeakNativeBytes": 27475888,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 3,
+      "elapsedMs": 12.4846,
+      "before": {
+        "pssKiB": 235709,
+        "managedBytes": 12596528,
+        "nativeBytes": 27468128,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 235865,
+        "managedBytes": 12793376,
+        "nativeBytes": 27468304,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 12793376,
+      "sampledPeakNativeBytes": 27476064,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 4,
+      "elapsedMs": 10.3522,
+      "before": {
+        "pssKiB": 235865,
+        "managedBytes": 12793376,
+        "nativeBytes": 27468304,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 236021,
+        "managedBytes": 12990240,
+        "nativeBytes": 27468416,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 12990240,
+      "sampledPeakNativeBytes": 27476176,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "png.renderAndPublish",
+      "iteration": 0,
+      "elapsedMs": 151.1387,
+      "before": {
+        "pssKiB": 253502,
+        "managedBytes": 13678464,
+        "nativeBytes": 43706320,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 266958,
+        "managedBytes": 13875120,
+        "nativeBytes": 57638592,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 13875120,
+      "sampledPeakNativeBytes": 57982768,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "png.renderAndPublish",
+      "iteration": 1,
+      "elapsedMs": 154.0327,
+      "before": {
+        "pssKiB": 266962,
+        "managedBytes": 13875120,
+        "nativeBytes": 57638592,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 246438,
+        "managedBytes": 6766592,
+        "nativeBytes": 43703552,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 14069760,
+      "sampledPeakNativeBytes": 71917472,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "png.renderAndPublish",
+      "iteration": 2,
+      "elapsedMs": 152.6745,
+      "before": {
+        "pssKiB": 246438,
+        "managedBytes": 6766592,
+        "nativeBytes": 43703552,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 260182,
+        "managedBytes": 6963248,
+        "nativeBytes": 57635888,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 6963248,
+      "sampledPeakNativeBytes": 57980064,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "png.renderAndPublish",
+      "iteration": 3,
+      "elapsedMs": 147.3106,
+      "before": {
+        "pssKiB": 260182,
+        "managedBytes": 6963248,
+        "nativeBytes": 57635888,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 273934,
+        "managedBytes": 7159904,
+        "nativeBytes": 71568160,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 7159904,
+      "sampledPeakNativeBytes": 71912336,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "png.renderAndPublish",
+      "iteration": 4,
+      "elapsedMs": 147.7723,
+      "before": {
+        "pssKiB": 273938,
+        "managedBytes": 7159904,
+        "nativeBytes": 71568160,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 287702,
+        "managedBytes": 7360656,
+        "nativeBytes": 85500432,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 7360656,
+      "sampledPeakNativeBytes": 85848720,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 0,
+      "elapsedMs": 45.9968,
+      "before": {
+        "pssKiB": 292990,
+        "managedBytes": 12226832,
+        "nativeBytes": 85978016,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 234530,
+        "managedBytes": 7929888,
+        "nativeBytes": 30251504,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 13558208,
+      "sampledPeakNativeBytes": 85986528,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 1,
+      "elapsedMs": 45.549,
+      "before": {
+        "pssKiB": 236998,
+        "managedBytes": 10440736,
+        "nativeBytes": 30252064,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 233470,
+        "managedBytes": 6869056,
+        "nativeBytes": 30251488,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 11968720,
+      "sampledPeakNativeBytes": 30262752,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 2,
+      "elapsedMs": 45.6162,
+      "before": {
+        "pssKiB": 235942,
+        "managedBytes": 9379904,
+        "nativeBytes": 30252112,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 238206,
+        "managedBytes": 11702512,
+        "nativeBytes": 30252704,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 11702512,
+      "sampledPeakNativeBytes": 30260464,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 3,
+      "elapsedMs": 45.0196,
+      "before": {
+        "pssKiB": 234398,
+        "managedBytes": 7712832,
+        "nativeBytes": 30251888,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 236670,
+        "managedBytes": 10068208,
+        "nativeBytes": 30252352,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 10068208,
+      "sampledPeakNativeBytes": 30260112,
+      "frames": null
+    },
+    {
+      "dataset": "spread-1000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 4,
+      "elapsedMs": 36.8181,
+      "before": {
+        "pssKiB": 241602,
+        "managedBytes": 6819904,
+        "nativeBytes": 30251920,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 235818,
+        "managedBytes": 9208048,
+        "nativeBytes": 30252384,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 9208048,
+      "sampledPeakNativeBytes": 30260144,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "query.all",
+      "iteration": 0,
+      "elapsedMs": 141.0327,
+      "before": {
+        "pssKiB": 252502,
+        "managedBytes": 20180992,
+        "nativeBytes": 34306464,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 252118,
+        "managedBytes": 19177472,
+        "nativeBytes": 34306576,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 20971568,
+      "sampledPeakNativeBytes": 37834816,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "query.all",
+      "iteration": 1,
+      "elapsedMs": 149.7411,
+      "before": {
+        "pssKiB": 252118,
+        "managedBytes": 19177472,
+        "nativeBytes": 34306576,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 249818,
+        "managedBytes": 16551936,
+        "nativeBytes": 34306768,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 20230192,
+      "sampledPeakNativeBytes": 36276368,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "query.all",
+      "iteration": 2,
+      "elapsedMs": 124.6937,
+      "before": {
+        "pssKiB": 249818,
+        "managedBytes": 16551936,
+        "nativeBytes": 34306768,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 240306,
+        "managedBytes": 18259968,
+        "nativeBytes": 34307648,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 25243696,
+      "sampledPeakNativeBytes": 36432592,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "query.all",
+      "iteration": 3,
+      "elapsedMs": 117.3427,
+      "before": {
+        "pssKiB": 251590,
+        "managedBytes": 18259968,
+        "nativeBytes": 34307552,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 251942,
+        "managedBytes": 18984960,
+        "nativeBytes": 34307584,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 25636912,
+      "sampledPeakNativeBytes": 34528352,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "query.all",
+      "iteration": 4,
+      "elapsedMs": 115.9411,
+      "before": {
+        "pssKiB": 251942,
+        "managedBytes": 18984960,
+        "nativeBytes": 34307584,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 255534,
+        "managedBytes": 14028800,
+        "nativeBytes": 34310208,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 23904304,
+      "sampledPeakNativeBytes": 34318544,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "query.yearSummaries",
+      "iteration": 0,
+      "elapsedMs": 12.5816,
+      "before": {
+        "pssKiB": 242338,
+        "managedBytes": 14225408,
+        "nativeBytes": 29345520,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 242030,
+        "managedBytes": 14323760,
+        "nativeBytes": 29345568,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 14323760,
+      "sampledPeakNativeBytes": 29353328,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "query.yearSummaries",
+      "iteration": 1,
+      "elapsedMs": 12.3291,
+      "before": {
+        "pssKiB": 242034,
+        "managedBytes": 14323760,
+        "nativeBytes": 29345568,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 242022,
+        "managedBytes": 14356576,
+        "nativeBytes": 29345616,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 14356576,
+      "sampledPeakNativeBytes": 29353376,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "query.yearSummaries",
+      "iteration": 2,
+      "elapsedMs": 12.6763,
+      "before": {
+        "pssKiB": 242022,
+        "managedBytes": 14356576,
+        "nativeBytes": 29345616,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 242094,
+        "managedBytes": 14389392,
+        "nativeBytes": 29345664,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 14389392,
+      "sampledPeakNativeBytes": 29353424,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "query.yearSummaries",
+      "iteration": 3,
+      "elapsedMs": 11.5274,
+      "before": {
+        "pssKiB": 242094,
+        "managedBytes": 14389392,
+        "nativeBytes": 29345664,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 242074,
+        "managedBytes": 14422208,
+        "nativeBytes": 29345712,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 14422208,
+      "sampledPeakNativeBytes": 29353472,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "query.yearSummaries",
+      "iteration": 4,
+      "elapsedMs": 13.5599,
+      "before": {
+        "pssKiB": 242074,
+        "managedBytes": 14422208,
+        "nativeBytes": 29345712,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 242130,
+        "managedBytes": 14455024,
+        "nativeBytes": 29345760,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 14455024,
+      "sampledPeakNativeBytes": 29353520,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "report.queryTwoYears",
+      "iteration": 0,
+      "elapsedMs": 105.2996,
+      "before": {
+        "pssKiB": 250894,
+        "managedBytes": 23339248,
+        "nativeBytes": 29345760,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 248714,
+        "managedBytes": 20795392,
+        "nativeBytes": 29345568,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 27451680,
+      "sampledPeakNativeBytes": 32726032,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "report.queryTwoYears",
+      "iteration": 1,
+      "elapsedMs": 104.7107,
+      "before": {
+        "pssKiB": 248714,
+        "managedBytes": 20795392,
+        "nativeBytes": 29345568,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 246274,
+        "managedBytes": 18239488,
+        "nativeBytes": 29345504,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 28758064,
+      "sampledPeakNativeBytes": 31694064,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "report.queryTwoYears",
+      "iteration": 2,
+      "elapsedMs": 105.3162,
+      "before": {
+        "pssKiB": 246274,
+        "managedBytes": 18239488,
+        "nativeBytes": 29345504,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 239802,
+        "managedBytes": 17993728,
+        "nativeBytes": 29345568,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 26546224,
+      "sampledPeakNativeBytes": 31694448,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "report.queryTwoYears",
+      "iteration": 3,
+      "elapsedMs": 100.2895,
+      "before": {
+        "pssKiB": 246054,
+        "managedBytes": 17993728,
+        "nativeBytes": 29345568,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 254678,
+        "managedBytes": 26943536,
+        "nativeBytes": 29345616,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 26943536,
+      "sampledPeakNativeBytes": 31694000,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "report.queryTwoYears",
+      "iteration": 4,
+      "elapsedMs": 106.7732,
+      "before": {
+        "pssKiB": 254678,
+        "managedBytes": 26943536,
+        "nativeBytes": 29345616,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 276942,
+        "managedBytes": 17522688,
+        "nativeBytes": 29345568,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 28336224,
+      "sampledPeakNativeBytes": 33120480,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 0,
+      "elapsedMs": 26.0304,
+      "before": {
+        "pssKiB": 255622,
+        "managedBytes": 27824128,
+        "nativeBytes": 29345824,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 239854,
+        "managedBytes": 21467136,
+        "nativeBytes": 29345936,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 27824176,
+      "sampledPeakNativeBytes": 29356544,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 1,
+      "elapsedMs": 13.1399,
+      "before": {
+        "pssKiB": 249590,
+        "managedBytes": 21499904,
+        "nativeBytes": 29345936,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 250730,
+        "managedBytes": 22671408,
+        "nativeBytes": 29346048,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 22671408,
+      "sampledPeakNativeBytes": 29353808,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 2,
+      "elapsedMs": 12.1305,
+      "before": {
+        "pssKiB": 250734,
+        "managedBytes": 22704176,
+        "nativeBytes": 29346048,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 251862,
+        "managedBytes": 23875680,
+        "nativeBytes": 29346096,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 23875680,
+      "sampledPeakNativeBytes": 29353856,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 3,
+      "elapsedMs": 10.6161,
+      "before": {
+        "pssKiB": 251866,
+        "managedBytes": 23908448,
+        "nativeBytes": 29346096,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 252998,
+        "managedBytes": 25079952,
+        "nativeBytes": 29346144,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 25079952,
+      "sampledPeakNativeBytes": 29353904,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 4,
+      "elapsedMs": 12.0834,
+      "before": {
+        "pssKiB": 253002,
+        "managedBytes": 25112720,
+        "nativeBytes": 29346144,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 254134,
+        "managedBytes": 26284224,
+        "nativeBytes": 29346256,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 26284224,
+      "sampledPeakNativeBytes": 29354016,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 0,
+      "elapsedMs": 28.1945,
+      "before": {
+        "pssKiB": 240206,
+        "managedBytes": 21032960,
+        "nativeBytes": 29346144,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 250666,
+        "managedBytes": 22528240,
+        "nativeBytes": 29346192,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 22528240,
+      "sampledPeakNativeBytes": 29353952,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 1,
+      "elapsedMs": 33.5414,
+      "before": {
+        "pssKiB": 250666,
+        "managedBytes": 22528240,
+        "nativeBytes": 29346192,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 252082,
+        "managedBytes": 24023520,
+        "nativeBytes": 29346240,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 24023520,
+      "sampledPeakNativeBytes": 29354000,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 2,
+      "elapsedMs": 28.0551,
+      "before": {
+        "pssKiB": 252082,
+        "managedBytes": 24023520,
+        "nativeBytes": 29346240,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 253502,
+        "managedBytes": 25518800,
+        "nativeBytes": 29346288,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 25518800,
+      "sampledPeakNativeBytes": 29354048,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 3,
+      "elapsedMs": 27.3562,
+      "before": {
+        "pssKiB": 253502,
+        "managedBytes": 25518800,
+        "nativeBytes": 29346288,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 254922,
+        "managedBytes": 27014096,
+        "nativeBytes": 29346400,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 27014096,
+      "sampledPeakNativeBytes": 29354576,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 4,
+      "elapsedMs": 30.3242,
+      "before": {
+        "pssKiB": 254922,
+        "managedBytes": 27046864,
+        "nativeBytes": 29345104,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 251502,
+        "managedBytes": 21528576,
+        "nativeBytes": 29344960,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 28127232,
+      "sampledPeakNativeBytes": 29355328,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "png.renderAndPublish",
+      "iteration": 0,
+      "elapsedMs": 151.3394,
+      "before": {
+        "pssKiB": 265938,
+        "managedBytes": 23433312,
+        "nativeBytes": 43317504,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 280582,
+        "managedBytes": 24559760,
+        "nativeBytes": 57249776,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 24559760,
+      "sampledPeakNativeBytes": 57593952,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "png.renderAndPublish",
+      "iteration": 1,
+      "elapsedMs": 161.3014,
+      "before": {
+        "pssKiB": 280582,
+        "managedBytes": 24559760,
+        "nativeBytes": 57249776,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 250522,
+        "managedBytes": 9924608,
+        "nativeBytes": 43312944,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 25653440,
+      "sampledPeakNativeBytes": 71528896,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "png.renderAndPublish",
+      "iteration": 2,
+      "elapsedMs": 156.6842,
+      "before": {
+        "pssKiB": 250522,
+        "managedBytes": 9924608,
+        "nativeBytes": 43312944,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 265142,
+        "managedBytes": 11014192,
+        "nativeBytes": 57245216,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 11014192,
+      "sampledPeakNativeBytes": 57589392,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "png.renderAndPublish",
+      "iteration": 3,
+      "elapsedMs": 153.3107,
+      "before": {
+        "pssKiB": 265142,
+        "managedBytes": 11014192,
+        "nativeBytes": 57245216,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 279762,
+        "managedBytes": 12140640,
+        "nativeBytes": 71177552,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 12140640,
+      "sampledPeakNativeBytes": 71521728,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "png.renderAndPublish",
+      "iteration": 4,
+      "elapsedMs": 150.9834,
+      "before": {
+        "pssKiB": 279766,
+        "managedBytes": 12140640,
+        "nativeBytes": 71177552,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 294378,
+        "managedBytes": 13267088,
+        "nativeBytes": 85109824,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 13267088,
+      "sampledPeakNativeBytes": 85454000,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 0,
+      "elapsedMs": 221.3878,
+      "before": {
+        "pssKiB": 243570,
+        "managedBytes": 14454816,
+        "nativeBytes": 31716528,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 242678,
+        "managedBytes": 10661920,
+        "nativeBytes": 31716016,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 22175776,
+      "sampledPeakNativeBytes": 32310944,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 1,
+      "elapsedMs": 213.2573,
+      "before": {
+        "pssKiB": 252594,
+        "managedBytes": 20725792,
+        "nativeBytes": 31716640,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 250950,
+        "managedBytes": 20025408,
+        "nativeBytes": 31716560,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 26386496,
+      "sampledPeakNativeBytes": 35247504,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 2,
+      "elapsedMs": 229.8159,
+      "before": {
+        "pssKiB": 246114,
+        "managedBytes": 14995520,
+        "nativeBytes": 31716816,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 244374,
+        "managedBytes": 12963872,
+        "nativeBytes": 31716272,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 25673968,
+      "sampledPeakNativeBytes": 34404288,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 3,
+      "elapsedMs": 202.3008,
+      "before": {
+        "pssKiB": 242866,
+        "managedBytes": 11227168,
+        "nativeBytes": 31716896,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 247410,
+        "managedBytes": 15355968,
+        "nativeBytes": 31717344,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 25641168,
+      "sampledPeakNativeBytes": 34741232,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 4,
+      "elapsedMs": 207.3457,
+      "before": {
+        "pssKiB": 253042,
+        "managedBytes": 21057600,
+        "nativeBytes": 31718032,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 247326,
+        "managedBytes": 15650848,
+        "nativeBytes": 31716784,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 24989792,
+      "sampledPeakNativeBytes": 35246288,
+      "frames": null
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.selectLedgerAndHome",
+      "iteration": 0,
+      "elapsedMs": 200.7168,
+      "before": {
+        "pssKiB": 247838,
+        "managedBytes": 19161120,
+        "nativeBytes": 29385936,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 253135,
+        "managedBytes": 20382144,
+        "nativeBytes": 33206384,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 20382144,
+      "sampledPeakNativeBytes": 33223072,
+      "frames": {
+        "totalDurationMs": [
+          131.130408
+        ],
+        "deadlineMs": [
+          16.666666
+        ],
+        "missedDeadline": 1,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 1,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.annualReport",
+      "iteration": 0,
+      "elapsedMs": 1241.184,
+      "before": {
+        "pssKiB": 253059,
+        "managedBytes": 20414912,
+        "nativeBytes": 33206448,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 261559,
+        "managedBytes": 19784640,
+        "nativeBytes": 40724368,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 28352816,
+      "sampledPeakNativeBytes": 40756320,
+      "frames": {
+        "totalDurationMs": [
+          118.444286,
+          37.099824,
+          25.664626,
+          30.984604,
+          22.816706,
+          82.55044,
+          32.260476,
+          137.97244,
+          182.204874,
+          155.945174,
+          28.455528,
+          34.567062,
+          28.37203
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          16.666666,
+          33.333332,
+          16.666666,
+          16.666666,
+          -33.333332,
+          116.666662,
+          116.666662,
+          83.33333,
+          16.666666,
+          33.333332,
+          16.666666
+        ],
+        "missedDeadline": 11,
+        "callbackReportsDropped": 23,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.monthList",
+      "iteration": 0,
+      "elapsedMs": 361.8766,
+      "before": {
+        "pssKiB": 261603,
+        "managedBytes": 19784640,
+        "nativeBytes": 40724368,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 259211,
+        "managedBytes": 16298576,
+        "nativeBytes": 41377104,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 20714528,
+      "sampledPeakNativeBytes": 41394816,
+      "frames": {
+        "totalDurationMs": [
+          101.68427,
+          24.117274,
+          41.671408,
+          32.831548
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          33.333332,
+          16.666666
+        ],
+        "missedDeadline": 3,
+        "callbackReportsDropped": 5,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.monthReport",
+      "iteration": 0,
+      "elapsedMs": 539.1319,
+      "before": {
+        "pssKiB": 259211,
+        "managedBytes": 16298576,
+        "nativeBytes": 41377104,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 265371,
+        "managedBytes": 20334048,
+        "nativeBytes": 43669904,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 20334048,
+      "sampledPeakNativeBytes": 43763952,
+      "frames": {
+        "totalDurationMs": [
+          17.933954,
+          34.634988,
+          37.839422,
+          38.31527,
+          32.314738
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          49.999998,
+          33.333332,
+          16.666666
+        ],
+        "missedDeadline": 4,
+        "callbackReportsDropped": 13,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.monthTailJump",
+      "iteration": 0,
+      "elapsedMs": 121.0586,
+      "before": {
+        "pssKiB": 265451,
+        "managedBytes": 20399584,
+        "nativeBytes": 43630784,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 266215,
+        "managedBytes": 20956736,
+        "nativeBytes": 43911840,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 20956736,
+      "sampledPeakNativeBytes": 43958992,
+      "frames": {
+        "totalDurationMs": [],
+        "deadlineMs": [],
+        "missedDeadline": 0,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.monthScrollGestures",
+      "iteration": 0,
+      "elapsedMs": 1250.1689,
+      "before": {
+        "pssKiB": 266215,
+        "managedBytes": 20956736,
+        "nativeBytes": 43911840,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 271287,
+        "managedBytes": 24266400,
+        "nativeBytes": 46051120,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 24233632,
+      "sampledPeakNativeBytes": 45914176,
+      "frames": {
+        "totalDurationMs": [
+          134.355284,
+          268.090922,
+          55.994032,
+          35.258238,
+          217.779272,
+          11.402248,
+          84.87135,
+          203.31112,
+          19.054962
+        ],
+        "deadlineMs": [
+          16.666666,
+          49.999998,
+          49.999998,
+          16.666666,
+          49.999998,
+          16.666666,
+          16.666666,
+          33.333332,
+          16.666666
+        ],
+        "missedDeadline": 8,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.chartMonthly",
+      "iteration": 0,
+      "elapsedMs": 701.2441,
+      "before": {
+        "pssKiB": 257251,
+        "managedBytes": 12874048,
+        "nativeBytes": 43323984,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 266169,
+        "managedBytes": 18543104,
+        "nativeBytes": 43849680,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 18543104,
+      "sampledPeakNativeBytes": 44392592,
+      "frames": {
+        "totalDurationMs": [
+          32.373632,
+          21.350934,
+          26.668168,
+          34.88984,
+          17.250308,
+          34.032142,
+          289.585542,
+          285.58901,
+          284.130444
+        ],
+        "deadlineMs": [
+          16.666666,
+          16.666666,
+          33.333332,
+          33.333332,
+          16.666666,
+          33.333332,
+          66.666664,
+          283.333322,
+          299.999988
+        ],
+        "missedDeadline": 7,
+        "callbackReportsDropped": 6,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.chartYearly",
+      "iteration": 0,
+      "elapsedMs": 298.0126,
+      "before": {
+        "pssKiB": 266189,
+        "managedBytes": 18543104,
+        "nativeBytes": 43849680,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 267729,
+        "managedBytes": 20071104,
+        "nativeBytes": 44298768,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 20071104,
+      "sampledPeakNativeBytes": 44315776,
+      "frames": {
+        "totalDurationMs": [
+          21.171526,
+          31.20176,
+          17.727128,
+          45.729928,
+          29.6057,
+          34.700734,
+          33.576368,
+          16.525736
+        ],
+        "deadlineMs": [
+          0,
+          33.333332,
+          16.666666,
+          49.999998,
+          33.333332,
+          33.333332,
+          49.999998,
+          16.666666
+        ],
+        "missedDeadline": 2,
+        "callbackReportsDropped": 4,
+        "windowsObserved": 1,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.annualReport",
+      "iteration": 1,
+      "elapsedMs": 933.5201,
+      "before": {
+        "pssKiB": 267805,
+        "managedBytes": 20136640,
+        "nativeBytes": 44377040,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 267301,
+        "managedBytes": 18902960,
+        "nativeBytes": 41420192,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 30966688,
+      "sampledPeakNativeBytes": 46820016,
+      "frames": {
+        "totalDurationMs": [
+          51.687576,
+          18.078578,
+          34.831312,
+          30.13805,
+          34.314984,
+          234.72011,
+          52.656218,
+          36.721586,
+          9.994188,
+          18.677622,
+          34.947322,
+          30.406758,
+          34.355592,
+          51.636868,
+          76.731202,
+          94.841302,
+          17.751806,
+          36.61164,
+          22.818608,
+          117.843406,
+          93.917906,
+          72.147942
+        ],
+        "deadlineMs": [
+          49.999998,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          249.99999,
+          66.666664,
+          49.999998,
+          16.666666,
+          16.666666,
+          49.999998,
+          16.666666,
+          33.333332,
+          49.999998,
+          16.666666,
+          66.666664,
+          16.666666,
+          33.333332,
+          0,
+          99.999996,
+          16.666666,
+          66.666664
+        ],
+        "missedDeadline": 14,
+        "callbackReportsDropped": 13,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.monthList",
+      "iteration": 1,
+      "elapsedMs": 403.1594,
+      "before": {
+        "pssKiB": 267321,
+        "managedBytes": 18902960,
+        "nativeBytes": 41420192,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 268517,
+        "managedBytes": 20189200,
+        "nativeBytes": 42038640,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 20156432,
+      "sampledPeakNativeBytes": 42100352,
+      "frames": {
+        "totalDurationMs": [
+          33.402652,
+          24.34232,
+          43.290688,
+          35.749424,
+          35.256654,
+          51.485822,
+          16.029658,
+          38.096194,
+          22.771028,
+          26.497096,
+          21.57023,
+          23.677898,
+          18.669232
+        ],
+        "deadlineMs": [
+          16.666666,
+          0,
+          16.666666,
+          16.666666,
+          16.666666,
+          16.666666,
+          0,
+          16.666666,
+          0,
+          16.666666,
+          0,
+          16.666666,
+          0
+        ],
+        "missedDeadline": 8,
+        "callbackReportsDropped": 2,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.monthReport",
+      "iteration": 1,
+      "elapsedMs": 301.6223,
+      "before": {
+        "pssKiB": 268541,
+        "managedBytes": 20221968,
+        "nativeBytes": 42038640,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 272701,
+        "managedBytes": 24142496,
+        "nativeBytes": 43058768,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 24142496,
+      "sampledPeakNativeBytes": 43040672,
+      "frames": {
+        "totalDurationMs": [
+          14.796538,
+          32.195172,
+          36.395106,
+          31.099212,
+          35.077546
+        ],
+        "deadlineMs": [
+          16.666666,
+          16.666666,
+          33.333332,
+          16.666666,
+          33.333332
+        ],
+        "missedDeadline": 4,
+        "callbackReportsDropped": 5,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.monthTailJump",
+      "iteration": 1,
+      "elapsedMs": 105.6444,
+      "before": {
+        "pssKiB": 272761,
+        "managedBytes": 24240800,
+        "nativeBytes": 43058368,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 273285,
+        "managedBytes": 24797952,
+        "nativeBytes": 43304768,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 24797952,
+      "sampledPeakNativeBytes": 43323344,
+      "frames": {
+        "totalDurationMs": [
+          16.75692
+        ],
+        "deadlineMs": [
+          16.666666
+        ],
+        "missedDeadline": 1,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.monthScrollGestures",
+      "iteration": 1,
+      "elapsedMs": 866.6471,
+      "before": {
+        "pssKiB": 273285,
+        "managedBytes": 24797952,
+        "nativeBytes": 43304768,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 277601,
+        "managedBytes": 28074864,
+        "nativeBytes": 45048368,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 28042096,
+      "sampledPeakNativeBytes": 44988576,
+      "frames": {
+        "totalDurationMs": [
+          85.072158,
+          165.444428,
+          37.235434,
+          17.909038,
+          151.372372,
+          22.822178,
+          70.684246,
+          151.973782,
+          24.171488
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          33.333332,
+          16.666666,
+          33.333332,
+          33.333332,
+          16.666666,
+          33.333332,
+          33.333332
+        ],
+        "missedDeadline": 7,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.chartMonthly",
+      "iteration": 1,
+      "elapsedMs": 473.3716,
+      "before": {
+        "pssKiB": 281709,
+        "managedBytes": 31478736,
+        "nativeBytes": 45967344,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 254765,
+        "managedBytes": 20517152,
+        "nativeBytes": 43139184,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 36951200,
+      "sampledPeakNativeBytes": 47669728,
+      "frames": {
+        "totalDurationMs": [
+          32.967918,
+          23.677786,
+          37.37992,
+          34.570526,
+          21.837594,
+          34.559828,
+          34.665262,
+          36.15193
+        ],
+        "deadlineMs": [
+          16.666666,
+          16.666666,
+          33.333332,
+          49.999998,
+          16.666666,
+          33.333332,
+          49.999998,
+          16.666666
+        ],
+        "missedDeadline": 6,
+        "callbackReportsDropped": 5,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.chartYearly",
+      "iteration": 1,
+      "elapsedMs": 245.53,
+      "before": {
+        "pssKiB": 269225,
+        "managedBytes": 20549920,
+        "nativeBytes": 43144368,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 270677,
+        "managedBytes": 22086112,
+        "nativeBytes": 43505888,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 22086112,
+      "sampledPeakNativeBytes": 43524352,
+      "frames": {
+        "totalDurationMs": [
+          34.495572,
+          23.18924,
+          29.736674,
+          28.571242,
+          34.76521,
+          28.404578,
+          35.757412,
+          36.107746
+        ],
+        "deadlineMs": [
+          49.999998,
+          33.333332,
+          33.333332,
+          16.666666,
+          33.333332,
+          16.666666,
+          33.333332,
+          49.999998
+        ],
+        "missedDeadline": 4,
+        "callbackReportsDropped": 1,
+        "windowsObserved": 1,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.annualReport",
+      "iteration": 2,
+      "elapsedMs": 687.4251,
+      "before": {
+        "pssKiB": 270745,
+        "managedBytes": 22151648,
+        "nativeBytes": 43569888,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 284937,
+        "managedBytes": 35193840,
+        "nativeBytes": 45374288,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 35193840,
+      "sampledPeakNativeBytes": 47082032,
+      "frames": {
+        "totalDurationMs": [
+          33.013158,
+          33.687392,
+          26.75576,
+          31.244296,
+          184.935524,
+          41.991364,
+          35.128332,
+          53.193332,
+          34.751234,
+          34.624102,
+          30.54647,
+          51.98661,
+          267.623036,
+          84.645912,
+          267.609736,
+          81.070912,
+          54.017048,
+          118.67228,
+          115.00408,
+          74.027884
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          0,
+          16.666666,
+          183.333326,
+          49.999998,
+          16.666666,
+          66.666664,
+          49.999998,
+          16.666666,
+          33.333332,
+          33.333332,
+          166.66666,
+          66.666664,
+          266.666656,
+          66.666664,
+          33.333332,
+          83.33333,
+          116.666662,
+          16.666666
+        ],
+        "missedDeadline": 14,
+        "callbackReportsDropped": 8,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.monthList",
+      "iteration": 2,
+      "elapsedMs": 356.6282,
+      "before": {
+        "pssKiB": 284941,
+        "managedBytes": 35193840,
+        "nativeBytes": 45373744,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 286369,
+        "managedBytes": 36471888,
+        "nativeBytes": 45973440,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 36471888,
+      "sampledPeakNativeBytes": 45991136,
+      "frames": {
+        "totalDurationMs": [
+          33.620726,
+          35.056094,
+          24.605196,
+          12.771864,
+          36.673528,
+          26.621464,
+          18.659166,
+          34.109871,
+          35.570206,
+          254.345462
+        ],
+        "deadlineMs": [
+          33.333332,
+          16.666666,
+          -16.666666,
+          16.666666,
+          16.666666,
+          16.666666,
+          -16.666666,
+          16.666666,
+          1.0E-6,
+          266.674217
+        ],
+        "missedDeadline": 6,
+        "callbackReportsDropped": 3,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.monthReport",
+      "iteration": 2,
+      "elapsedMs": 282.5556,
+      "before": {
+        "pssKiB": 286381,
+        "managedBytes": 36471888,
+        "nativeBytes": 45972976,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 276101,
+        "managedBytes": 25330304,
+        "nativeBytes": 45931104,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 39040272,
+      "sampledPeakNativeBytes": 46077792,
+      "frames": {
+        "totalDurationMs": [
+          14.78231,
+          25.729144,
+          43.233578,
+          35.44725,
+          35.894084
+        ],
+        "deadlineMs": [
+          16.666666,
+          16.666666,
+          33.333332,
+          33.333332,
+          49.999998
+        ],
+        "missedDeadline": 3,
+        "callbackReportsDropped": 4,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.monthTailJump",
+      "iteration": 2,
+      "elapsedMs": 77.0998,
+      "before": {
+        "pssKiB": 276173,
+        "managedBytes": 25395840,
+        "nativeBytes": 45930656,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 276741,
+        "managedBytes": 25985760,
+        "nativeBytes": 46177136,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 25952992,
+      "sampledPeakNativeBytes": 46194688,
+      "frames": {
+        "totalDurationMs": [
+          17.681724
+        ],
+        "deadlineMs": [
+          16.666666
+        ],
+        "missedDeadline": 1,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.monthScrollGestures",
+      "iteration": 2,
+      "elapsedMs": 765.5367,
+      "before": {
+        "pssKiB": 276741,
+        "managedBytes": 25985760,
+        "nativeBytes": 46177136,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 280989,
+        "managedBytes": 29262656,
+        "nativeBytes": 47916608,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 29229888,
+      "sampledPeakNativeBytes": 47792448,
+      "frames": {
+        "totalDurationMs": [
+          67.695228,
+          131.773264,
+          25.406836,
+          62.524704,
+          134.22264,
+          34.369012,
+          68.57508,
+          114.590816,
+          34.633154
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          16.666666,
+          16.666666,
+          16.666666,
+          33.333332,
+          33.333332,
+          33.333332,
+          16.666666
+        ],
+        "missedDeadline": 9,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.chartMonthly",
+      "iteration": 2,
+      "elapsedMs": 463.3187,
+      "before": {
+        "pssKiB": 285069,
+        "managedBytes": 32691104,
+        "nativeBytes": 48834576,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 269257,
+        "managedBytes": 22126736,
+        "nativeBytes": 42416080,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 33739888,
+      "sampledPeakNativeBytes": 49457616,
+      "frames": {
+        "totalDurationMs": [
+          51.994352,
+          45.36492,
+          37.521688,
+          35.985726,
+          19.916794,
+          36.212228,
+          66.915428,
+          66.147562,
+          52.52973
+        ],
+        "deadlineMs": [
+          16.666666,
+          49.999998,
+          16.666666,
+          49.999998,
+          16.666666,
+          33.333332,
+          66.666664,
+          83.33333,
+          66.666664
+        ],
+        "missedDeadline": 5,
+        "callbackReportsDropped": 4,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-10000",
+      "phase": "ui.chartYearly",
+      "iteration": 2,
+      "elapsedMs": 241.5833,
+      "before": {
+        "pssKiB": 269273,
+        "managedBytes": 22126736,
+        "nativeBytes": 42420544,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 271153,
+        "managedBytes": 23728464,
+        "nativeBytes": 42787328,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 23695696,
+      "sampledPeakNativeBytes": 42804768,
+      "frames": {
+        "totalDurationMs": [
+          18.301838,
+          18.261972,
+          35.203606,
+          35.527908,
+          35.337042,
+          19.61811,
+          39.64511,
+          51.707444
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          33.333332,
+          33.333332,
+          49.999998,
+          16.666666,
+          49.999998,
+          49.999998
+        ],
+        "missedDeadline": 5,
+        "callbackReportsDropped": 1,
+        "windowsObserved": 1,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "query.all",
+      "iteration": 0,
+      "elapsedMs": 1634.2062,
+      "before": {
+        "pssKiB": 306193,
+        "managedBytes": 46604688,
+        "nativeBytes": 35087920,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 308473,
+        "managedBytes": 46604688,
+        "nativeBytes": 35086304,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 60199312,
+      "sampledPeakNativeBytes": 52708336,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "query.all",
+      "iteration": 1,
+      "elapsedMs": 1725.7587,
+      "before": {
+        "pssKiB": 281221,
+        "managedBytes": 46637456,
+        "nativeBytes": 35083568,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 276929,
+        "managedBytes": 46682512,
+        "nativeBytes": 35083632,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 59220416,
+      "sampledPeakNativeBytes": 52708320,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "query.all",
+      "iteration": 2,
+      "elapsedMs": 1505.7286,
+      "before": {
+        "pssKiB": 293041,
+        "managedBytes": 46682512,
+        "nativeBytes": 35083632,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 290141,
+        "managedBytes": 48345488,
+        "nativeBytes": 35083568,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 57733520,
+      "sampledPeakNativeBytes": 52708384,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "query.all",
+      "iteration": 3,
+      "elapsedMs": 1543.3479,
+      "before": {
+        "pssKiB": 290141,
+        "managedBytes": 48345488,
+        "nativeBytes": 35083568,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 272469,
+        "managedBytes": 46915984,
+        "nativeBytes": 35083568,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 58634640,
+      "sampledPeakNativeBytes": 52708320,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "query.all",
+      "iteration": 4,
+      "elapsedMs": 1487.3101,
+      "before": {
+        "pssKiB": 286697,
+        "managedBytes": 46915984,
+        "nativeBytes": 35083568,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 295825,
+        "managedBytes": 48349584,
+        "nativeBytes": 35083568,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 57213328,
+      "sampledPeakNativeBytes": 52708320,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "query.yearSummaries",
+      "iteration": 0,
+      "elapsedMs": 39.1081,
+      "before": {
+        "pssKiB": 299061,
+        "managedBytes": 48415120,
+        "nativeBytes": 34953568,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 299073,
+        "managedBytes": 48513472,
+        "nativeBytes": 34953616,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 48513472,
+      "sampledPeakNativeBytes": 41318320,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "query.yearSummaries",
+      "iteration": 1,
+      "elapsedMs": 37.837,
+      "before": {
+        "pssKiB": 299073,
+        "managedBytes": 48513472,
+        "nativeBytes": 34953616,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 299149,
+        "managedBytes": 48546288,
+        "nativeBytes": 34953664,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 48546288,
+      "sampledPeakNativeBytes": 41318368,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "query.yearSummaries",
+      "iteration": 2,
+      "elapsedMs": 37.3426,
+      "before": {
+        "pssKiB": 299149,
+        "managedBytes": 48546288,
+        "nativeBytes": 34953664,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 299057,
+        "managedBytes": 48579104,
+        "nativeBytes": 34953712,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 48579104,
+      "sampledPeakNativeBytes": 41318416,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "query.yearSummaries",
+      "iteration": 3,
+      "elapsedMs": 39.8942,
+      "before": {
+        "pssKiB": 299061,
+        "managedBytes": 48579104,
+        "nativeBytes": 34953712,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 299085,
+        "managedBytes": 48611920,
+        "nativeBytes": 34953760,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 48611920,
+      "sampledPeakNativeBytes": 41318464,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "query.yearSummaries",
+      "iteration": 4,
+      "elapsedMs": 38.9087,
+      "before": {
+        "pssKiB": 299089,
+        "managedBytes": 48611920,
+        "nativeBytes": 34953760,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 299165,
+        "managedBytes": 48644736,
+        "nativeBytes": 34953808,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 48644736,
+      "sampledPeakNativeBytes": 41318512,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "report.queryTwoYears",
+      "iteration": 0,
+      "elapsedMs": 915.9887,
+      "before": {
+        "pssKiB": 290157,
+        "managedBytes": 47702416,
+        "nativeBytes": 34953520,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 297753,
+        "managedBytes": 51319184,
+        "nativeBytes": 34953568,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 55132560,
+      "sampledPeakNativeBytes": 44173040,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "report.queryTwoYears",
+      "iteration": 1,
+      "elapsedMs": 878.5691,
+      "before": {
+        "pssKiB": 297753,
+        "managedBytes": 51319184,
+        "nativeBytes": 34953568,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 294777,
+        "managedBytes": 44585360,
+        "nativeBytes": 34956304,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 55865792,
+      "sampledPeakNativeBytes": 44186800,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "report.queryTwoYears",
+      "iteration": 2,
+      "elapsedMs": 891.2585,
+      "before": {
+        "pssKiB": 268689,
+        "managedBytes": 44618128,
+        "nativeBytes": 34953568,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 292941,
+        "managedBytes": 50213264,
+        "nativeBytes": 34953568,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 54251920,
+      "sampledPeakNativeBytes": 44186800,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "report.queryTwoYears",
+      "iteration": 3,
+      "elapsedMs": 892.4123,
+      "before": {
+        "pssKiB": 292941,
+        "managedBytes": 50213264,
+        "nativeBytes": 34953568,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 298989,
+        "managedBytes": 51261840,
+        "nativeBytes": 34953568,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 54481296,
+      "sampledPeakNativeBytes": 44186800,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "report.queryTwoYears",
+      "iteration": 4,
+      "elapsedMs": 956.7737,
+      "before": {
+        "pssKiB": 298989,
+        "managedBytes": 51261840,
+        "nativeBytes": 34953568,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 296981,
+        "managedBytes": 52695440,
+        "nativeBytes": 34953568,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 54514064,
+      "sampledPeakNativeBytes": 44173136,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 0,
+      "elapsedMs": 56.1278,
+      "before": {
+        "pssKiB": 291345,
+        "managedBytes": 51442064,
+        "nativeBytes": 34953488,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 296897,
+        "managedBytes": 57463232,
+        "nativeBytes": 34953536,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 57463232,
+      "sampledPeakNativeBytes": 34961296,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 1,
+      "elapsedMs": 50.7389,
+      "before": {
+        "pssKiB": 296897,
+        "managedBytes": 57463232,
+        "nativeBytes": 34953536,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 302445,
+        "managedBytes": 63484400,
+        "nativeBytes": 34953584,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 63484400,
+      "sampledPeakNativeBytes": 34961344,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 2,
+      "elapsedMs": 57.5167,
+      "before": {
+        "pssKiB": 302445,
+        "managedBytes": 63484400,
+        "nativeBytes": 34953584,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 307997,
+        "managedBytes": 69505568,
+        "nativeBytes": 34953632,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 69505568,
+      "sampledPeakNativeBytes": 34961392,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 3,
+      "elapsedMs": 73.5602,
+      "before": {
+        "pssKiB": 307997,
+        "managedBytes": 69505568,
+        "nativeBytes": 34953632,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 291577,
+        "managedBytes": 51458448,
+        "nativeBytes": 34953632,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 70226320,
+      "sampledPeakNativeBytes": 34963968,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 4,
+      "elapsedMs": 50.8576,
+      "before": {
+        "pssKiB": 291577,
+        "managedBytes": 51458448,
+        "nativeBytes": 34953632,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 297133,
+        "managedBytes": 57479616,
+        "nativeBytes": 34953680,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 57479616,
+      "sampledPeakNativeBytes": 34961440,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 0,
+      "elapsedMs": 140.7899,
+      "before": {
+        "pssKiB": 304697,
+        "managedBytes": 65491584,
+        "nativeBytes": 34953872,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 288121,
+        "managedBytes": 47796624,
+        "nativeBytes": 34953888,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 70931312,
+      "sampledPeakNativeBytes": 34966432,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 1,
+      "elapsedMs": 122.0715,
+      "before": {
+        "pssKiB": 288129,
+        "managedBytes": 47796624,
+        "nativeBytes": 34953888,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 295153,
+        "managedBytes": 55095936,
+        "nativeBytes": 34953936,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 55095936,
+      "sampledPeakNativeBytes": 34961696,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 2,
+      "elapsedMs": 119.3848,
+      "before": {
+        "pssKiB": 295157,
+        "managedBytes": 55095936,
+        "nativeBytes": 34953936,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 302185,
+        "managedBytes": 62395248,
+        "nativeBytes": 34953984,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 62395248,
+      "sampledPeakNativeBytes": 34961744,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 3,
+      "elapsedMs": 116.6504,
+      "before": {
+        "pssKiB": 302189,
+        "managedBytes": 62395248,
+        "nativeBytes": 34953984,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 309209,
+        "managedBytes": 69694576,
+        "nativeBytes": 34954032,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 69694576,
+      "sampledPeakNativeBytes": 34961792,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 4,
+      "elapsedMs": 129.8765,
+      "before": {
+        "pssKiB": 309213,
+        "managedBytes": 69694576,
+        "nativeBytes": 34954032,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 293213,
+        "managedBytes": 53006736,
+        "nativeBytes": 34953888,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 69760352,
+      "sampledPeakNativeBytes": 34964384,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "png.renderAndPublish",
+      "iteration": 0,
+      "elapsedMs": 176.8258,
+      "before": {
+        "pssKiB": 316865,
+        "managedBytes": 60375536,
+        "nativeBytes": 48908416,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 335325,
+        "managedBytes": 65626656,
+        "nativeBytes": 62840816,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 65626656,
+      "sampledPeakNativeBytes": 63184992,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "png.renderAndPublish",
+      "iteration": 1,
+      "elapsedMs": 201.6651,
+      "before": {
+        "pssKiB": 335325,
+        "managedBytes": 65626656,
+        "nativeBytes": 62840816,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 299653,
+        "managedBytes": 47026576,
+        "nativeBytes": 48906032,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 69976656,
+      "sampledPeakNativeBytes": 77120032,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "png.renderAndPublish",
+      "iteration": 2,
+      "elapsedMs": 183.1412,
+      "before": {
+        "pssKiB": 299653,
+        "managedBytes": 47026576,
+        "nativeBytes": 48906032,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 318117,
+        "managedBytes": 52273600,
+        "nativeBytes": 62838304,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 52273600,
+      "sampledPeakNativeBytes": 63182480,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "png.renderAndPublish",
+      "iteration": 3,
+      "elapsedMs": 180.472,
+      "before": {
+        "pssKiB": 318117,
+        "managedBytes": 52273600,
+        "nativeBytes": 62838304,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 336565,
+        "managedBytes": 57524720,
+        "nativeBytes": 76770576,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 57524720,
+      "sampledPeakNativeBytes": 77114752,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "png.renderAndPublish",
+      "iteration": 4,
+      "elapsedMs": 190.0114,
+      "before": {
+        "pssKiB": 336569,
+        "managedBytes": 57524720,
+        "nativeBytes": 76770576,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 355005,
+        "managedBytes": 62775840,
+        "nativeBytes": 90702848,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 62775840,
+      "sampledPeakNativeBytes": 91047024,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 0,
+      "elapsedMs": 1866.4862,
+      "before": {
+        "pssKiB": 285489,
+        "managedBytes": 43471280,
+        "nativeBytes": 35103168,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 286749,
+        "managedBytes": 47952304,
+        "nativeBytes": 35102656,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 53944752,
+      "sampledPeakNativeBytes": 52727968,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 1,
+      "elapsedMs": 1910.6139,
+      "before": {
+        "pssKiB": 286853,
+        "managedBytes": 47993264,
+        "nativeBytes": 35103216,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 285613,
+        "managedBytes": 46805424,
+        "nativeBytes": 35102656,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 58261936,
+      "sampledPeakNativeBytes": 52728016,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 2,
+      "elapsedMs": 1835.4088,
+      "before": {
+        "pssKiB": 286001,
+        "managedBytes": 47145392,
+        "nativeBytes": 35103216,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 289325,
+        "managedBytes": 42713520,
+        "nativeBytes": 35102720,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 60416464,
+      "sampledPeakNativeBytes": 52728080,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 3,
+      "elapsedMs": 1892.846,
+      "before": {
+        "pssKiB": 289609,
+        "managedBytes": 42951088,
+        "nativeBytes": 35103280,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 288433,
+        "managedBytes": 41828784,
+        "nativeBytes": 35102720,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 58622416,
+      "sampledPeakNativeBytes": 52728080,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 4,
+      "elapsedMs": 1858.1196,
+      "before": {
+        "pssKiB": 289329,
+        "managedBytes": 42688944,
+        "nativeBytes": 35103280,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 292373,
+        "managedBytes": 45171120,
+        "nativeBytes": 35102720,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 58786256,
+      "sampledPeakNativeBytes": 52728080,
+      "frames": null
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.selectLedgerAndHome",
+      "iteration": 0,
+      "elapsedMs": 124.0758,
+      "before": {
+        "pssKiB": 291517,
+        "managedBytes": 47247792,
+        "nativeBytes": 34977344,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 296237,
+        "managedBytes": 49902096,
+        "nativeBytes": 37531088,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 49902096,
+      "sampledPeakNativeBytes": 37548656,
+      "frames": {
+        "totalDurationMs": [],
+        "deadlineMs": [],
+        "missedDeadline": 0,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 1,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.annualReport",
+      "iteration": 0,
+      "elapsedMs": 791.3377,
+      "before": {
+        "pssKiB": 296237,
+        "managedBytes": 49902096,
+        "nativeBytes": 37531088,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 301429,
+        "managedBytes": 44679472,
+        "nativeBytes": 45327840,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 56656176,
+      "sampledPeakNativeBytes": 55530944,
+      "frames": {
+        "totalDurationMs": [
+          12.425804,
+          18.983238,
+          24.972472,
+          36.142406,
+          100.914314,
+          17.522984,
+          34.390318,
+          51.886652,
+          49.294052,
+          58.176586,
+          68.74402,
+          32.712656,
+          73.093822,
+          78.36519,
+          45.001126,
+          37.435494,
+          43.592262,
+          44.97973,
+          36.568098
+        ],
+        "deadlineMs": [
+          16.666666,
+          16.666666,
+          33.333332,
+          33.333332,
+          16.666666,
+          -33.333332,
+          33.333332,
+          16.666666,
+          49.999998,
+          49.999998,
+          49.999998,
+          0,
+          66.666664,
+          49.999998,
+          16.666666,
+          16.666666,
+          0,
+          16.666666,
+          16.666666
+        ],
+        "missedDeadline": 13,
+        "callbackReportsDropped": 9,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.monthList",
+      "iteration": 0,
+      "elapsedMs": 967.746,
+      "before": {
+        "pssKiB": 304873,
+        "managedBytes": 44679472,
+        "nativeBytes": 51649552,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 291861,
+        "managedBytes": 42700816,
+        "nativeBytes": 37566080,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 44867408,
+      "sampledPeakNativeBytes": 53246800,
+      "frames": {
+        "totalDurationMs": [
+          52.12304,
+          49.869008,
+          34.748576,
+          35.434474,
+          52.485344,
+          19.135312,
+          23.892146,
+          20.57548,
+          43.23098,
+          34.337348
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          16.666666,
+          16.666666,
+          0,
+          -33.333332,
+          33.333332,
+          0,
+          33.333332,
+          33.333332
+        ],
+        "missedDeadline": 6,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.monthReport",
+      "iteration": 0,
+      "elapsedMs": 517.5216,
+      "before": {
+        "pssKiB": 291865,
+        "managedBytes": 42700816,
+        "nativeBytes": 37566080,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 283873,
+        "managedBytes": 36278544,
+        "nativeBytes": 38558512,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 53772112,
+      "sampledPeakNativeBytes": 38619008,
+      "frames": {
+        "totalDurationMs": [
+          17.851214,
+          26.422648,
+          41.310982,
+          32.259264,
+          32.793798
+        ],
+        "deadlineMs": [
+          16.666666,
+          16.666666,
+          33.333332,
+          16.666666,
+          33.333332
+        ],
+        "missedDeadline": 4,
+        "callbackReportsDropped": 13,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.monthTailJump",
+      "iteration": 0,
+      "elapsedMs": 70.4846,
+      "before": {
+        "pssKiB": 283945,
+        "managedBytes": 36311312,
+        "nativeBytes": 38558512,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 284573,
+        "managedBytes": 36901232,
+        "nativeBytes": 38819488,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 36868464,
+      "sampledPeakNativeBytes": 38837504,
+      "frames": {
+        "totalDurationMs": [],
+        "deadlineMs": [],
+        "missedDeadline": 0,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.monthScrollGestures",
+      "iteration": 0,
+      "elapsedMs": 668.369,
+      "before": {
+        "pssKiB": 284573,
+        "managedBytes": 36901232,
+        "nativeBytes": 38819488,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 288689,
+        "managedBytes": 39981520,
+        "nativeBytes": 40677472,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 39981520,
+      "sampledPeakNativeBytes": 40554288,
+      "frames": {
+        "totalDurationMs": [
+          58.884542,
+          123.190744,
+          35.565182,
+          13.359452,
+          113.921586,
+          35.79339,
+          18.25346,
+          95.046194,
+          13.254632
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          33.333332,
+          16.666666,
+          16.666666,
+          33.333332,
+          16.666666,
+          33.333332,
+          16.666666
+        ],
+        "missedDeadline": 7,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.chartMonthly",
+      "iteration": 0,
+      "elapsedMs": 345.6747,
+      "before": {
+        "pssKiB": 273337,
+        "managedBytes": 30794000,
+        "nativeBytes": 38284544,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 285429,
+        "managedBytes": 34623952,
+        "nativeBytes": 38484640,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 32797136,
+      "sampledPeakNativeBytes": 46588400,
+      "frames": {
+        "totalDurationMs": [
+          25.884498,
+          24.148466,
+          26.037,
+          34.833602,
+          20.77427,
+          35.110204,
+          32.995438,
+          52.650638
+        ],
+        "deadlineMs": [
+          16.666666,
+          16.666666,
+          33.333332,
+          16.666666,
+          0,
+          16.666666,
+          49.999998,
+          66.666664
+        ],
+        "missedDeadline": 4,
+        "callbackReportsDropped": 1,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.chartYearly",
+      "iteration": 0,
+      "elapsedMs": 1009.041,
+      "before": {
+        "pssKiB": 285153,
+        "managedBytes": 36753872,
+        "nativeBytes": 38483856,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 289477,
+        "managedBytes": 44003600,
+        "nativeBytes": 38119168,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 53006992,
+      "sampledPeakNativeBytes": 46954480,
+      "frames": {
+        "totalDurationMs": [
+          21.20158,
+          18.622348,
+          51.026948,
+          17.89905,
+          31.973284,
+          89.096318,
+          85.166586,
+          82.61742,
+          51.293322,
+          27.100424,
+          34.622758,
+          31.148592,
+          36.227226,
+          19.042494,
+          17.825462,
+          16.312296,
+          16.70533,
+          18.055264,
+          18.248098,
+          17.388232,
+          34.147766,
+          51.707166,
+          17.749668,
+          18.128236,
+          18.47507,
+          36.179004,
+          38.872238,
+          26.149906,
+          35.87914,
+          34.715974,
+          17.864042,
+          15.133276,
+          18.12061,
+          21.447044,
+          29.760378,
+          33.428412,
+          18.262218,
+          198.563478
+        ],
+        "deadlineMs": [
+          33.333332,
+          16.666666,
+          49.999998,
+          33.333332,
+          33.333332,
+          33.333332,
+          83.33333,
+          99.999996,
+          66.666664,
+          33.333332,
+          33.333332,
+          49.999998,
+          49.999998,
+          16.666666,
+          16.666666,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          66.666664,
+          33.333332,
+          16.666666,
+          33.333332,
+          33.333332,
+          49.999998,
+          16.666666,
+          33.333332,
+          49.999998,
+          16.666666,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          216.666658
+        ],
+        "missedDeadline": 14,
+        "callbackReportsDropped": 6,
+        "windowsObserved": 1,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.annualReport",
+      "iteration": 1,
+      "elapsedMs": 837.0542,
+      "before": {
+        "pssKiB": 289533,
+        "managedBytes": 44069136,
+        "nativeBytes": 38185520,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 309521,
+        "managedBytes": 50729680,
+        "nativeBytes": 43956144,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 50270928,
+      "sampledPeakNativeBytes": 58554288,
+      "frames": {
+        "totalDurationMs": [
+          30.17339,
+          30.758524,
+          37.483558,
+          18.961196,
+          19.22283,
+          46.08763,
+          48.417164,
+          36.103032,
+          50.509166,
+          34.388834,
+          46.464268,
+          35.61091,
+          23.023478,
+          37.794212,
+          307.180704,
+          52.659418,
+          30.140016,
+          25.517384,
+          36.332986
+        ],
+        "deadlineMs": [
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          49.999998,
+          49.999998,
+          33.333332,
+          49.999998,
+          49.999998,
+          49.999998,
+          0,
+          33.333332,
+          33.333332,
+          199.999992,
+          16.666666,
+          -33.333332,
+          16.666666,
+          -16.666666
+        ],
+        "missedDeadline": 7,
+        "callbackReportsDropped": 11,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.monthList",
+      "iteration": 1,
+      "elapsedMs": 1282.543,
+      "before": {
+        "pssKiB": 311981,
+        "managedBytes": 50729680,
+        "nativeBytes": 45029952,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 295901,
+        "managedBytes": 51392544,
+        "nativeBytes": 37455504,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 56873088,
+      "sampledPeakNativeBytes": 52097632,
+      "frames": {
+        "totalDurationMs": [
+          30.446162,
+          34.813096,
+          42.640398,
+          58.941696,
+          18.7564,
+          41.4445,
+          155.75903,
+          34.714236,
+          33.975504,
+          34.090372,
+          26.40294,
+          55.71474,
+          45.382508
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          -16.666666,
+          16.666666,
+          16.666666,
+          16.666666,
+          149.999994,
+          -33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          49.999998,
+          33.333332
+        ],
+        "missedDeadline": 10,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.monthReport",
+      "iteration": 1,
+      "elapsedMs": 510.4091,
+      "before": {
+        "pssKiB": 295901,
+        "managedBytes": 51392544,
+        "nativeBytes": 37455504,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 291621,
+        "managedBytes": 46194976,
+        "nativeBytes": 38395152,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 52424928,
+      "sampledPeakNativeBytes": 38479776,
+      "frames": {
+        "totalDurationMs": [
+          18.221116,
+          35.99455,
+          40.208884,
+          35.799964,
+          23.848532,
+          27.877466,
+          36.5534
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          49.999998,
+          33.333332,
+          16.666666,
+          33.333332,
+          33.333332
+        ],
+        "missedDeadline": 5,
+        "callbackReportsDropped": 12,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.monthTailJump",
+      "iteration": 1,
+      "elapsedMs": 73.5037,
+      "before": {
+        "pssKiB": 291681,
+        "managedBytes": 46227744,
+        "nativeBytes": 38395200,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 292281,
+        "managedBytes": 46817664,
+        "nativeBytes": 38645664,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 46784896,
+      "sampledPeakNativeBytes": 38689280,
+      "frames": {
+        "totalDurationMs": [
+          17.456106
+        ],
+        "deadlineMs": [
+          16.666666
+        ],
+        "missedDeadline": 1,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.monthScrollGestures",
+      "iteration": 1,
+      "elapsedMs": 638.4117,
+      "before": {
+        "pssKiB": 292281,
+        "managedBytes": 46817664,
+        "nativeBytes": 38646256,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 296201,
+        "managedBytes": 49897952,
+        "nativeBytes": 40279520,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 49865184,
+      "sampledPeakNativeBytes": 40156528,
+      "frames": {
+        "totalDurationMs": [
+          58.09621,
+          90.969146,
+          13.275984,
+          44.599552,
+          102.342354,
+          34.250658,
+          51.543126,
+          102.385528,
+          17.991966
+        ],
+        "deadlineMs": [
+          16.666666,
+          16.666666,
+          16.666666,
+          16.666666,
+          16.666666,
+          33.333332,
+          33.333332,
+          33.333332,
+          16.666666
+        ],
+        "missedDeadline": 8,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.chartMonthly",
+      "iteration": 1,
+      "elapsedMs": 478.8095,
+      "before": {
+        "pssKiB": 288121,
+        "managedBytes": 40993056,
+        "nativeBytes": 39017392,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 299637,
+        "managedBytes": 46985696,
+        "nativeBytes": 40160272,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 46985696,
+      "sampledPeakNativeBytes": 48058720,
+      "frames": {
+        "totalDurationMs": [
+          30.320432,
+          30.464734,
+          36.653568,
+          32.284038,
+          34.570572,
+          35.55094,
+          20.728208,
+          47.537708,
+          61.216942,
+          52.53391,
+          61.324444
+        ],
+        "deadlineMs": [
+          16.666666,
+          16.666666,
+          33.333332,
+          16.666666,
+          33.333332,
+          16.666666,
+          33.333332,
+          49.999998,
+          49.999998,
+          49.999998,
+          66.666664
+        ],
+        "missedDeadline": 8,
+        "callbackReportsDropped": 2,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.chartYearly",
+      "iteration": 1,
+      "elapsedMs": 863.4353,
+      "before": {
+        "pssKiB": 296497,
+        "managedBytes": 49869280,
+        "nativeBytes": 42179312,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 262989,
+        "managedBytes": 20648640,
+        "nativeBytes": 37352816,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 53211808,
+      "sampledPeakNativeBytes": 48277648,
+      "frames": {
+        "totalDurationMs": [
+          32.527352,
+          35.37102,
+          18.814188,
+          29.894222,
+          84.202454,
+          35.07519,
+          17.711658,
+          31.977492,
+          51.226892,
+          25.970894,
+          50.717194,
+          17.656796,
+          16.39833,
+          14.305664,
+          16.522298,
+          17.980232,
+          17.490666,
+          17.6093,
+          16.363934,
+          11.186302,
+          16.912736,
+          27.81787,
+          31.314604,
+          34.079438,
+          34.651206,
+          18.119074,
+          34.998708,
+          30.948042,
+          34.036776,
+          18.438644,
+          14.515678,
+          19.217412,
+          22.417784
+        ],
+        "deadlineMs": [
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          83.33333,
+          49.999998,
+          33.333332,
+          33.333332,
+          49.999998,
+          16.666666,
+          49.999998,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          16.666666,
+          16.666666,
+          16.666666,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          49.999998,
+          49.999998,
+          16.666666,
+          33.333332,
+          33.333332,
+          33.333332
+        ],
+        "missedDeadline": 11,
+        "callbackReportsDropped": 4,
+        "windowsObserved": 1,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.annualReport",
+      "iteration": 2,
+      "elapsedMs": 689.696,
+      "before": {
+        "pssKiB": 263053,
+        "managedBytes": 20746944,
+        "nativeBytes": 37421408,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 284645,
+        "managedBytes": 26539136,
+        "nativeBytes": 38643808,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 26113152,
+      "sampledPeakNativeBytes": 57748704,
+      "frames": {
+        "totalDurationMs": [
+          51.218656,
+          23.212358,
+          30.265292,
+          34.936426,
+          35.22366,
+          18.214128,
+          35.690528,
+          25.488796,
+          35.11943,
+          33.691164,
+          24.706942,
+          267.788,
+          286.4662,
+          92.919242,
+          125.366342,
+          84.265778
+        ],
+        "deadlineMs": [
+          49.999998,
+          33.333332,
+          33.333332,
+          33.333332,
+          49.999998,
+          16.666666,
+          49.999998,
+          33.333332,
+          33.333332,
+          49.999998,
+          16.666666,
+          183.333326,
+          266.666656,
+          66.666664,
+          99.999996,
+          83.33333
+        ],
+        "missedDeadline": 10,
+        "callbackReportsDropped": 8,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.monthList",
+      "iteration": 2,
+      "elapsedMs": 1198.4089,
+      "before": {
+        "pssKiB": 281925,
+        "managedBytes": 27456640,
+        "nativeBytes": 37773632,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 280557,
+        "managedBytes": 36577168,
+        "nativeBytes": 37329184,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 46497872,
+      "sampledPeakNativeBytes": 54831312,
+      "frames": {
+        "totalDurationMs": [
+          31.010956,
+          52.46399,
+          41.91249,
+          22.471992,
+          34.14856,
+          42.797994,
+          145.519624,
+          50.968496,
+          25.124298,
+          20.725266,
+          53.592866,
+          51.418334,
+          234.72986
+        ],
+        "deadlineMs": [
+          0,
+          33.333332,
+          16.666666,
+          -16.666666,
+          16.666666,
+          0,
+          149.999994,
+          16.666666,
+          33.333332,
+          16.666666,
+          49.999998,
+          49.999998,
+          16.666666
+        ],
+        "missedDeadline": 8,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.monthReport",
+      "iteration": 2,
+      "elapsedMs": 726.4561,
+      "before": {
+        "pssKiB": 280561,
+        "managedBytes": 36577168,
+        "nativeBytes": 37329184,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 280865,
+        "managedBytes": 36516176,
+        "nativeBytes": 38254096,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 44691536,
+      "sampledPeakNativeBytes": 38338784,
+      "frames": {
+        "totalDurationMs": [
+          17.655606,
+          21.69054,
+          36.368874,
+          86.165058,
+          118.029426,
+          51.40153
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          33.333332,
+          0,
+          66.666664,
+          -33.333332
+        ],
+        "missedDeadline": 3,
+        "callbackReportsDropped": 11,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.monthTailJump",
+      "iteration": 2,
+      "elapsedMs": 108.9762,
+      "before": {
+        "pssKiB": 280937,
+        "managedBytes": 36548944,
+        "nativeBytes": 38254144,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 281533,
+        "managedBytes": 37138864,
+        "nativeBytes": 38500752,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 37106096,
+      "sampledPeakNativeBytes": 38518272,
+      "frames": {
+        "totalDurationMs": [],
+        "deadlineMs": [],
+        "missedDeadline": 0,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.monthScrollGestures",
+      "iteration": 2,
+      "elapsedMs": 997.5151,
+      "before": {
+        "pssKiB": 281533,
+        "managedBytes": 37138864,
+        "nativeBytes": 38500752,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 285533,
+        "managedBytes": 40251920,
+        "nativeBytes": 40175328,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 40219152,
+      "sampledPeakNativeBytes": 40006448,
+      "frames": {
+        "totalDurationMs": [
+          118.053682,
+          214.916452,
+          35.417694,
+          24.523066,
+          168.3459,
+          35.247674,
+          51.692976,
+          152.631078,
+          34.945218
+        ],
+        "deadlineMs": [
+          16.666666,
+          66.666664,
+          16.666666,
+          16.666666,
+          33.333332,
+          16.666666,
+          16.666666,
+          33.333332,
+          16.666666
+        ],
+        "missedDeadline": 9,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.chartMonthly",
+      "iteration": 2,
+      "elapsedMs": 326.1569,
+      "before": {
+        "pssKiB": 295941,
+        "managedBytes": 50524784,
+        "nativeBytes": 41042512,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 305025,
+        "managedBytes": 51974992,
+        "nativeBytes": 42177680,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 51942224,
+      "sampledPeakNativeBytes": 50225712,
+      "frames": {
+        "totalDurationMs": [
+          40.34765,
+          27.279618,
+          36.569552,
+          29.312654,
+          27.927588,
+          39.209222,
+          19.52899,
+          197.246684
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          0,
+          199.999992
+        ],
+        "missedDeadline": 3,
+        "callbackReportsDropped": 1,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "spread-50000",
+      "phase": "ui.chartYearly",
+      "iteration": 2,
+      "elapsedMs": 955.0233,
+      "before": {
+        "pssKiB": 303993,
+        "managedBytes": 54326096,
+        "nativeBytes": 42130656,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 283813,
+        "managedBytes": 38953296,
+        "nativeBytes": 39127248,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 55866288,
+      "sampledPeakNativeBytes": 50280720,
+      "frames": {
+        "totalDurationMs": [
+          19.579132,
+          25.352966,
+          30.8081,
+          29.449102,
+          31.096636,
+          35.61757,
+          18.569238,
+          67.61787,
+          20.948606,
+          34.60344,
+          34.757674,
+          34.005208,
+          34.341842,
+          42.812476,
+          47.67321,
+          35.433578,
+          43.007212,
+          34.73618,
+          44.293214,
+          35.108982,
+          42.620416,
+          35.504584,
+          34.240418,
+          16.694186,
+          17.97772,
+          26.802554,
+          30.610288,
+          34.538822,
+          17.88649,
+          12.507858,
+          18.270692,
+          19.579426,
+          34.66576,
+          35.186294,
+          34.847566,
+          184.349894
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          33.333332,
+          0,
+          33.333332,
+          33.333332,
+          16.666666,
+          83.33333,
+          33.333332,
+          33.333332,
+          49.999998,
+          49.999998,
+          49.999998,
+          49.999998,
+          49.999998,
+          33.333332,
+          49.999998,
+          16.666666,
+          49.999998,
+          16.666666,
+          49.999998,
+          16.666666,
+          49.999998,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          16.666666,
+          16.666666,
+          16.666666,
+          33.333332,
+          33.333332,
+          49.999998,
+          33.333332,
+          199.999992
+        ],
+        "missedDeadline": 13,
+        "callbackReportsDropped": 6,
+        "windowsObserved": 1,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "query.all",
+      "iteration": 0,
+      "elapsedMs": 100.5677,
+      "before": {
+        "pssKiB": 291925,
+        "managedBytes": 45011248,
+        "nativeBytes": 40805360,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 301385,
+        "managedBytes": 31191344,
+        "nativeBytes": 40808144,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 54194528,
+      "sampledPeakNativeBytes": 44337824,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "query.all",
+      "iteration": 1,
+      "elapsedMs": 101.5677,
+      "before": {
+        "pssKiB": 261993,
+        "managedBytes": 31224112,
+        "nativeBytes": 40805408,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 287645,
+        "managedBytes": 40407392,
+        "nativeBytes": 40805456,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 40407392,
+      "sampledPeakNativeBytes": 43670656,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "query.all",
+      "iteration": 2,
+      "elapsedMs": 101.2713,
+      "before": {
+        "pssKiB": 287649,
+        "managedBytes": 40407392,
+        "nativeBytes": 40805456,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 296497,
+        "managedBytes": 49557904,
+        "nativeBytes": 40805504,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 49557904,
+      "sampledPeakNativeBytes": 44333808,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "query.all",
+      "iteration": 3,
+      "elapsedMs": 114.3059,
+      "before": {
+        "pssKiB": 296501,
+        "managedBytes": 49557904,
+        "nativeBytes": 40805504,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 283545,
+        "managedBytes": 36155696,
+        "nativeBytes": 40805408,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 56934864,
+      "sampledPeakNativeBytes": 42115808,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "query.all",
+      "iteration": 4,
+      "elapsedMs": 107.9413,
+      "before": {
+        "pssKiB": 283549,
+        "managedBytes": 36155696,
+        "nativeBytes": 40805408,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 292409,
+        "managedBytes": 45306208,
+        "nativeBytes": 40805456,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 45306208,
+      "sampledPeakNativeBytes": 43579840,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "query.yearSummaries",
+      "iteration": 0,
+      "elapsedMs": 24.2517,
+      "before": {
+        "pssKiB": 288949,
+        "managedBytes": 45371744,
+        "nativeBytes": 36245664,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 289197,
+        "managedBytes": 45437328,
+        "nativeBytes": 36245712,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 45437328,
+      "sampledPeakNativeBytes": 36335280,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "query.yearSummaries",
+      "iteration": 1,
+      "elapsedMs": 28.1237,
+      "before": {
+        "pssKiB": 289197,
+        "managedBytes": 45437328,
+        "nativeBytes": 36245712,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 289285,
+        "managedBytes": 45470160,
+        "nativeBytes": 36245760,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 45470160,
+      "sampledPeakNativeBytes": 38593632,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "query.yearSummaries",
+      "iteration": 2,
+      "elapsedMs": 25.0322,
+      "before": {
+        "pssKiB": 289289,
+        "managedBytes": 45470160,
+        "nativeBytes": 36245760,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 289305,
+        "managedBytes": 45535744,
+        "nativeBytes": 36245808,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 45535744,
+      "sampledPeakNativeBytes": 36261952,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "query.yearSummaries",
+      "iteration": 3,
+      "elapsedMs": 33.8774,
+      "before": {
+        "pssKiB": 289309,
+        "managedBytes": 45535744,
+        "nativeBytes": 36245808,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 289369,
+        "managedBytes": 45568560,
+        "nativeBytes": 36245856,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 45568560,
+      "sampledPeakNativeBytes": 39410560,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "query.yearSummaries",
+      "iteration": 4,
+      "elapsedMs": 14.0194,
+      "before": {
+        "pssKiB": 289373,
+        "managedBytes": 45568560,
+        "nativeBytes": 36245856,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 289393,
+        "managedBytes": 45601376,
+        "nativeBytes": 36245904,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 45601376,
+      "sampledPeakNativeBytes": 36253664,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "report.queryTwoYears",
+      "iteration": 0,
+      "elapsedMs": 113.3526,
+      "before": {
+        "pssKiB": 267625,
+        "managedBytes": 35692848,
+        "nativeBytes": 36245696,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 288849,
+        "managedBytes": 44982624,
+        "nativeBytes": 36245744,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 44982624,
+      "sampledPeakNativeBytes": 39830288,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "report.queryTwoYears",
+      "iteration": 1,
+      "elapsedMs": 111.3503,
+      "before": {
+        "pssKiB": 288853,
+        "managedBytes": 44982624,
+        "nativeBytes": 36245744,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 297521,
+        "managedBytes": 54272400,
+        "nativeBytes": 36245792,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 54272400,
+      "sampledPeakNativeBytes": 42114400,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "report.queryTwoYears",
+      "iteration": 2,
+      "elapsedMs": 128.6289,
+      "before": {
+        "pssKiB": 297525,
+        "managedBytes": 54272400,
+        "nativeBytes": 36245792,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 282541,
+        "managedBytes": 39801136,
+        "nativeBytes": 36245616,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 54768064,
+      "sampledPeakNativeBytes": 40693264,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "report.queryTwoYears",
+      "iteration": 3,
+      "elapsedMs": 109.6611,
+      "before": {
+        "pssKiB": 282541,
+        "managedBytes": 39801136,
+        "nativeBytes": 36245616,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 291521,
+        "managedBytes": 49090912,
+        "nativeBytes": 36245728,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 49090912,
+      "sampledPeakNativeBytes": 42114272,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "report.queryTwoYears",
+      "iteration": 4,
+      "elapsedMs": 127.5687,
+      "before": {
+        "pssKiB": 291521,
+        "managedBytes": 49090912,
+        "nativeBytes": 36245728,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 280897,
+        "managedBytes": 38134064,
+        "nativeBytes": 36245680,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 53584176,
+      "sampledPeakNativeBytes": 38598832,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 0,
+      "elapsedMs": 19.1101,
+      "before": {
+        "pssKiB": 292801,
+        "managedBytes": 50876720,
+        "nativeBytes": 36245680,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 295409,
+        "managedBytes": 54014304,
+        "nativeBytes": 36245728,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 54014304,
+      "sampledPeakNativeBytes": 36253488,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 1,
+      "elapsedMs": 25.8841,
+      "before": {
+        "pssKiB": 295409,
+        "managedBytes": 54014304,
+        "nativeBytes": 36245728,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 261141,
+        "managedBytes": 35557680,
+        "nativeBytes": 36245680,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 57024816,
+      "sampledPeakNativeBytes": 36258272,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 2,
+      "elapsedMs": 13.2173,
+      "before": {
+        "pssKiB": 278561,
+        "managedBytes": 35557680,
+        "nativeBytes": 36245680,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 281169,
+        "managedBytes": 38695264,
+        "nativeBytes": 36245728,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 38695264,
+      "sampledPeakNativeBytes": 36253488,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 3,
+      "elapsedMs": 13.3548,
+      "before": {
+        "pssKiB": 281169,
+        "managedBytes": 38695264,
+        "nativeBytes": 36245728,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 283777,
+        "managedBytes": 41832848,
+        "nativeBytes": 36245776,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 41832848,
+      "sampledPeakNativeBytes": 36253536,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "report.annualAndMonthlyCalculations",
+      "iteration": 4,
+      "elapsedMs": 13.4097,
+      "before": {
+        "pssKiB": 283777,
+        "managedBytes": 41832848,
+        "nativeBytes": 36245776,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 286381,
+        "managedBytes": 44970432,
+        "nativeBytes": 36245824,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 44970432,
+      "sampledPeakNativeBytes": 36253584,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 0,
+      "elapsedMs": 23.0155,
+      "before": {
+        "pssKiB": 288137,
+        "managedBytes": 46899840,
+        "nativeBytes": 36245824,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 289785,
+        "managedBytes": 48710512,
+        "nativeBytes": 36245872,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 48710512,
+      "sampledPeakNativeBytes": 36253632,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 1,
+      "elapsedMs": 22.1112,
+      "before": {
+        "pssKiB": 289785,
+        "managedBytes": 48710512,
+        "nativeBytes": 36245872,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 291433,
+        "managedBytes": 50517104,
+        "nativeBytes": 36245920,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 50517104,
+      "sampledPeakNativeBytes": 36253680,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 2,
+      "elapsedMs": 22.277,
+      "before": {
+        "pssKiB": 291433,
+        "managedBytes": 50517104,
+        "nativeBytes": 36245920,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 293081,
+        "managedBytes": 52323696,
+        "nativeBytes": 36245968,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 52323696,
+      "sampledPeakNativeBytes": 36253728,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 3,
+      "elapsedMs": 25.4721,
+      "before": {
+        "pssKiB": 293081,
+        "managedBytes": 52323696,
+        "nativeBytes": 36245968,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 295329,
+        "managedBytes": 34906416,
+        "nativeBytes": 36248416,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 54130272,
+      "sampledPeakNativeBytes": 36254416,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "chart.monthAndYearSeries",
+      "iteration": 4,
+      "elapsedMs": 21.8838,
+      "before": {
+        "pssKiB": 279509,
+        "managedBytes": 34939184,
+        "nativeBytes": 36245680,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 279705,
+        "managedBytes": 36749856,
+        "nativeBytes": 36245728,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 36749856,
+      "sampledPeakNativeBytes": 36253488,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "png.renderAndPublish",
+      "iteration": 0,
+      "elapsedMs": 162.459,
+      "before": {
+        "pssKiB": 297285,
+        "managedBytes": 40149632,
+        "nativeBytes": 50331696,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 313577,
+        "managedBytes": 43209392,
+        "nativeBytes": 64391008,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 43176624,
+      "sampledPeakNativeBytes": 64735184,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "png.renderAndPublish",
+      "iteration": 1,
+      "elapsedMs": 168.5695,
+      "before": {
+        "pssKiB": 313577,
+        "managedBytes": 43209392,
+        "nativeBytes": 64391008,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 329857,
+        "managedBytes": 46236384,
+        "nativeBytes": 78450256,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 46236384,
+      "sampledPeakNativeBytes": 78794432,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "png.renderAndPublish",
+      "iteration": 2,
+      "elapsedMs": 161.7697,
+      "before": {
+        "pssKiB": 329857,
+        "managedBytes": 46334688,
+        "nativeBytes": 78450256,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 346153,
+        "managedBytes": 49361680,
+        "nativeBytes": 92509504,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 49361680,
+      "sampledPeakNativeBytes": 92853680,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "png.renderAndPublish",
+      "iteration": 3,
+      "elapsedMs": 179.2872,
+      "before": {
+        "pssKiB": 346157,
+        "managedBytes": 49361680,
+        "nativeBytes": 92509504,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 268865,
+        "managedBytes": 13504912,
+        "nativeBytes": 50095664,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 52375952,
+      "sampledPeakNativeBytes": 106915248,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "png.renderAndPublish",
+      "iteration": 4,
+      "elapsedMs": 169.189,
+      "before": {
+        "pssKiB": 268865,
+        "managedBytes": 13504912,
+        "nativeBytes": 50095664,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 285145,
+        "managedBytes": 16544192,
+        "nativeBytes": 64154912,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 16544192,
+      "sampledPeakNativeBytes": 64499088,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 0,
+      "elapsedMs": 195.2777,
+      "before": {
+        "pssKiB": 268713,
+        "managedBytes": 25174448,
+        "nativeBytes": 38371456,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 256693,
+        "managedBytes": 18645456,
+        "nativeBytes": 38371376,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 26489408,
+      "sampledPeakNativeBytes": 41899248,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 1,
+      "elapsedMs": 185.3831,
+      "before": {
+        "pssKiB": 258345,
+        "managedBytes": 14004624,
+        "nativeBytes": 38371088,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 254093,
+        "managedBytes": 14074288,
+        "nativeBytes": 38371408,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 23536192,
+      "sampledPeakNativeBytes": 41862944,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 2,
+      "elapsedMs": 207.2785,
+      "before": {
+        "pssKiB": 265057,
+        "managedBytes": 20824496,
+        "nativeBytes": 38371968,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 263225,
+        "managedBytes": 19149232,
+        "nativeBytes": 38371392,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 24510928,
+      "sampledPeakNativeBytes": 40706304,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 3,
+      "elapsedMs": 175.265,
+      "before": {
+        "pssKiB": 270405,
+        "managedBytes": 26263984,
+        "nativeBytes": 38370272,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 276689,
+        "managedBytes": 32805328,
+        "nativeBytes": 38370192,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 33673792,
+      "sampledPeakNativeBytes": 41098688,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "csv.actualSnapshotViewModel",
+      "iteration": 4,
+      "elapsedMs": 180.5648,
+      "before": {
+        "pssKiB": 261405,
+        "managedBytes": 17080752,
+        "nativeBytes": 38370384,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 267593,
+        "managedBytes": 23437776,
+        "nativeBytes": 38370704,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 32707168,
+      "sampledPeakNativeBytes": 41898784,
+      "frames": null
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.selectLedgerAndHome",
+      "iteration": 0,
+      "elapsedMs": 214.3942,
+      "before": {
+        "pssKiB": 272837,
+        "managedBytes": 31093200,
+        "nativeBytes": 36038736,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 269957,
+        "managedBytes": 26026448,
+        "nativeBytes": 38356192,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 33784368,
+      "sampledPeakNativeBytes": 41554192,
+      "frames": {
+        "totalDurationMs": [],
+        "deadlineMs": [],
+        "missedDeadline": 0,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 1,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.annualReport",
+      "iteration": 0,
+      "elapsedMs": 708.846,
+      "before": {
+        "pssKiB": 269957,
+        "managedBytes": 26026448,
+        "nativeBytes": 38356192,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 281393,
+        "managedBytes": 20725632,
+        "nativeBytes": 42152544,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 35001216,
+      "sampledPeakNativeBytes": 45593440,
+      "frames": {
+        "totalDurationMs": [
+          17.768854,
+          20.332388,
+          35.102622,
+          34.54599,
+          33.756824,
+          87.897266,
+          21.040836,
+          28.718304,
+          168.684134,
+          141.849034,
+          36.924344,
+          29.326212
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          33.333332,
+          33.333332,
+          49.999998,
+          16.666666,
+          -33.333332,
+          16.666666,
+          133.333328,
+          83.33333,
+          33.333332,
+          0
+        ],
+        "missedDeadline": 8,
+        "callbackReportsDropped": 12,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.monthList",
+      "iteration": 0,
+      "elapsedMs": 223.1614,
+      "before": {
+        "pssKiB": 263773,
+        "managedBytes": 20791168,
+        "nativeBytes": 42057568,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 271897,
+        "managedBytes": 21479392,
+        "nativeBytes": 42285520,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 21479392,
+      "sampledPeakNativeBytes": 42313312,
+      "frames": {
+        "totalDurationMs": [
+          36.615686,
+          31.006754,
+          34.903788,
+          18.21059,
+          68.309488,
+          18.183458,
+          28.312558,
+          56.599458
+        ],
+        "deadlineMs": [
+          33.333332,
+          16.666666,
+          33.333332,
+          -16.666666,
+          16.666666,
+          16.666666,
+          16.666666,
+          49.999998
+        ],
+        "missedDeadline": 7,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.monthReport",
+      "iteration": 0,
+      "elapsedMs": 310.7094,
+      "before": {
+        "pssKiB": 271913,
+        "managedBytes": 21479392,
+        "nativeBytes": 42285504,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 280693,
+        "managedBytes": 30454384,
+        "nativeBytes": 43452736,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 30454384,
+      "sampledPeakNativeBytes": 43472720,
+      "frames": {
+        "totalDurationMs": [
+          34.369498,
+          37.458032,
+          34.9261,
+          23.85684,
+          27.488974,
+          36.380308
+        ],
+        "deadlineMs": [
+          16.666666,
+          49.999998,
+          16.666666,
+          16.666666,
+          33.333332,
+          33.333332
+        ],
+        "missedDeadline": 4,
+        "callbackReportsDropped": 5,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.monthTailJump",
+      "iteration": 0,
+      "elapsedMs": 62.9427,
+      "before": {
+        "pssKiB": 280753,
+        "managedBytes": 30552688,
+        "nativeBytes": 43452336,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 281373,
+        "managedBytes": 31109840,
+        "nativeBytes": 43700768,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 31109840,
+      "sampledPeakNativeBytes": 43718240,
+      "frames": {
+        "totalDurationMs": [
+          18.01958
+        ],
+        "deadlineMs": [
+          16.666666
+        ],
+        "missedDeadline": 1,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.monthScrollGestures",
+      "iteration": 0,
+      "elapsedMs": 606.8963,
+      "before": {
+        "pssKiB": 281377,
+        "managedBytes": 31109840,
+        "nativeBytes": 43700208,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 285833,
+        "managedBytes": 34353968,
+        "nativeBytes": 45533168,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 34321200,
+      "sampledPeakNativeBytes": 45399664,
+      "frames": {
+        "totalDurationMs": [
+          50.838984,
+          101.405652,
+          36.489556,
+          17.81768,
+          101.613158,
+          25.464362,
+          17.6813,
+          76.990634,
+          18.230572
+        ],
+        "deadlineMs": [
+          16.666666,
+          49.999998,
+          33.333332,
+          16.666666,
+          33.327774,
+          33.333329,
+          16.666666,
+          33.333332,
+          16.666666
+        ],
+        "missedDeadline": 8,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.chartMonthly",
+      "iteration": 0,
+      "elapsedMs": 258.9189,
+      "before": {
+        "pssKiB": 290389,
+        "managedBytes": 38957968,
+        "nativeBytes": 46108224,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 294721,
+        "managedBytes": 42976336,
+        "nativeBytes": 46390112,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 41927760,
+      "sampledPeakNativeBytes": 49157952,
+      "frames": {
+        "totalDurationMs": [
+          26.948894,
+          34.785662,
+          28.03753,
+          37.520764,
+          134.852928,
+          51.037632
+        ],
+        "deadlineMs": [
+          16.666666,
+          16.666666,
+          33.333332,
+          33.333332,
+          116.666662,
+          66.666664
+        ],
+        "missedDeadline": 4,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.chartYearly",
+      "iteration": 0,
+      "elapsedMs": 240.6104,
+      "before": {
+        "pssKiB": 334685,
+        "managedBytes": 24830272,
+        "nativeBytes": 46388544,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 284157,
+        "managedBytes": 33022464,
+        "nativeBytes": 43585904,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 33022464,
+      "sampledPeakNativeBytes": 46687696,
+      "frames": {
+        "totalDurationMs": [
+          34.669138,
+          18.586106,
+          34.48934,
+          18.015108,
+          18.174942,
+          15.235576,
+          18.44021,
+          34.644144,
+          19.227646
+        ],
+        "deadlineMs": [
+          49.999998,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          16.666666
+        ],
+        "missedDeadline": 3,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 1,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.annualReport",
+      "iteration": 1,
+      "elapsedMs": 824.9215,
+      "before": {
+        "pssKiB": 284217,
+        "managedBytes": 33088000,
+        "nativeBytes": 43654736,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 285509,
+        "managedBytes": 34030128,
+        "nativeBytes": 43991072,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 39190656,
+      "sampledPeakNativeBytes": 48028800,
+      "frames": {
+        "totalDurationMs": [
+          18.313852,
+          17.887186,
+          35.10712,
+          31.967154,
+          34.647688,
+          134.069718,
+          51.393122,
+          34.32349,
+          35.636424,
+          33.519458,
+          35.633592,
+          36.819826,
+          36.57066,
+          18.970162,
+          19.491496,
+          20.81983,
+          24.368764,
+          33.727838,
+          58.413572,
+          103.738072,
+          42.299508,
+          78.189508,
+          86.570942,
+          72.88381,
+          35.496849
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          33.333332,
+          49.999998,
+          49.999998,
+          149.999994,
+          66.666664,
+          49.999998,
+          49.999998,
+          49.999998,
+          49.999998,
+          49.999998,
+          49.999998,
+          16.666666,
+          33.333332,
+          33.333332,
+          33.333332,
+          49.999998,
+          16.666666,
+          49.999998,
+          16.666666,
+          66.666664,
+          83.33333,
+          83.33333,
+          16.666668
+        ],
+        "missedDeadline": 9,
+        "callbackReportsDropped": 8,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.monthList",
+      "iteration": 1,
+      "elapsedMs": 145.2647,
+      "before": {
+        "pssKiB": 285529,
+        "managedBytes": 34030128,
+        "nativeBytes": 43990512,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 286021,
+        "managedBytes": 34554528,
+        "nativeBytes": 44231440,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 34554528,
+      "sampledPeakNativeBytes": 44299888,
+      "frames": {
+        "totalDurationMs": [
+          35.011219,
+          51.499022,
+          28.593024
+        ],
+        "deadlineMs": [
+          0,
+          16.666666,
+          -16.666666
+        ],
+        "missedDeadline": 1,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.monthReport",
+      "iteration": 1,
+      "elapsedMs": 369.2813,
+      "before": {
+        "pssKiB": 286025,
+        "managedBytes": 34587296,
+        "nativeBytes": 44231776,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 279453,
+        "managedBytes": 29622432,
+        "nativeBytes": 43652512,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 41042800,
+      "sampledPeakNativeBytes": 44333536,
+      "frames": {
+        "totalDurationMs": [
+          12.443496,
+          37.573264,
+          47.533598,
+          24.07023,
+          33.752266,
+          19.644002,
+          21.460374,
+          18.015608
+        ],
+        "deadlineMs": [
+          16.666666,
+          0,
+          49.999998,
+          16.666666,
+          -16.666666,
+          0,
+          16.666666,
+          0
+        ],
+        "missedDeadline": 2,
+        "callbackReportsDropped": 5,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.monthTailJump",
+      "iteration": 1,
+      "elapsedMs": 58.1937,
+      "before": {
+        "pssKiB": 279513,
+        "managedBytes": 29655200,
+        "nativeBytes": 43652560,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 280109,
+        "managedBytes": 30277888,
+        "nativeBytes": 43891696,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 30212352,
+      "sampledPeakNativeBytes": 43909168,
+      "frames": {
+        "totalDurationMs": [],
+        "deadlineMs": [],
+        "missedDeadline": 0,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.monthScrollGestures",
+      "iteration": 1,
+      "elapsedMs": 531.5492,
+      "before": {
+        "pssKiB": 280109,
+        "managedBytes": 30277888,
+        "nativeBytes": 43891696,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 283977,
+        "managedBytes": 33522016,
+        "nativeBytes": 45619392,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 33489248,
+      "sampledPeakNativeBytes": 45487408,
+      "frames": {
+        "totalDurationMs": [
+          41.829652,
+          100.65272,
+          23.407824,
+          36.521392,
+          84.59546,
+          36.63683,
+          15.762266,
+          72.9412,
+          25.23147
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          33.333332,
+          16.666666,
+          33.333332,
+          33.333332,
+          16.666666,
+          16.666666,
+          16.666666
+        ],
+        "missedDeadline": 7,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.chartMonthly",
+      "iteration": 1,
+      "elapsedMs": 292.7281,
+      "before": {
+        "pssKiB": 288457,
+        "managedBytes": 38126016,
+        "nativeBytes": 46182928,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 296173,
+        "managedBytes": 44634768,
+        "nativeBytes": 49822672,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 42898064,
+      "sampledPeakNativeBytes": 50084288,
+      "frames": {
+        "totalDurationMs": [
+          19.825526,
+          32.95366,
+          35.853894,
+          11.520896,
+          30.46523,
+          34.652964,
+          51.713764
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          33.333332,
+          16.666666,
+          16.666666,
+          33.333332,
+          66.666664
+        ],
+        "missedDeadline": 4,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.chartYearly",
+      "iteration": 1,
+      "elapsedMs": 238.1461,
+      "before": {
+        "pssKiB": 297933,
+        "managedBytes": 46928528,
+        "nativeBytes": 46491152,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 284173,
+        "managedBytes": 32309504,
+        "nativeBytes": 43534304,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 49656560,
+      "sampledPeakNativeBytes": 46582912,
+      "frames": {
+        "totalDurationMs": [
+          34.725472,
+          34.304306,
+          34.94094,
+          18.993578,
+          168.79714,
+          34.749146
+        ],
+        "deadlineMs": [
+          16.666666,
+          49.999998,
+          49.999998,
+          16.666666,
+          166.66666,
+          49.999998
+        ],
+        "missedDeadline": 3,
+        "callbackReportsDropped": 4,
+        "windowsObserved": 1,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.annualReport",
+      "iteration": 2,
+      "elapsedMs": 657.8194,
+      "before": {
+        "pssKiB": 284233,
+        "managedBytes": 32375040,
+        "nativeBytes": 43599008,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 298621,
+        "managedBytes": 47727360,
+        "nativeBytes": 44682352,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 47727360,
+      "sampledPeakNativeBytes": 47987664,
+      "frames": {
+        "totalDurationMs": [
+          18.216454,
+          18.988888,
+          27.994322,
+          29.007556,
+          135.518086,
+          34.182124,
+          28.274692,
+          34.778826,
+          35.51496,
+          19.904134,
+          51.533102,
+          51.14497,
+          218.168462,
+          119.640572,
+          44.843876
+        ],
+        "deadlineMs": [
+          33.333332,
+          33.333332,
+          33.333332,
+          33.333332,
+          133.333328,
+          49.999998,
+          33.333332,
+          33.333332,
+          49.999998,
+          -16.666666,
+          16.666666,
+          33.333332,
+          166.66666,
+          16.666666,
+          -16.666666
+        ],
+        "missedDeadline": 6,
+        "callbackReportsDropped": 8,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.monthList",
+      "iteration": 2,
+      "elapsedMs": 158.9225,
+      "before": {
+        "pssKiB": 298641,
+        "managedBytes": 47727360,
+        "nativeBytes": 44681280,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 299225,
+        "managedBytes": 48284528,
+        "nativeBytes": 44926704,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 48284528,
+      "sampledPeakNativeBytes": 44947680,
+      "frames": {
+        "totalDurationMs": [
+          30.482682,
+          36.365416,
+          34.51805,
+          51.553184,
+          35.101986,
+          16.06112
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          16.666666,
+          0,
+          16.666666,
+          0
+        ],
+        "missedDeadline": 4,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.monthReport",
+      "iteration": 2,
+      "elapsedMs": 400.1458,
+      "before": {
+        "pssKiB": 299229,
+        "managedBytes": 48284528,
+        "nativeBytes": 44927040,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 277809,
+        "managedBytes": 28176512,
+        "nativeBytes": 43668624,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 55316608,
+      "sampledPeakNativeBytes": 45053280,
+      "frames": {
+        "totalDurationMs": [
+          34.049658,
+          24.295326,
+          17.361528,
+          17.370492,
+          50.97866,
+          24.665862,
+          33.855634,
+          53.567068,
+          20.208936,
+          51.915636,
+          334.604526,
+          17.921172
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          16.666666,
+          16.666666,
+          0,
+          16.666666,
+          16.666666,
+          0,
+          16.666666,
+          49.999998,
+          333.33332,
+          -33.333332
+        ],
+        "missedDeadline": 8,
+        "callbackReportsDropped": 4,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.monthTailJump",
+      "iteration": 2,
+      "elapsedMs": 73.1052,
+      "before": {
+        "pssKiB": 277869,
+        "managedBytes": 28242048,
+        "nativeBytes": 43667504,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 278397,
+        "managedBytes": 28831968,
+        "nativeBytes": 43907376,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 28799200,
+      "sampledPeakNativeBytes": 43925088,
+      "frames": {
+        "totalDurationMs": [
+          16.576412
+        ],
+        "deadlineMs": [
+          16.666666
+        ],
+        "missedDeadline": 0,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.monthScrollGestures",
+      "iteration": 2,
+      "elapsedMs": 607.6947,
+      "before": {
+        "pssKiB": 278397,
+        "managedBytes": 28831968,
+        "nativeBytes": 43907376,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 282305,
+        "managedBytes": 32076096,
+        "nativeBytes": 45628656,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 32043328,
+      "sampledPeakNativeBytes": 45497600,
+      "frames": {
+        "totalDurationMs": [
+          49.908516,
+          114.229918,
+          35.758322,
+          34.781792,
+          92.311926,
+          18.403064,
+          51.907032,
+          88.243534,
+          51.292404
+        ],
+        "deadlineMs": [
+          16.666666,
+          16.666666,
+          33.333332,
+          16.666666,
+          49.999998,
+          16.666666,
+          16.666666,
+          33.333332,
+          33.333332
+        ],
+        "missedDeadline": 9,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.chartMonthly",
+      "iteration": 2,
+      "elapsedMs": 316.8512,
+      "before": {
+        "pssKiB": 286765,
+        "managedBytes": 36680096,
+        "nativeBytes": 46192944,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 297849,
+        "managedBytes": 43971184,
+        "nativeBytes": 46484256,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 43151984,
+      "sampledPeakNativeBytes": 50081376,
+      "frames": {
+        "totalDurationMs": [
+          34.278226,
+          17.637128,
+          26.689362,
+          42.943396,
+          34.269964,
+          163.70526,
+          30.021766
+        ],
+        "deadlineMs": [
+          16.666666,
+          16.666666,
+          33.333332,
+          33.333332,
+          16.666666,
+          166.66666,
+          33.333332
+        ],
+        "missedDeadline": 4,
+        "callbackReportsDropped": 0,
+        "windowsObserved": 2,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    },
+    {
+      "dataset": "dense-10000",
+      "phase": "ui.chartYearly",
+      "iteration": 2,
+      "elapsedMs": 231.6083,
+      "before": {
+        "pssKiB": 297093,
+        "managedBytes": 46035568,
+        "nativeBytes": 49892704,
+        "maxHeapBytes": 201326592
+      },
+      "after": {
+        "pssKiB": 280157,
+        "managedBytes": 30429312,
+        "nativeBytes": 42420592,
+        "maxHeapBytes": 201326592
+      },
+      "sampledPeakManagedBytes": 49713968,
+      "sampledPeakNativeBytes": 49993600,
+      "frames": {
+        "totalDurationMs": [
+          30.642372,
+          34.261506,
+          18.180474,
+          52.31371,
+          18.294312,
+          30.745046
+        ],
+        "deadlineMs": [
+          16.666666,
+          33.333332,
+          16.666666,
+          33.333332,
+          33.333332,
+          33.333332
+        ],
+        "missedDeadline": 4,
+        "callbackReportsDropped": 3,
+        "windowsObserved": 1,
+        "scope": "instrumented window frames, first-draw frames excluded; not FPS"
+      }
+    }
+  ],
+  "datasets": [
+    {
+      "label": "spread-1000",
+      "rows": 1000,
+      "months": 24,
+      "incomeFen": 10557464,
+      "expenseFen": 31874036,
+      "categories": 10,
+      "noteShape": "unique token, comma, quotes, newline and 64 repeated Chinese characters"
+    },
+    {
+      "label": "spread-10000",
+      "rows": 10000,
+      "months": 24,
+      "incomeFen": 125627928,
+      "expenseFen": 376687072,
+      "categories": 10,
+      "noteShape": "unique token, comma, quotes, newline and 64 repeated Chinese characters"
+    },
+    {
+      "label": "spread-50000",
+      "rows": 50000,
+      "months": 24,
+      "incomeFen": 635244024,
+      "expenseFen": 1905630976,
+      "categories": 10,
+      "noteShape": "unique token, comma, quotes, newline and 64 repeated Chinese characters"
+    },
+    {
+      "label": "dense-10000",
+      "rows": 10000,
+      "months": 1,
+      "incomeFen": 125627928,
+      "expenseFen": 376687072,
+      "categories": 10,
+      "noteShape": "unique token, comma, quotes, newline and 64 repeated Chinese characters"
+    }
+  ],
+  "queryPlans": {
+    "allTransactions": [
+      "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+      "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+      "USE TEMP B-TREE FOR ORDER BY"
+    ],
+    "rangeTransactions": [
+      "SEARCH t USING INDEX index_transactions_ledgerId (ledgerId=?)",
+      "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)",
+      "USE TEMP B-TREE FOR ORDER BY"
+    ],
+    "yearSummaries": [
+      "SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?)",
+      "USE TEMP B-TREE FOR GROUP BY",
+      "USE TEMP B-TREE FOR ORDER BY"
+    ]
+  },
+  "originalDataBefore": "8e05dc684f41733d332558e2b73672d1cf8e6199446d0f2882c4a458aafb8e66",
+  "originalDataAfter": "8e05dc684f41733d332558e2b73672d1cf8e6199446d0f2882c4a458aafb8e66",
+  "originalDataUnchanged": true,
+  "originalSelectionRestored": true,
+  "passed": true
+}

@@ -1,0 +1,179 @@
+{
+  "date": "2026-11-24",
+  "baselineCommit": "<private-development-baseline-22>",
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "kotlin": "2.0.21",
+    "jdk": 17
+  },
+  "debugApkSha256": "8bc907461f21d743e25063b08045986154a534fc20b44d340d3f187bed99f934",
+  "debugTestApkSha256": "974ec49866f78672d5299db8a448cdc886f56ae4703b063d05d1b89bb733f295",
+  "unitTests": {
+    "debug": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "release": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "devices": [
+    {
+      "timestamp": "2026-11-24T01:48:25.141450+00:00",
+      "avd": "AndroidLedger_Index_API28",
+      "serial": "emulator-5568",
+      "api": "28",
+      "cases": [
+        {
+          "mode": "save",
+          "format": "CSV",
+          "pid_before": "11124",
+          "pid_after": "11605",
+          "kill_method": "am kill",
+          "original_task": {
+            "record": "77058a7",
+            "component": "com.android.documentsui/.picker.PickActivity",
+            "task": 147
+          },
+          "same_system_task": true,
+          "old_pid_disappeared": true,
+          "stopped_with_saved_state": true,
+          "pending_csv_sha256": "6a142560ca7173047e8507dc2429a808f7fbf2ad68648a74e2bdceac663f2c06",
+          "pending_csv_removed": true,
+          "data_rows": 1033,
+          "pending_csv_bytes": 60877,
+          "settings_and_feedback_visible": true,
+          "export_button_enabled": true,
+          "saved_csv_sha256": "6a142560ca7173047e8507dc2429a808f7fbf2ad68648a74e2bdceac663f2c06",
+          "saved_csv_bytes": 60877,
+          "destination_created": true
+        },
+        {
+          "mode": "cancel",
+          "format": "CSV",
+          "pid_before": "11725",
+          "pid_after": "12224",
+          "kill_method": "am kill",
+          "original_task": {
+            "record": "868b94b",
+            "component": "com.android.documentsui/.picker.PickActivity",
+            "task": 148
+          },
+          "same_system_task": true,
+          "old_pid_disappeared": true,
+          "stopped_with_saved_state": true,
+          "pending_csv_sha256": "6a142560ca7173047e8507dc2429a808f7fbf2ad68648a74e2bdceac663f2c06",
+          "pending_csv_removed": true,
+          "data_rows": 1033,
+          "pending_csv_bytes": 60877,
+          "settings_and_feedback_visible": true,
+          "export_button_enabled": true,
+          "destination_created": false
+        }
+      ],
+      "passed": true,
+      "fixture": {
+        "originalLedgerId": 1,
+        "fixtureLedgerId": 46,
+        "pageSize": 512,
+        "rows": 1033,
+        "bytes": 60877,
+        "sha256": "6a142560ca7173047e8507dc2429a808f7fbf2ad68648a74e2bdceac663f2c06"
+      },
+      "fixture_cleanup": {
+        "markerFound": true,
+        "restoredLedgerId": 1,
+        "removedLedgers": 2
+      },
+      "instrumentedRegressionPassed": [
+        "failureAfterFirstPageDiscardsStagingAndCanRetry",
+        "exportKeepsOneSnapshotAcrossConcurrentEdits",
+        "recreatedActivitySavesAllSelectedLedgerRowsToRealDocument",
+        "backupIncludesSourceSettingsAndAssetsAfterFilePickerRecreation",
+        "recreatedActivityCancelsSelectionAndAllowsRetry"
+      ]
+    },
+    {
+      "timestamp": "2026-11-24T01:48:47.705083+00:00",
+      "avd": "CsvReadClean",
+      "serial": "emulator-5564",
+      "api": "37",
+      "cases": [
+        {
+          "mode": "save",
+          "format": "CSV",
+          "pid_before": "8778",
+          "pid_after": "9324",
+          "kill_method": "am kill",
+          "original_task": {
+            "record": "172583137",
+            "component": "com.google.android.documentsui/com.android.documentsui.picker.PickActivity",
+            "task": 624
+          },
+          "same_system_task": true,
+          "old_pid_disappeared": true,
+          "stopped_with_saved_state": true,
+          "pending_csv_sha256": "6a142560ca7173047e8507dc2429a808f7fbf2ad68648a74e2bdceac663f2c06",
+          "pending_csv_removed": true,
+          "data_rows": 1033,
+          "pending_csv_bytes": 60877,
+          "settings_and_feedback_visible": true,
+          "export_button_enabled": true,
+          "saved_csv_sha256": "6a142560ca7173047e8507dc2429a808f7fbf2ad68648a74e2bdceac663f2c06",
+          "saved_csv_bytes": 60877,
+          "destination_created": true
+        },
+        {
+          "mode": "cancel",
+          "format": "CSV",
+          "pid_before": "9450",
+          "pid_after": "9888",
+          "kill_method": "am kill",
+          "original_task": {
+            "record": "255865160",
+            "component": "com.google.android.documentsui/com.android.documentsui.picker.PickActivity",
+            "task": 625
+          },
+          "same_system_task": true,
+          "old_pid_disappeared": true,
+          "stopped_with_saved_state": true,
+          "pending_csv_sha256": "6a142560ca7173047e8507dc2429a808f7fbf2ad68648a74e2bdceac663f2c06",
+          "pending_csv_removed": true,
+          "data_rows": 1033,
+          "pending_csv_bytes": 60877,
+          "settings_and_feedback_visible": true,
+          "export_button_enabled": true,
+          "destination_created": false
+        }
+      ],
+      "passed": true,
+      "fixture": {
+        "originalLedgerId": 1,
+        "fixtureLedgerId": 166,
+        "pageSize": 512,
+        "rows": 1033,
+        "bytes": 60877,
+        "sha256": "6a142560ca7173047e8507dc2429a808f7fbf2ad68648a74e2bdceac663f2c06"
+      },
+      "fixture_cleanup": {
+        "markerFound": true,
+        "restoredLedgerId": 1,
+        "removedLedgers": 2
+      },
+      "instrumentedRegressionPassed": [
+        "failureAfterFirstPageDiscardsStagingAndCanRetry",
+        "exportKeepsOneSnapshotAcrossConcurrentEdits",
+        "recreatedActivitySavesAllSelectedLedgerRowsToRealDocument",
+        "backupIncludesSourceSettingsAndAssetsAfterFilePickerRecreation",
+        "recreatedActivityCancelsSelectionAndAllowsRetry"
+      ]
+    }
+  ],
+  "scope": "Five-column bill export through native DocumentsUI, dedicated Debug emulators and isolated synthetic ledgers"
+}

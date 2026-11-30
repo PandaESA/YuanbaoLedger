@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-14",
+  "device": "AndroidLedger_Visual_1114 / emulator-5558 / API 37 / SwiftShader",
+  "toolchain": {
+    "AGP": "8.6.1",
+    "Gradle": "8.7",
+    "Kotlin": "2.0.21",
+    "Java": "17",
+    "JVM target": "17"
+  },
+  "main": {
+    "tests": 41,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "unit_tests": {
+    "testDebugUnitTest": {
+      "tests": 41,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "testReleaseUnitTest": {
+      "tests": 41,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "page_matrix": {
+    "normal-final": 4,
+    "small-final2": 4,
+    "landscape-final": 4
+  },
+  "integrated_followup": {
+    "normal-verified": {
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "small-verified": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "landscape-verified": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "commands": [
+    "gradlew.bat test assembleDebug assembleDebugAndroidTest connectedDebugAndroidTest --max-workers=1 --console=plain",
+    "gradlew.bat connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.yuanbao.ledger.PageVisualAuditTest --max-workers=1 --console=plain"
+  ],
+  "apk_sha256": "42905daaf3c19edaad0fc41d7d81c826c0b4130013926336a8095eab96296045",
+  "notes": [
+    "Page matrix covers 21 supplied reference images; source captures are indexed individually.",
+    "Integrated follow-up covers dark theme, account grouping, exact large amounts, and real startup frames.",
+    "Startup elapsed values are seconds; frames captured at >=1.2s and >=4.25s.",
+    "The first full regression failed three selectors; all three were fixed and the complete 41-case run passed.",
+    "OneDrive real-account testing and physical/older devices remain outside this completed emulator visual pass."
+  ]
+}

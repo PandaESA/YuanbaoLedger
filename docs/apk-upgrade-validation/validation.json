@@ -1,0 +1,77 @@
+{
+  "oldApk": {
+    "sourceCommit": "<private-development-baseline-15>",
+    "applicationId": "com.yuanbao.ledger",
+    "versionCode": 1,
+    "versionName": "0.1.0",
+    "signerSha256": "fe52b3ca309d5024321784420894270e6b8f20c93434575d14368f47d8c9be1e",
+    "apkSha256": "b82d0bf1f4e81860b8de28cec3cef389d240f0ee87f63b9a3aa747dfae1b5ddd"
+  },
+  "candidateApk": {
+    "sourceCommit": "<private-development-baseline-16>",
+    "applicationId": "com.yuanbao.ledger",
+    "versionCode": 2,
+    "versionName": "0.1.0",
+    "signerSha256": "fe52b3ca309d5024321784420894270e6b8f20c93434575d14368f47d8c9be1e",
+    "apkSha256": "6026fd480d74775afe381089a70852d6a3177df7d57ef4a7f68d60820f5b8d8b"
+  },
+  "emulator": {
+    "avd": "AndroidLedger_InPlaceUpgrade_API28",
+    "android": "9",
+    "api": 28,
+    "build": "6736742"
+  },
+  "replacement": "adb install -r",
+  "preservedInstallFields": [
+    "firstInstallTime",
+    "userId",
+    "dataDir"
+  ],
+  "roomVersions": [
+    8,
+    8
+  ],
+  "oldRowCounts": {
+    "ledgers": 2,
+    "categories": 46,
+    "transactions": 5,
+    "memo_history": 5,
+    "budgets": 2,
+    "assets": 3,
+    "asset_snapshots": 3,
+    "csv_import_batches": 1
+  },
+  "rowCountsAfterNewWrites": {
+    "ledgers": 2,
+    "categories": 46,
+    "transactions": 7,
+    "memo_history": 7,
+    "budgets": 3,
+    "assets": 4,
+    "asset_snapshots": 4,
+    "csv_import_batches": 2
+  },
+  "snapshotsSha256": {
+    "beforeUpgrade": "f83c9c28c08d98bfd4df1129bb913e6159ff802fb36baeb815cc051036b03098",
+    "afterInstall": "f83c9c28c08d98bfd4df1129bb913e6159ff802fb36baeb815cc051036b03098",
+    "afterFirstLaunch": "f83c9c28c08d98bfd4df1129bb913e6159ff802fb36baeb815cc051036b03098",
+    "afterRejectedRepeatImport": "f83c9c28c08d98bfd4df1129bb913e6159ff802fb36baeb815cc051036b03098",
+    "afterNewWrites": "dd2d71b27a38e60863ee571e0209a0892519537af322a4caf92d664b392279f8"
+  },
+  "preservedPreferences": {
+    "theme_color": "4294230722",
+    "default_transaction_type": "INCOME"
+  },
+  "visibleOnHome": {
+    "beforeUpgrade": true,
+    "afterUpgrade": true,
+    "newBillAfterUpgrade": true
+  },
+  "integrityAndForeignKeys": "passed",
+  "probesPassed": [
+    "seedOldInstall",
+    "rejectsPreviouslyImportedFile",
+    "writesOnUpdatedInstall",
+    "readsNewWritesAfterReopen"
+  ]
+}

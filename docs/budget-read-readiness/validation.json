@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-21",
+  "productionBaseline": "<private-development-baseline-18>",
+  "device": { "avd": "CsvReadClean", "serial": "emulator-5564", "api": 37 },
+  "toolchain": { "jdk": 17, "gradle": "8.7", "agp": "8.6.1", "kotlin": "2.0.21" },
+  "build": {
+    "command": "gradlew.bat test assembleDebug assembleDebugAndroidTest --offline --max-workers=1 --console=plain",
+    "debugUnitTestsPassed": 43,
+    "releaseUnitTestsPassed": 43,
+    "unitTestFailuresErrorsSkipped": 0,
+    "appSha256WithAndWithoutOptIn": "17bbb0646f48d19c545e77b92377279e2fd10d41c139186c39a2cb73560b7e95",
+    "optInTestApkSha256": "0c69ea7f7b7c731f943a0b0be945923785f79bdccb8001bff3df3f0ae70df30c",
+    "defaultTestApkSha256": "bf6893b563740a8a84f205218e97d9ad69dd3a8f2ae4d338177f603f430e1116",
+    "performanceClassInAppDex": false,
+    "performanceClassInDefaultTestDex": false
+  },
+  "measurement": {
+    "backendSamples": 24,
+    "uiSamples": 42,
+    "currencyAndPeriodCases": 8,
+    "budgetTransactionQueriesOnOpen": 4,
+    "businessTablesPreserved": true,
+    "originalSelectionRestored": true,
+    "tests": [
+      "BudgetReadPerformanceTest#compareBudgetReads",
+      "BudgetReadPerformanceTest#measureProductionBudgetNavigation"
+    ],
+    "results": "results.json"
+  },
+  "defaultInstrumentation": {
+    "passed": 10,
+    "tests": [
+      "LedgerNavigationUiTest#budgetPageOpensAsFullScreenAndReturnsToDetail",
+      "LedgerNavigationUiTest#changingBudgetPeriodClearsUnsavedDraft",
+      "PageVisualAuditTest#homeDiscoverAndSettingsShowRealLedgerData",
+      "PageVisualAuditTest#allBudgetInputsRejectPrecisionLossAndOverflow",
+      "LedgerCurrencyDataTest",
+      "TransactionMutationTest"
+    ]
+  }
+}

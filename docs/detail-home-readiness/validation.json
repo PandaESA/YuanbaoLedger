@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-21",
+  "productionBaseline": "<private-development-baseline-27>",
+  "device": { "avd": "CsvReadClean", "serial": "emulator-5564", "api": 37 },
+  "toolchain": { "jdk": 17, "gradle": "8.7", "agp": "8.6.1", "kotlin": "2.0.21" },
+  "build": {
+    "command": "gradlew.bat test assembleDebug assembleDebugAndroidTest --offline --max-workers=1 --console=plain",
+    "debugUnitTestsPassed": 43,
+    "releaseUnitTestsPassed": 43,
+    "unitTestFailuresErrorsSkipped": 0,
+    "appSha256": "bc2125b9e16e5f081a28854b53be7b9d7e973cceb1cef0a52c5f27b827533eff",
+    "navigationTestApkSha256": "81ff1f5921f7ffb72bcf9684ee3f107c6b0c7e6e950ce52b476804faf1b6e984",
+    "isolatedReadsTestApkSha256": "d4c53d1949e60db6248b7b2d9379117de73a74d6ff2b7bd4df23f2eb4fc2b613",
+    "defaultTestApkSha256": "ae6500ad5e30d71e95ecdc8d30310f4ee699e5dfb3b2e6512403514c452af838",
+    "schemaVersion": 8,
+    "schemaSha256": "daa9a151c476c08bd5a3b5bbbb4a881d609aa4167cc5a1029a646763daf0b05e",
+    "homePerformanceClassInAppDex": false,
+    "homePerformanceClassInDefaultTestDex": false
+  },
+  "measurement": {
+    "systemColdStarts": 6,
+    "instrumentedColdStarts": 6,
+    "instrumentedSwitches": 24,
+    "isolatedReadSamples": 24,
+    "isolatedReadWarmupsExcluded": 2,
+    "immediateRecordVerified": true,
+    "originalLedgerAndEightBusinessTablesVerified": true,
+    "results": "results.json"
+  },
+  "defaultInstrumentation": {
+    "passed": 8,
+    "tests": [
+      "LedgerCurrencyUiTest",
+      "LedgerManagementDataTest",
+      "LedgerManagementUiTest",
+      "LedgerNavigationUiTest#detailMonthPickerSelectsYearAndMonthWithoutKeyboardInput",
+      "TransactionInteractionUiTest#menuDetailAndEditReuseFormAndRetainDraftAcrossRecreation",
+      "TransactionInteractionUiTest#deleteCanBeCancelledFromMenuAndConfirmedFromDetail"
+    ]
+  }
+}

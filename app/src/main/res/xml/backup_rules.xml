@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Only user data; never copy cloud accounts, token caches, or backup scheduling state. -->
+    <include domain="database" path="yuanbao-ledger.db" />
+    <include domain="sharedpref" path="yuanbao-settings.xml" />
+</full-backup-content>

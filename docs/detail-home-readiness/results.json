@@ -1,0 +1,429 @@
+{
+  "avd": "CsvReadClean",
+  "api": 37,
+  "systemColdStarts": [
+    {
+      "launchState": "COLD",
+      "totalTimeMs": 3044,
+      "waitTimeMs": 3050,
+      "pid": 7347
+    },
+    {
+      "launchState": "COLD",
+      "totalTimeMs": 3661,
+      "waitTimeMs": 3663,
+      "pid": 7604
+    },
+    {
+      "launchState": "COLD",
+      "totalTimeMs": 3038,
+      "waitTimeMs": 3051,
+      "pid": 7838
+    },
+    {
+      "launchState": "COLD",
+      "totalTimeMs": 3178,
+      "waitTimeMs": 3186,
+      "pid": 8065
+    },
+    {
+      "launchState": "COLD",
+      "totalTimeMs": 3261,
+      "waitTimeMs": 3283,
+      "pid": 8296
+    },
+    {
+      "launchState": "COLD",
+      "totalTimeMs": 3279,
+      "waitTimeMs": 3283,
+      "pid": 8532
+    }
+  ],
+  "instrumentedNavigation": [
+    {
+      "round": 1,
+      "pid": 7461,
+      "startup": {
+        "ledgerNameMs": 4162.2394,
+        "totalsMs": 4237.404,
+        "firstBillMs": 4255.9235,
+        "readyAndUncoveredMs": 8603.5729
+      },
+      "denseToPreviousMonth": {
+        "ledgerNameMs": 700.9484,
+        "totalsMs": 721.232,
+        "firstBillMs": 730.9124,
+        "readyAndUncoveredMs": 730.9264
+      },
+      "previousToDenseMonth": {
+        "ledgerNameMs": 424.0073,
+        "totalsMs": 825.1892,
+        "firstBillMs": 806.0692,
+        "readyAndUncoveredMs": 825.2043
+      },
+      "cnyToUsd": {
+        "ledgerNameMs": 1122.5427,
+        "totalsMs": 1134.4781,
+        "firstBillMs": 1144.0108,
+        "readyAndUncoveredMs": 1144.0228
+      },
+      "usdToCny": {
+        "ledgerNameMs": 883.3184,
+        "totalsMs": 891.7846,
+        "firstBillMs": 898.567,
+        "readyAndUncoveredMs": 898.5861
+      },
+      "immediateRecordVerified": false
+    },
+    {
+      "round": 2,
+      "pid": 7712,
+      "startup": {
+        "ledgerNameMs": 3078.4444,
+        "totalsMs": 3350.3521,
+        "firstBillMs": 3356.3159,
+        "readyAndUncoveredMs": 8241.5176
+      },
+      "denseToPreviousMonth": {
+        "ledgerNameMs": 564.5905,
+        "totalsMs": 570.8185,
+        "firstBillMs": 573.8943,
+        "readyAndUncoveredMs": 573.9076
+      },
+      "previousToDenseMonth": {
+        "ledgerNameMs": 380.0704,
+        "totalsMs": 749.3278,
+        "firstBillMs": 726.4649,
+        "readyAndUncoveredMs": 749.3404
+      },
+      "cnyToUsd": {
+        "ledgerNameMs": 931.828,
+        "totalsMs": 940.5887,
+        "firstBillMs": 948.5957,
+        "readyAndUncoveredMs": 948.611
+      },
+      "usdToCny": {
+        "ledgerNameMs": 887.0431,
+        "totalsMs": 894.8856,
+        "firstBillMs": 907.6284,
+        "readyAndUncoveredMs": 907.6525
+      },
+      "immediateRecordVerified": false
+    },
+    {
+      "round": 3,
+      "pid": 7947,
+      "startup": {
+        "ledgerNameMs": 4182.9336,
+        "totalsMs": 4331.9396,
+        "firstBillMs": 4456.5754,
+        "readyAndUncoveredMs": 8728.8289
+      },
+      "denseToPreviousMonth": {
+        "ledgerNameMs": 618.7476,
+        "totalsMs": 625.4677,
+        "firstBillMs": 631.9361,
+        "readyAndUncoveredMs": 631.9492
+      },
+      "previousToDenseMonth": {
+        "ledgerNameMs": 426.5218,
+        "totalsMs": 902.0501,
+        "firstBillMs": 907.8372,
+        "readyAndUncoveredMs": 907.8509
+      },
+      "cnyToUsd": {
+        "ledgerNameMs": 799.8371,
+        "totalsMs": 806.9716,
+        "firstBillMs": 812.5835,
+        "readyAndUncoveredMs": 812.598
+      },
+      "usdToCny": {
+        "ledgerNameMs": 763.6674,
+        "totalsMs": 768.1273,
+        "firstBillMs": 771.086,
+        "readyAndUncoveredMs": 771.0988
+      },
+      "immediateRecordVerified": false
+    },
+    {
+      "round": 4,
+      "pid": 8177,
+      "startup": {
+        "ledgerNameMs": 4151.1108,
+        "totalsMs": 4191.0956,
+        "firstBillMs": 4204.6204,
+        "readyAndUncoveredMs": 8556.3133
+      },
+      "denseToPreviousMonth": {
+        "ledgerNameMs": 527.7079,
+        "totalsMs": 538.7407,
+        "firstBillMs": 542.5521,
+        "readyAndUncoveredMs": 542.5675
+      },
+      "previousToDenseMonth": {
+        "ledgerNameMs": 369.8072,
+        "totalsMs": 753.1964,
+        "firstBillMs": 757.7519,
+        "readyAndUncoveredMs": 757.7634
+      },
+      "cnyToUsd": {
+        "ledgerNameMs": 827.5721,
+        "totalsMs": 834.6912,
+        "firstBillMs": 842.3726,
+        "readyAndUncoveredMs": 842.3899
+      },
+      "usdToCny": {
+        "ledgerNameMs": 1006.9918,
+        "totalsMs": 1034.7492,
+        "firstBillMs": 1049.1037,
+        "readyAndUncoveredMs": 1049.1358
+      },
+      "immediateRecordVerified": false
+    },
+    {
+      "round": 5,
+      "pid": 8407,
+      "startup": {
+        "ledgerNameMs": 4358.7671,
+        "totalsMs": 4442.9609,
+        "firstBillMs": 4485.6705,
+        "readyAndUncoveredMs": 8657.0574
+      },
+      "denseToPreviousMonth": {
+        "ledgerNameMs": 509.1389,
+        "totalsMs": 515.2035,
+        "firstBillMs": 535.9259,
+        "readyAndUncoveredMs": 535.9467
+      },
+      "previousToDenseMonth": {
+        "ledgerNameMs": 321.439,
+        "totalsMs": 710.0271,
+        "firstBillMs": 714.174,
+        "readyAndUncoveredMs": 714.189
+      },
+      "cnyToUsd": {
+        "ledgerNameMs": 1346.2599,
+        "totalsMs": 1356.6347,
+        "firstBillMs": 1364.0256,
+        "readyAndUncoveredMs": 1364.0472
+      },
+      "usdToCny": {
+        "ledgerNameMs": 816.9186,
+        "totalsMs": 826.6671,
+        "firstBillMs": 830.4957,
+        "readyAndUncoveredMs": 830.5086
+      },
+      "immediateRecordVerified": false
+    },
+    {
+      "round": 6,
+      "pid": 8641,
+      "startup": {
+        "ledgerNameMs": 3563.2404,
+        "totalsMs": 3631.4704,
+        "firstBillMs": 3643.0026,
+        "readyAndUncoveredMs": 8268.0613
+      },
+      "denseToPreviousMonth": {
+        "ledgerNameMs": 582.1608,
+        "totalsMs": 597.8094,
+        "firstBillMs": 608.3347,
+        "readyAndUncoveredMs": 608.348
+      },
+      "previousToDenseMonth": {
+        "ledgerNameMs": 300.7567,
+        "totalsMs": 640.8708,
+        "firstBillMs": 646.3188,
+        "readyAndUncoveredMs": 646.333
+      },
+      "cnyToUsd": {
+        "ledgerNameMs": 851.6787,
+        "totalsMs": 858.8388,
+        "firstBillMs": 862.6535,
+        "readyAndUncoveredMs": 862.6672
+      },
+      "usdToCny": {
+        "ledgerNameMs": 894.0767,
+        "totalsMs": 907.7775,
+        "firstBillMs": 911.9794,
+        "readyAndUncoveredMs": 911.9922
+      },
+      "immediateRecordVerified": true
+    }
+  ],
+  "reads": {
+    "readSamples": [
+      {
+        "readyMs": 16.4709,
+        "detailRows": 256,
+        "round": 1,
+        "method": "summary-plus-page",
+        "ledgerMs": 4.017
+      },
+      {
+        "readyMs": 233.0027,
+        "readMs": 218.3989,
+        "detailRows": 10000,
+        "round": 1,
+        "method": "full",
+        "ledgerMs": 5.6213
+      },
+      {
+        "readyMs": 255.6021,
+        "readMs": 238.4716,
+        "detailRows": 10000,
+        "round": 2,
+        "method": "full",
+        "ledgerMs": 5.0695
+      },
+      {
+        "readyMs": 17.2544,
+        "detailRows": 256,
+        "round": 2,
+        "method": "summary-plus-page",
+        "ledgerMs": 5.4729
+      },
+      {
+        "readyMs": 16.4462,
+        "detailRows": 256,
+        "round": 3,
+        "method": "summary-plus-page",
+        "ledgerMs": 4.9147
+      },
+      {
+        "readyMs": 184.0361,
+        "readMs": 175.7152,
+        "detailRows": 10000,
+        "round": 3,
+        "method": "full",
+        "ledgerMs": 3.6473
+      },
+      {
+        "readyMs": 173.0765,
+        "readMs": 166.7959,
+        "detailRows": 10000,
+        "round": 4,
+        "method": "full",
+        "ledgerMs": 4.4763
+      },
+      {
+        "readyMs": 15.1908,
+        "detailRows": 256,
+        "round": 4,
+        "method": "summary-plus-page",
+        "ledgerMs": 5.0564
+      },
+      {
+        "readyMs": 15.2485,
+        "detailRows": 256,
+        "round": 5,
+        "method": "summary-plus-page",
+        "ledgerMs": 4.6924
+      },
+      {
+        "readyMs": 182.3507,
+        "readMs": 175.619,
+        "detailRows": 10000,
+        "round": 5,
+        "method": "full",
+        "ledgerMs": 4.9189
+      },
+      {
+        "readyMs": 164.3183,
+        "readMs": 157.4222,
+        "detailRows": 10000,
+        "round": 6,
+        "method": "full",
+        "ledgerMs": 5.0296
+      },
+      {
+        "readyMs": 18.6831,
+        "detailRows": 256,
+        "round": 6,
+        "method": "summary-plus-page",
+        "ledgerMs": 4.4869
+      }
+    ],
+    "summaryOnlyMs": [
+      20.2636,
+      7.9141,
+      7.8214,
+      8.3396,
+      7.2331,
+      11.3561
+    ],
+    "ledgerOnlyMs": [
+      4.1551,
+      6.1808,
+      6.2777,
+      6.675,
+      5.6263,
+      4.4571
+    ],
+    "queryScopes": {
+      "initial": [
+        {
+          "sql": "SELECT * FROM ledgers WHERE isSelected = 1 LIMIT 1",
+          "args": []
+        },
+        {
+          "sql": "SELECT t.id, t.categoryId, t.type, t.amountInFen, t.note, t.occurredAt, c.name AS categoryName, c.iconKey FROM transactions t INNER JOIN categories c ON c.id = t.categoryId WHERE t.ledgerId = ? AND t.occurredAt BETWEEN ? AND ? ORDER BY t.occurredAt DESC, t.createdAt DESC, t.id ASC",
+          "args": [
+            "测试-A",
+            "2026-11-01",
+            "2026-11-30"
+          ]
+        }
+      ],
+      "monthChange": [
+        {
+          "sql": "SELECT t.id, t.categoryId, t.type, t.amountInFen, t.note, t.occurredAt, c.name AS categoryName, c.iconKey FROM transactions t INNER JOIN categories c ON c.id = t.categoryId WHERE t.ledgerId = ? AND t.occurredAt BETWEEN ? AND ? ORDER BY t.occurredAt DESC, t.createdAt DESC, t.id ASC",
+          "args": [
+            "测试-A",
+            "2026-10-01",
+            "2026-10-31"
+          ]
+        }
+      ],
+      "ledgerChange": [
+        {
+          "sql": "SELECT currencyCode FROM ledgers WHERE id = ?",
+          "args": [
+            "测试-B"
+          ]
+        },
+        {
+          "sql": "SELECT * FROM room_table_modification_log WHERE invalidated = 1;",
+          "args": []
+        },
+        {
+          "sql": "SELECT * FROM ledgers WHERE isSelected = 1 LIMIT 1",
+          "args": []
+        },
+        {
+          "sql": "SELECT * FROM ledgers WHERE isSelected = 1 LIMIT 1",
+          "args": []
+        },
+        {
+          "sql": "SELECT t.id, t.categoryId, t.type, t.amountInFen, t.note, t.occurredAt, c.name AS categoryName, c.iconKey FROM transactions t INNER JOIN categories c ON c.id = t.categoryId WHERE t.ledgerId = ? AND t.occurredAt BETWEEN ? AND ? ORDER BY t.occurredAt DESC, t.createdAt DESC, t.id ASC",
+          "args": [
+            "测试-B",
+            "2026-10-01",
+            "2026-10-31"
+          ]
+        }
+      ]
+    },
+    "orderedRowsVerified": 10000,
+    "tiedRowsVerified": 8000,
+    "dailyDays": 30,
+    "editedAndDeletedVerified": true,
+    "fixtureRemoved": true
+  },
+  "dataProtection": {
+    "beforeSha256": "2168000a155b7158bc3562a78c123c05345f65f9f9bc3981dcc1ae9fa22fff67",
+    "afterSha256": "2168000a155b7158bc3562a78c123c05345f65f9f9bc3981dcc1ae9fa22fff67",
+    "eightBusinessTablesPreserved": true,
+    "selectionRestored": true
+  }
+}

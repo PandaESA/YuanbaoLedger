@@ -1,0 +1,979 @@
+{
+  "avd": "LedgerFeature",
+  "serial": "emulator-5558",
+  "apkSha256": "ea7e8db37fad551da721d8633e98641da883324240e0a1fd495f7500456fbe87",
+  "testApkSha256": "66368c39123caa8a243f1b3064cfedeac66f974a3e75f7a7665e9b40d85290ec",
+  "api": 37,
+  "model": "sdk_gphone64_x86_64",
+  "buildType": "debug",
+  "pageSize": 512,
+  "samplePeriodMs": 20,
+  "datasets": [
+    {
+      "rows": 10000,
+      "round": 1,
+      "samples": [
+        {
+          "method": "FULL_LIST",
+          "iteration": 0,
+          "elapsedMs": 339.594467,
+          "managedBeforeBytes": 2978384,
+          "nativeBeforeBytes": 13054480,
+          "managedPeakBytes": 6808032,
+          "nativePeakBytes": 13062352,
+          "combinedHeapDeltaBytes": 3234544
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 0,
+          "elapsedMs": 205.383857,
+          "managedBeforeBytes": 6848992,
+          "nativeBeforeBytes": 12453232,
+          "managedPeakBytes": 8253936,
+          "nativePeakBytes": 12462512,
+          "combinedHeapDeltaBytes": 1413568
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 0,
+          "elapsedMs": 197.911834,
+          "managedBeforeBytes": 6193648,
+          "nativeBeforeBytes": 12453152,
+          "managedPeakBytes": 7610848,
+          "nativePeakBytes": 12471952,
+          "combinedHeapDeltaBytes": 1436000
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 1,
+          "elapsedMs": 190.832428,
+          "managedBeforeBytes": 6939104,
+          "nativeBeforeBytes": 12453472,
+          "managedPeakBytes": 7082480,
+          "nativePeakBytes": 12467232,
+          "combinedHeapDeltaBytes": 151008
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 1,
+          "elapsedMs": 173.32531,
+          "managedBeforeBytes": 5800432,
+          "nativeBeforeBytes": 12453408,
+          "managedPeakBytes": 6869488,
+          "nativePeakBytes": 12462176,
+          "combinedHeapDeltaBytes": 1077008
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 1,
+          "elapsedMs": 307.376346,
+          "managedBeforeBytes": 6517232,
+          "nativeBeforeBytes": 12453664,
+          "managedPeakBytes": 7668208,
+          "nativePeakBytes": 12471600,
+          "combinedHeapDeltaBytes": 1158832
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 2,
+          "elapsedMs": 171.492052,
+          "managedBeforeBytes": 6001136,
+          "nativeBeforeBytes": 12453536,
+          "managedPeakBytes": 7483936,
+          "nativePeakBytes": 12461904,
+          "combinedHeapDeltaBytes": 1490064
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 2,
+          "elapsedMs": 334.913998,
+          "managedBeforeBytes": 6849008,
+          "nativeBeforeBytes": 12453728,
+          "managedPeakBytes": 7438832,
+          "nativePeakBytes": 12462208,
+          "combinedHeapDeltaBytes": 597840
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 2,
+          "elapsedMs": 153.53977,
+          "managedBeforeBytes": 7217648,
+          "nativeBeforeBytes": 12453728,
+          "managedPeakBytes": 9060848,
+          "nativePeakBytes": 12470720,
+          "combinedHeapDeltaBytes": 1850960
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 3,
+          "elapsedMs": 258.525197,
+          "managedBeforeBytes": 7008752,
+          "nativeBeforeBytes": 12453728,
+          "managedPeakBytes": 10490352,
+          "nativePeakBytes": 12462400,
+          "combinedHeapDeltaBytes": 3489600
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 3,
+          "elapsedMs": 142.469195,
+          "managedBeforeBytes": 6529520,
+          "nativeBeforeBytes": 12453728,
+          "managedPeakBytes": 8458784,
+          "nativePeakBytes": 12465744,
+          "combinedHeapDeltaBytes": 1938016
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 3,
+          "elapsedMs": 156.901354,
+          "managedBeforeBytes": 6304288,
+          "nativeBeforeBytes": 12454208,
+          "managedPeakBytes": 8700480,
+          "nativePeakBytes": 12471344,
+          "combinedHeapDeltaBytes": 2406240
+        }
+      ],
+      "target": {
+        "bytes": 2054766,
+        "sha256": "6ed1883e92286f8bae38a182b01c6a1af32bcd121dc65c2432ea9fcbc9d29d24"
+      },
+      "other": {
+        "bytes": 17742,
+        "sha256": "d464eaaf95971b7c073a49db538d4e67b566ca0cc493991b195c2161735d57d9"
+      },
+      "empty": {
+        "bytes": 35,
+        "sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d"
+      },
+      "sqlite": "3.50.6",
+      "queryPlans": {
+        "cursor": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ],
+        "firstPage": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ],
+        "laterPage": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ]
+      }
+    },
+    {
+      "rows": 10000,
+      "round": 2,
+      "samples": [
+        {
+          "method": "CURSOR",
+          "iteration": 0,
+          "elapsedMs": 131.182991,
+          "managedBeforeBytes": 4530800,
+          "nativeBeforeBytes": 13060672,
+          "managedPeakBytes": 6554160,
+          "nativePeakBytes": 13068608,
+          "combinedHeapDeltaBytes": 2030096
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 0,
+          "elapsedMs": 137.327476,
+          "managedBeforeBytes": 4698672,
+          "nativeBeforeBytes": 13059648,
+          "managedPeakBytes": 5575248,
+          "nativePeakBytes": 13071040,
+          "combinedHeapDeltaBytes": 884880
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 0,
+          "elapsedMs": 208.789372,
+          "managedBeforeBytes": 4936368,
+          "nativeBeforeBytes": 13063280,
+          "managedPeakBytes": 7516640,
+          "nativePeakBytes": 13071040,
+          "combinedHeapDeltaBytes": 1985712
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 1,
+          "elapsedMs": 171.583401,
+          "managedBeforeBytes": 5874144,
+          "nativeBeforeBytes": 12460800,
+          "managedPeakBytes": 7696880,
+          "nativePeakBytes": 12470272,
+          "combinedHeapDeltaBytes": 1830544
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 1,
+          "elapsedMs": 252.561201,
+          "managedBeforeBytes": 7045616,
+          "nativeBeforeBytes": 12460400,
+          "managedPeakBytes": 7508464,
+          "nativePeakBytes": 12469552,
+          "combinedHeapDeltaBytes": 472000
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 1,
+          "elapsedMs": 142.316347,
+          "managedBeforeBytes": 7184880,
+          "nativeBeforeBytes": 12460320,
+          "managedPeakBytes": 8491552,
+          "nativePeakBytes": 12469024,
+          "combinedHeapDeltaBytes": 1315360
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 2,
+          "elapsedMs": 221.638084,
+          "managedBeforeBytes": 5837296,
+          "nativeBeforeBytes": 12460320,
+          "managedPeakBytes": 7639536,
+          "nativePeakBytes": 12469552,
+          "combinedHeapDeltaBytes": 1811472
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 2,
+          "elapsedMs": 170.891386,
+          "managedBeforeBytes": 6722032,
+          "nativeBeforeBytes": 12460320,
+          "managedPeakBytes": 8098336,
+          "nativePeakBytes": 12472608,
+          "combinedHeapDeltaBytes": 1384672
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 2,
+          "elapsedMs": 170.147814,
+          "managedBeforeBytes": 5812720,
+          "nativeBeforeBytes": 12460384,
+          "managedPeakBytes": 7635440,
+          "nativePeakBytes": 12470384,
+          "combinedHeapDeltaBytes": 1832032
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 3,
+          "elapsedMs": 151.058462,
+          "managedBeforeBytes": 7074288,
+          "nativeBeforeBytes": 12460448,
+          "managedPeakBytes": 8401392,
+          "nativePeakBytes": 12469840,
+          "combinedHeapDeltaBytes": 1336496
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 3,
+          "elapsedMs": 152.301019,
+          "managedBeforeBytes": 5988848,
+          "nativeBeforeBytes": 12460320,
+          "managedPeakBytes": 8053280,
+          "nativePeakBytes": 12470512,
+          "combinedHeapDeltaBytes": 2074624
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 3,
+          "elapsedMs": 223.398292,
+          "managedBeforeBytes": 5861920,
+          "nativeBeforeBytes": 12460864,
+          "managedPeakBytes": 8815184,
+          "nativePeakBytes": 12469168,
+          "combinedHeapDeltaBytes": 2961568
+        }
+      ],
+      "target": {
+        "bytes": 2054766,
+        "sha256": "6ed1883e92286f8bae38a182b01c6a1af32bcd121dc65c2432ea9fcbc9d29d24"
+      },
+      "other": {
+        "bytes": 17742,
+        "sha256": "d464eaaf95971b7c073a49db538d4e67b566ca0cc493991b195c2161735d57d9"
+      },
+      "empty": {
+        "bytes": 35,
+        "sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d"
+      },
+      "sqlite": "3.50.6",
+      "queryPlans": {
+        "cursor": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ],
+        "firstPage": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ],
+        "laterPage": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ]
+      }
+    },
+    {
+      "rows": 10000,
+      "round": 3,
+      "samples": [
+        {
+          "method": "KEYSET",
+          "iteration": 0,
+          "elapsedMs": 161.507102,
+          "managedBeforeBytes": 7844512,
+          "nativeBeforeBytes": 13064672,
+          "managedPeakBytes": 7877328,
+          "nativePeakBytes": 13072432,
+          "combinedHeapDeltaBytes": 40576
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 0,
+          "elapsedMs": 215.407953,
+          "managedBeforeBytes": 5948016,
+          "nativeBeforeBytes": 13063152,
+          "managedPeakBytes": 8245920,
+          "nativePeakBytes": 13070912,
+          "combinedHeapDeltaBytes": 1705328
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 0,
+          "elapsedMs": 141.508486,
+          "managedBeforeBytes": 5800432,
+          "nativeBeforeBytes": 12460544,
+          "managedPeakBytes": 7750128,
+          "nativePeakBytes": 12470016,
+          "combinedHeapDeltaBytes": 1957648
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 1,
+          "elapsedMs": 248.18068,
+          "managedBeforeBytes": 7094768,
+          "nativeBeforeBytes": 12460544,
+          "managedPeakBytes": 8348144,
+          "nativePeakBytes": 12469840,
+          "combinedHeapDeltaBytes": 1262672
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 1,
+          "elapsedMs": 151.553086,
+          "managedBeforeBytes": 6066672,
+          "nativeBeforeBytes": 12460960,
+          "managedPeakBytes": 7565808,
+          "nativePeakBytes": 12473344,
+          "combinedHeapDeltaBytes": 1507408
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 1,
+          "elapsedMs": 166.182139,
+          "managedBeforeBytes": 5964272,
+          "nativeBeforeBytes": 12460960,
+          "managedPeakBytes": 7705120,
+          "nativePeakBytes": 12473344,
+          "combinedHeapDeltaBytes": 1750336
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 2,
+          "elapsedMs": 151.090762,
+          "managedBeforeBytes": 6709744,
+          "nativeBeforeBytes": 12462016,
+          "managedPeakBytes": 7660064,
+          "nativePeakBytes": 12471264,
+          "combinedHeapDeltaBytes": 959136
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 2,
+          "elapsedMs": 162.913864,
+          "managedBeforeBytes": 5841392,
+          "nativeBeforeBytes": 12462080,
+          "managedPeakBytes": 7397872,
+          "nativePeakBytes": 12486304,
+          "combinedHeapDeltaBytes": 1564688
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 2,
+          "elapsedMs": 224.129053,
+          "managedBeforeBytes": 6615536,
+          "nativeBeforeBytes": 12462144,
+          "managedPeakBytes": 8479216,
+          "nativePeakBytes": 12479248,
+          "combinedHeapDeltaBytes": 1871136
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 3,
+          "elapsedMs": 164.22644,
+          "managedBeforeBytes": 7414256,
+          "nativeBeforeBytes": 12462016,
+          "managedPeakBytes": 8163872,
+          "nativePeakBytes": 12471696,
+          "combinedHeapDeltaBytes": 759232
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 3,
+          "elapsedMs": 231.732548,
+          "managedBeforeBytes": 6971936,
+          "nativeBeforeBytes": 12462928,
+          "managedPeakBytes": 7700976,
+          "nativePeakBytes": 12470800,
+          "combinedHeapDeltaBytes": 736480
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 3,
+          "elapsedMs": 147.533514,
+          "managedBeforeBytes": 6001136,
+          "nativeBeforeBytes": 12462320,
+          "managedPeakBytes": 7840288,
+          "nativePeakBytes": 12472384,
+          "combinedHeapDeltaBytes": 1849216
+        }
+      ],
+      "target": {
+        "bytes": 2054766,
+        "sha256": "6ed1883e92286f8bae38a182b01c6a1af32bcd121dc65c2432ea9fcbc9d29d24"
+      },
+      "other": {
+        "bytes": 17742,
+        "sha256": "d464eaaf95971b7c073a49db538d4e67b566ca0cc493991b195c2161735d57d9"
+      },
+      "empty": {
+        "bytes": 35,
+        "sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d"
+      },
+      "sqlite": "3.50.6",
+      "queryPlans": {
+        "cursor": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ],
+        "firstPage": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ],
+        "laterPage": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ]
+      }
+    },
+    {
+      "rows": 50000,
+      "round": 1,
+      "samples": [
+        {
+          "method": "FULL_LIST",
+          "iteration": 0,
+          "elapsedMs": 1037.949986,
+          "managedBeforeBytes": 20099744,
+          "nativeBeforeBytes": 13076336,
+          "managedPeakBytes": 22266336,
+          "nativePeakBytes": 14875328,
+          "combinedHeapDeltaBytes": 3957344
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 0,
+          "elapsedMs": 636.373058,
+          "managedBeforeBytes": 16486880,
+          "nativeBeforeBytes": 14859104,
+          "managedPeakBytes": 22016512,
+          "nativePeakBytes": 14871120,
+          "combinedHeapDeltaBytes": 5538432
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 0,
+          "elapsedMs": 590.73001,
+          "managedBeforeBytes": 18690560,
+          "nativeBeforeBytes": 14859632,
+          "managedPeakBytes": 21983776,
+          "nativePeakBytes": 14884400,
+          "combinedHeapDeltaBytes": 3317984
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 1,
+          "elapsedMs": 639.286043,
+          "managedBeforeBytes": 20824608,
+          "nativeBeforeBytes": 14860240,
+          "managedPeakBytes": 22385232,
+          "nativePeakBytes": 14877120,
+          "combinedHeapDeltaBytes": 1568928
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 1,
+          "elapsedMs": 588.655681,
+          "managedBeforeBytes": 17764944,
+          "nativeBeforeBytes": 14860592,
+          "managedPeakBytes": 22602368,
+          "nativePeakBytes": 14885536,
+          "combinedHeapDeltaBytes": 4847616
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 1,
+          "elapsedMs": 1000.058676,
+          "managedBeforeBytes": 20816512,
+          "nativeBeforeBytes": 14861200,
+          "managedPeakBytes": 21406336,
+          "nativePeakBytes": 14876384,
+          "combinedHeapDeltaBytes": 597552
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 2,
+          "elapsedMs": 600.575052,
+          "managedBeforeBytes": 15946224,
+          "nativeBeforeBytes": 14859200,
+          "managedPeakBytes": 21013024,
+          "nativePeakBytes": 14883968,
+          "combinedHeapDeltaBytes": 5075168
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 2,
+          "elapsedMs": 976.395663,
+          "managedBeforeBytes": 16704032,
+          "nativeBeforeBytes": 14859808,
+          "managedPeakBytes": 22237680,
+          "nativePeakBytes": 14876336,
+          "combinedHeapDeltaBytes": 5542240
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 2,
+          "elapsedMs": 614.150684,
+          "managedBeforeBytes": 18764272,
+          "nativeBeforeBytes": 14859168,
+          "managedPeakBytes": 22401568,
+          "nativePeakBytes": 14876224,
+          "combinedHeapDeltaBytes": 3645584
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 3,
+          "elapsedMs": 955.208692,
+          "managedBeforeBytes": 17715744,
+          "nativeBeforeBytes": 14859696,
+          "managedPeakBytes": 22995440,
+          "nativePeakBytes": 14868000,
+          "combinedHeapDeltaBytes": 5287248
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 3,
+          "elapsedMs": 625.935755,
+          "managedBeforeBytes": 15950320,
+          "nativeBeforeBytes": 14859264,
+          "managedPeakBytes": 22831648,
+          "nativePeakBytes": 14867792,
+          "combinedHeapDeltaBytes": 6889568
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 3,
+          "elapsedMs": 728.515413,
+          "managedBeforeBytes": 16626208,
+          "nativeBeforeBytes": 14859744,
+          "managedPeakBytes": 23396928,
+          "nativePeakBytes": 14876880,
+          "combinedHeapDeltaBytes": 6780848
+        }
+      ],
+      "target": {
+        "bytes": 6958486,
+        "sha256": "e08e55a67d5f30184177b3c2432d60cb9cd4203a2740906c1ce8d1d42535f9f1"
+      },
+      "other": {
+        "bytes": 17742,
+        "sha256": "d464eaaf95971b7c073a49db538d4e67b566ca0cc493991b195c2161735d57d9"
+      },
+      "empty": {
+        "bytes": 35,
+        "sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d"
+      },
+      "sqlite": "3.50.6",
+      "queryPlans": {
+        "cursor": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ],
+        "firstPage": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ],
+        "laterPage": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ]
+      }
+    },
+    {
+      "rows": 50000,
+      "round": 2,
+      "samples": [
+        {
+          "method": "CURSOR",
+          "iteration": 0,
+          "elapsedMs": 651.087863,
+          "managedBeforeBytes": 19579552,
+          "nativeBeforeBytes": 13076224,
+          "managedPeakBytes": 21987952,
+          "nativePeakBytes": 13084752,
+          "combinedHeapDeltaBytes": 2415328
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 0,
+          "elapsedMs": 577.868913,
+          "managedBeforeBytes": 19935856,
+          "nativeBeforeBytes": 13075200,
+          "managedPeakBytes": 21910176,
+          "nativePeakBytes": 13099984,
+          "combinedHeapDeltaBytes": 1992544
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 0,
+          "elapsedMs": 1031.32384,
+          "managedBeforeBytes": 20980384,
+          "nativeBeforeBytes": 13075648,
+          "managedPeakBytes": 21332640,
+          "nativePeakBytes": 14875424,
+          "combinedHeapDeltaBytes": 2145904
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 1,
+          "elapsedMs": 688.071627,
+          "managedBeforeBytes": 18850288,
+          "nativeBeforeBytes": 14859184,
+          "managedPeakBytes": 22266400,
+          "nativePeakBytes": 14869472,
+          "combinedHeapDeltaBytes": 3426400
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 1,
+          "elapsedMs": 984.779714,
+          "managedBeforeBytes": 17596960,
+          "nativeBeforeBytes": 14859792,
+          "managedPeakBytes": 22675952,
+          "nativePeakBytes": 14875376,
+          "combinedHeapDeltaBytes": 5086400
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 1,
+          "elapsedMs": 629.839355,
+          "managedBeforeBytes": 17842672,
+          "nativeBeforeBytes": 14859184,
+          "managedPeakBytes": 22618656,
+          "nativePeakBytes": 14868784,
+          "combinedHeapDeltaBytes": 4784272
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 2,
+          "elapsedMs": 976.566027,
+          "managedBeforeBytes": 18883104,
+          "nativeBeforeBytes": 14859664,
+          "managedPeakBytes": 23233008,
+          "nativePeakBytes": 14868576,
+          "combinedHeapDeltaBytes": 4357088
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 2,
+          "elapsedMs": 626.212422,
+          "managedBeforeBytes": 17404400,
+          "nativeBeforeBytes": 14859184,
+          "managedPeakBytes": 23101984,
+          "nativePeakBytes": 14877424,
+          "combinedHeapDeltaBytes": 5706080
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 2,
+          "elapsedMs": 617.24367,
+          "managedBeforeBytes": 22200864,
+          "nativeBeforeBytes": 14859568,
+          "managedPeakBytes": 23376448,
+          "nativePeakBytes": 14885344,
+          "combinedHeapDeltaBytes": 1200416
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 3,
+          "elapsedMs": 612.80036,
+          "managedBeforeBytes": 18235968,
+          "nativeBeforeBytes": 14860176,
+          "managedPeakBytes": 23200368,
+          "nativePeakBytes": 14877008,
+          "combinedHeapDeltaBytes": 4972512
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 3,
+          "elapsedMs": 633.332551,
+          "managedBeforeBytes": 22844016,
+          "nativeBeforeBytes": 14860528,
+          "managedPeakBytes": 23098000,
+          "nativePeakBytes": 14885808,
+          "combinedHeapDeltaBytes": 279264
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 3,
+          "elapsedMs": 1008.416721,
+          "managedBeforeBytes": 20398736,
+          "nativeBeforeBytes": 14861200,
+          "managedPeakBytes": 23347904,
+          "nativePeakBytes": 14876080,
+          "combinedHeapDeltaBytes": 2958224
+        }
+      ],
+      "target": {
+        "bytes": 6958486,
+        "sha256": "e08e55a67d5f30184177b3c2432d60cb9cd4203a2740906c1ce8d1d42535f9f1"
+      },
+      "other": {
+        "bytes": 17742,
+        "sha256": "d464eaaf95971b7c073a49db538d4e67b566ca0cc493991b195c2161735d57d9"
+      },
+      "empty": {
+        "bytes": 35,
+        "sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d"
+      },
+      "sqlite": "3.50.6",
+      "queryPlans": {
+        "cursor": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ],
+        "firstPage": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ],
+        "laterPage": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ]
+      }
+    },
+    {
+      "rows": 50000,
+      "round": 3,
+      "samples": [
+        {
+          "method": "KEYSET",
+          "iteration": 0,
+          "elapsedMs": 648.611094,
+          "managedBeforeBytes": 20656800,
+          "nativeBeforeBytes": 13075712,
+          "managedPeakBytes": 21758576,
+          "nativePeakBytes": 13099280,
+          "combinedHeapDeltaBytes": 1108768
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 0,
+          "elapsedMs": 1005.341406,
+          "managedBeforeBytes": 17453680,
+          "nativeBeforeBytes": 13074944,
+          "managedPeakBytes": 22696608,
+          "nativePeakBytes": 14875984,
+          "combinedHeapDeltaBytes": 7036816
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 0,
+          "elapsedMs": 629.724695,
+          "managedBeforeBytes": 17506800,
+          "nativeBeforeBytes": 14858800,
+          "managedPeakBytes": 21570080,
+          "nativePeakBytes": 14875808,
+          "combinedHeapDeltaBytes": 4071888
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 1,
+          "elapsedMs": 1027.864112,
+          "managedBeforeBytes": 18391584,
+          "nativeBeforeBytes": 14859184,
+          "managedPeakBytes": 22122992,
+          "nativePeakBytes": 14875616,
+          "combinedHeapDeltaBytes": 3738688
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 1,
+          "elapsedMs": 651.006703,
+          "managedBeforeBytes": 18297328,
+          "nativeBeforeBytes": 14858800,
+          "managedPeakBytes": 22221344,
+          "nativePeakBytes": 14869088,
+          "combinedHeapDeltaBytes": 3934016
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 1,
+          "elapsedMs": 669.927975,
+          "managedBeforeBytes": 17666592,
+          "nativeBeforeBytes": 14859280,
+          "managedPeakBytes": 22397504,
+          "nativePeakBytes": 14884080,
+          "combinedHeapDeltaBytes": 4741104
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 2,
+          "elapsedMs": 680.785988,
+          "managedBeforeBytes": 16060992,
+          "nativeBeforeBytes": 14859824,
+          "managedPeakBytes": 21533296,
+          "nativePeakBytes": 14871840,
+          "combinedHeapDeltaBytes": 5480480
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 2,
+          "elapsedMs": 679.499253,
+          "managedBeforeBytes": 21082736,
+          "nativeBeforeBytes": 14860240,
+          "managedPeakBytes": 22176400,
+          "nativePeakBytes": 14885056,
+          "combinedHeapDeltaBytes": 1103728
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 2,
+          "elapsedMs": 1051.23593,
+          "managedBeforeBytes": 19120784,
+          "nativeBeforeBytes": 14860720,
+          "managedPeakBytes": 22487520,
+          "nativePeakBytes": 14876032,
+          "combinedHeapDeltaBytes": 3372240
+        },
+        {
+          "method": "KEYSET",
+          "iteration": 3,
+          "elapsedMs": 632.186343,
+          "managedBeforeBytes": 17285600,
+          "nativeBeforeBytes": 14858704,
+          "managedPeakBytes": 21991984,
+          "nativePeakBytes": 14868352,
+          "combinedHeapDeltaBytes": 4716032
+        },
+        {
+          "method": "FULL_LIST",
+          "iteration": 3,
+          "elapsedMs": 997.828168,
+          "managedBeforeBytes": 19849728,
+          "nativeBeforeBytes": 14859360,
+          "managedPeakBytes": 21950976,
+          "nativePeakBytes": 14868384,
+          "combinedHeapDeltaBytes": 2109552
+        },
+        {
+          "method": "CURSOR",
+          "iteration": 3,
+          "elapsedMs": 630.203747,
+          "managedBeforeBytes": 15962592,
+          "nativeBeforeBytes": 14858800,
+          "managedPeakBytes": 22585856,
+          "nativePeakBytes": 14876304,
+          "combinedHeapDeltaBytes": 6640768
+        }
+      ],
+      "target": {
+        "bytes": 6958486,
+        "sha256": "e08e55a67d5f30184177b3c2432d60cb9cd4203a2740906c1ce8d1d42535f9f1"
+      },
+      "other": {
+        "bytes": 17742,
+        "sha256": "d464eaaf95971b7c073a49db538d4e67b566ca0cc493991b195c2161735d57d9"
+      },
+      "empty": {
+        "bytes": 35,
+        "sha256": "1511781ae0bab09e465dbe050c6cf413bdb7065ad4ff38c16ec4110e5434dd4d"
+      },
+      "sqlite": "3.50.6",
+      "queryPlans": {
+        "cursor": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ],
+        "firstPage": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ],
+        "laterPage": [
+          "SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt<?)",
+          "SEARCH c USING INTEGER PRIMARY KEY (rowid=?)"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "10000": {
+      "FULL_LIST": {
+        "samples": 12,
+        "medianMs": 239.957,
+        "p95Ms": 339.594,
+        "medianHeapIncreaseMiB": 1.677,
+        "maxHeapIncreaseMiB": 3.328
+      },
+      "CURSOR": {
+        "samples": 12,
+        "medianMs": 151.075,
+        "p95Ms": 205.384,
+        "medianHeapIncreaseMiB": 1.393,
+        "maxHeapIncreaseMiB": 1.936
+      },
+      "KEYSET": {
+        "samples": 12,
+        "medianMs": 165.204,
+        "p95Ms": 197.912,
+        "medianHeapIncreaseMiB": 1.457,
+        "maxHeapIncreaseMiB": 2.295
+      }
+    },
+    "50000": {
+      "FULL_LIST": {
+        "samples": 12,
+        "medianMs": 1002.7,
+        "p95Ms": 1051.236,
+        "medianHeapIncreaseMiB": 3.67,
+        "maxHeapIncreaseMiB": 6.711
+      },
+      "CURSOR": {
+        "samples": 12,
+        "medianMs": 630.022,
+        "p95Ms": 680.786,
+        "medianHeapIncreaseMiB": 4.652,
+        "maxHeapIncreaseMiB": 6.57
+      },
+      "KEYSET": {
+        "samples": 12,
+        "medianMs": 632.759,
+        "p95Ms": 728.515,
+        "medianHeapIncreaseMiB": 3.216,
+        "maxHeapIncreaseMiB": 6.467
+      }
+    }
+  }
+}

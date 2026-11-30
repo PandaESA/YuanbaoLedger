@@ -1,0 +1,702 @@
+{
+  "backendSamples": [
+    {
+      "scope": "year",
+      "method": "sql-aggregate",
+      "amountsMs": 15.11,
+      "categoryMs": 15.11,
+      "readyMs": 15.11,
+      "detailRows": 0,
+      "round": 1
+    },
+    {
+      "scope": "year",
+      "method": "current",
+      "amountsMs": 278.6169,
+      "categoryMs": 266.324,
+      "readyMs": 278.6169,
+      "detailRows": 20000,
+      "round": 1
+    },
+    {
+      "scope": "month",
+      "method": "sql-aggregate",
+      "amountsMs": 14.7912,
+      "categoryMs": 14.7912,
+      "readyMs": 14.7912,
+      "detailRows": 0,
+      "round": 1
+    },
+    {
+      "scope": "month",
+      "method": "current",
+      "amountsMs": 35.5746,
+      "categoryMs": 138.8109,
+      "readyMs": 138.8109,
+      "detailRows": 7600,
+      "round": 1
+    },
+    {
+      "scope": "month",
+      "method": "current",
+      "amountsMs": 24.7049,
+      "categoryMs": 125.1966,
+      "readyMs": 125.1966,
+      "detailRows": 7600,
+      "round": 2
+    },
+    {
+      "scope": "month",
+      "method": "sql-aggregate",
+      "amountsMs": 15.4583,
+      "categoryMs": 15.4583,
+      "readyMs": 15.4583,
+      "detailRows": 0,
+      "round": 2
+    },
+    {
+      "scope": "year",
+      "method": "current",
+      "amountsMs": 178.5779,
+      "categoryMs": 207.8706,
+      "readyMs": 207.8706,
+      "detailRows": 20000,
+      "round": 2
+    },
+    {
+      "scope": "year",
+      "method": "sql-aggregate",
+      "amountsMs": 11.1701,
+      "categoryMs": 11.1701,
+      "readyMs": 11.1701,
+      "detailRows": 0,
+      "round": 2
+    },
+    {
+      "scope": "year",
+      "method": "sql-aggregate",
+      "amountsMs": 9.2123,
+      "categoryMs": 9.2123,
+      "readyMs": 9.2123,
+      "detailRows": 0,
+      "round": 3
+    },
+    {
+      "scope": "year",
+      "method": "current",
+      "amountsMs": 170.4955,
+      "categoryMs": 199.962,
+      "readyMs": 199.962,
+      "detailRows": 20000,
+      "round": 3
+    },
+    {
+      "scope": "month",
+      "method": "sql-aggregate",
+      "amountsMs": 9.3548,
+      "categoryMs": 9.3548,
+      "readyMs": 9.3548,
+      "detailRows": 0,
+      "round": 3
+    },
+    {
+      "scope": "month",
+      "method": "current",
+      "amountsMs": 24.2573,
+      "categoryMs": 126.9484,
+      "readyMs": 126.9484,
+      "detailRows": 7600,
+      "round": 3
+    },
+    {
+      "scope": "month",
+      "method": "current",
+      "amountsMs": 25.0838,
+      "categoryMs": 113.8193,
+      "readyMs": 113.8193,
+      "detailRows": 7600,
+      "round": 4
+    },
+    {
+      "scope": "month",
+      "method": "sql-aggregate",
+      "amountsMs": 12.0165,
+      "categoryMs": 12.0165,
+      "readyMs": 12.0165,
+      "detailRows": 0,
+      "round": 4
+    },
+    {
+      "scope": "year",
+      "method": "current",
+      "amountsMs": 190.2718,
+      "categoryMs": 188.3866,
+      "readyMs": 190.2718,
+      "detailRows": 20000,
+      "round": 4
+    },
+    {
+      "scope": "year",
+      "method": "sql-aggregate",
+      "amountsMs": 21.7083,
+      "categoryMs": 21.7083,
+      "readyMs": 21.7083,
+      "detailRows": 0,
+      "round": 4
+    },
+    {
+      "scope": "year",
+      "method": "sql-aggregate",
+      "amountsMs": 15.7474,
+      "categoryMs": 15.7474,
+      "readyMs": 15.7474,
+      "detailRows": 0,
+      "round": 5
+    },
+    {
+      "scope": "year",
+      "method": "current",
+      "amountsMs": 200.0529,
+      "categoryMs": 174.9395,
+      "readyMs": 200.0529,
+      "detailRows": 20000,
+      "round": 5
+    },
+    {
+      "scope": "month",
+      "method": "sql-aggregate",
+      "amountsMs": 18.1178,
+      "categoryMs": 18.1178,
+      "readyMs": 18.1178,
+      "detailRows": 0,
+      "round": 5
+    },
+    {
+      "scope": "month",
+      "method": "current",
+      "amountsMs": 26.1248,
+      "categoryMs": 125.7805,
+      "readyMs": 125.7805,
+      "detailRows": 7600,
+      "round": 5
+    },
+    {
+      "scope": "month",
+      "method": "current",
+      "amountsMs": 22.751,
+      "categoryMs": 131.4579,
+      "readyMs": 131.4579,
+      "detailRows": 7600,
+      "round": 6
+    },
+    {
+      "scope": "month",
+      "method": "sql-aggregate",
+      "amountsMs": 12.3088,
+      "categoryMs": 12.3088,
+      "readyMs": 12.3088,
+      "detailRows": 0,
+      "round": 6
+    },
+    {
+      "scope": "year",
+      "method": "current",
+      "amountsMs": 187.4114,
+      "categoryMs": 216.119,
+      "readyMs": 216.119,
+      "detailRows": 20000,
+      "round": 6
+    },
+    {
+      "scope": "year",
+      "method": "sql-aggregate",
+      "amountsMs": 11.5595,
+      "categoryMs": 11.5595,
+      "readyMs": 11.5595,
+      "detailRows": 0,
+      "round": 6
+    }
+  ],
+  "checks": [
+    {
+      "currency": "CNY",
+      "period": "2026-11",
+      "budgetSet": true,
+      "spentFen": 6346778,
+      "categoryCount": 3
+    },
+    {
+      "currency": "CNY",
+      "period": "2026-annual",
+      "budgetSet": true,
+      "spentFen": 8351301,
+      "categoryCount": 3
+    },
+    {
+      "currency": "CNY",
+      "period": "2026-10",
+      "budgetSet": false,
+      "spentFen": 2004523,
+      "categoryCount": 3
+    },
+    {
+      "currency": "CNY",
+      "period": "2025-annual",
+      "budgetSet": true,
+      "spentFen": 1002549,
+      "categoryCount": 3
+    },
+    {
+      "currency": "JPY",
+      "period": "2026-11",
+      "budgetSet": true,
+      "spentFen": 81402308,
+      "categoryCount": 3
+    },
+    {
+      "currency": "JPY",
+      "period": "2026-annual",
+      "budgetSet": true,
+      "spentFen": 107136034,
+      "categoryCount": 3
+    },
+    {
+      "currency": "JPY",
+      "period": "2026-10",
+      "budgetSet": false,
+      "spentFen": 25733726,
+      "categoryCount": 3
+    },
+    {
+      "currency": "JPY",
+      "period": "2025-annual",
+      "budgetSet": true,
+      "spentFen": 12895613,
+      "categoryCount": 3
+    }
+  ],
+  "dialogQueries": [
+    {
+      "sql": "SELECT occurredAt, type, COUNT(*) AS billCount, SUM(amountInFen / 4294967296) AS high, SUM(amountInFen % 4294967296) AS low FROM transactions WHERE ledgerId = ? AND occurredAt BETWEEN ? AND ? GROUP BY occurredAt, type ORDER BY occurredAt DESC",
+      "args": [
+        "预算夹具甲",
+        "2026-11-01",
+        "2026-11-30"
+      ]
+    },
+    {
+      "sql": "SELECT t.id, t.categoryId, t.type, t.amountInFen, t.note, t.occurredAt, c.name AS categoryName, c.iconKey FROM transactions t INNER JOIN categories c ON c.id = t.categoryId WHERE t.ledgerId = ? AND t.occurredAt BETWEEN ? AND ? ORDER BY t.occurredAt DESC, t.createdAt DESC, t.id ASC",
+      "args": [
+        "预算夹具甲",
+        "2026-11-01",
+        "2026-11-30"
+      ]
+    },
+    {
+      "sql": "SELECT t.id, t.categoryId, t.type, t.amountInFen, t.note, t.occurredAt, c.name AS categoryName, c.iconKey FROM transactions t INNER JOIN categories c ON c.id = t.categoryId WHERE t.ledgerId = ? AND t.occurredAt BETWEEN ? AND ? ORDER BY t.occurredAt DESC, t.createdAt DESC, t.id ASC",
+      "args": [
+        "预算夹具甲",
+        "2026-01-01",
+        "2026-12-31"
+      ]
+    },
+    {
+      "sql": "SELECT t.id, t.categoryId, t.type, t.amountInFen, t.note, t.occurredAt, c.name AS categoryName, c.iconKey FROM transactions t INNER JOIN categories c ON c.id = t.categoryId WHERE t.ledgerId = ? AND t.occurredAt BETWEEN ? AND ? ORDER BY t.occurredAt DESC, t.createdAt DESC, t.id ASC",
+      "args": [
+        "预算夹具甲",
+        "2026-01-01",
+        "2026-12-31"
+      ]
+    }
+  ],
+  "queryPlan": [
+    "SEARCH transactions USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?)",
+    "USE TEMP B-TREE FOR GROUP BY"
+  ],
+  "crossYearEditAndDeleteVerified": true,
+  "unsetAndOverspentVerified": true,
+  "isolatedFixtureRemoved": true,
+  "uiSamples": [
+    {
+      "period": "2026-11",
+      "shellMs": 687.4688,
+      "amountsMs": 710.1504,
+      "categoryMs": 747.4282,
+      "readyMs": 747.4282,
+      "round": 1,
+      "action": "openMonth"
+    },
+    {
+      "period": "2026-annual",
+      "shellMs": 231.0195,
+      "amountsMs": 260.7743,
+      "categoryMs": 322.3607,
+      "readyMs": 322.3607,
+      "round": 1,
+      "action": "switchToYear"
+    },
+    {
+      "period": "2025-annual",
+      "shellMs": 436.4445,
+      "amountsMs": 442.8875,
+      "categoryMs": 461.3704,
+      "readyMs": 461.3704,
+      "round": 1,
+      "action": "previousYear"
+    },
+    {
+      "period": "2026-annual",
+      "shellMs": 665.5246,
+      "amountsMs": 672.5399,
+      "categoryMs": 677.9171,
+      "readyMs": 677.9171,
+      "round": 1,
+      "action": "returnToYear"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 249.8448,
+      "amountsMs": 358.4741,
+      "categoryMs": 400.4524,
+      "readyMs": 400.4524,
+      "round": 1,
+      "action": "returnToMonthMode"
+    },
+    {
+      "period": "2026-10",
+      "shellMs": 1240.2929,
+      "amountsMs": 1270.5022,
+      "categoryMs": 1282.7229,
+      "readyMs": 1282.7229,
+      "round": 1,
+      "action": "previousMonth"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 1097.7025,
+      "amountsMs": 1114.031,
+      "categoryMs": 1120.999,
+      "readyMs": 1120.999,
+      "round": 1,
+      "action": "returnToMonth"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 619.8375,
+      "amountsMs": 628.9201,
+      "categoryMs": 639.1485,
+      "readyMs": 639.1485,
+      "round": 2,
+      "action": "openMonth"
+    },
+    {
+      "period": "2026-annual",
+      "shellMs": 192.5377,
+      "amountsMs": 210.3417,
+      "categoryMs": 221.6006,
+      "readyMs": 221.6006,
+      "round": 2,
+      "action": "switchToYear"
+    },
+    {
+      "period": "2025-annual",
+      "shellMs": 511.2362,
+      "amountsMs": 552.1494,
+      "categoryMs": 559.8484,
+      "readyMs": 559.8484,
+      "round": 2,
+      "action": "previousYear"
+    },
+    {
+      "period": "2026-annual",
+      "shellMs": 614.5693,
+      "amountsMs": 623.246,
+      "categoryMs": 649.7919,
+      "readyMs": 649.7919,
+      "round": 2,
+      "action": "returnToYear"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 114.6241,
+      "amountsMs": 144.6078,
+      "categoryMs": 156.4731,
+      "readyMs": 156.4731,
+      "round": 2,
+      "action": "returnToMonthMode"
+    },
+    {
+      "period": "2026-10",
+      "shellMs": 963.2936,
+      "amountsMs": 975.1894,
+      "categoryMs": 981.4916,
+      "readyMs": 981.4916,
+      "round": 2,
+      "action": "previousMonth"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 538.8494,
+      "amountsMs": 543.4103,
+      "categoryMs": 550.3249,
+      "readyMs": 550.3249,
+      "round": 2,
+      "action": "returnToMonth"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 676.603,
+      "amountsMs": 692.1247,
+      "categoryMs": 702.5135,
+      "readyMs": 702.5135,
+      "round": 3,
+      "action": "openMonth"
+    },
+    {
+      "period": "2026-annual",
+      "shellMs": 262.6766,
+      "amountsMs": 271.3055,
+      "categoryMs": 276.5446,
+      "readyMs": 276.5446,
+      "round": 3,
+      "action": "switchToYear"
+    },
+    {
+      "period": "2025-annual",
+      "shellMs": 429.5254,
+      "amountsMs": 438.3445,
+      "categoryMs": 444.8659,
+      "readyMs": 444.8659,
+      "round": 3,
+      "action": "previousYear"
+    },
+    {
+      "period": "2026-annual",
+      "shellMs": 520.2106,
+      "amountsMs": 534.8335,
+      "categoryMs": 545.9676,
+      "readyMs": 545.9676,
+      "round": 3,
+      "action": "returnToYear"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 132.4654,
+      "amountsMs": 247.2078,
+      "categoryMs": 255.5984,
+      "readyMs": 255.5984,
+      "round": 3,
+      "action": "returnToMonthMode"
+    },
+    {
+      "period": "2026-10",
+      "shellMs": 477.6643,
+      "amountsMs": 485.8441,
+      "categoryMs": 492.1372,
+      "readyMs": 492.1372,
+      "round": 3,
+      "action": "previousMonth"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 621.86,
+      "amountsMs": 638.1962,
+      "categoryMs": 649.0829,
+      "readyMs": 649.0829,
+      "round": 3,
+      "action": "returnToMonth"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 693.5001,
+      "amountsMs": 703.6374,
+      "categoryMs": 715.49,
+      "readyMs": 715.49,
+      "round": 4,
+      "action": "openMonth"
+    },
+    {
+      "period": "2026-annual",
+      "shellMs": 147.518,
+      "amountsMs": 197.2217,
+      "categoryMs": 246.6278,
+      "readyMs": 246.6278,
+      "round": 4,
+      "action": "switchToYear"
+    },
+    {
+      "period": "2025-annual",
+      "shellMs": 367.4699,
+      "amountsMs": 376.925,
+      "categoryMs": 386.8613,
+      "readyMs": 386.8613,
+      "round": 4,
+      "action": "previousYear"
+    },
+    {
+      "period": "2026-annual",
+      "shellMs": 612.8543,
+      "amountsMs": 617.6694,
+      "categoryMs": 625.9255,
+      "readyMs": 625.9255,
+      "round": 4,
+      "action": "returnToYear"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 117.7689,
+      "amountsMs": 137.939,
+      "categoryMs": 207.0533,
+      "readyMs": 207.0533,
+      "round": 4,
+      "action": "returnToMonthMode"
+    },
+    {
+      "period": "2026-10",
+      "shellMs": 677.4912,
+      "amountsMs": 683.6508,
+      "categoryMs": 778.3382,
+      "readyMs": 778.3382,
+      "round": 4,
+      "action": "previousMonth"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 1349.4958,
+      "amountsMs": 1388.5449,
+      "categoryMs": 1400.0471,
+      "readyMs": 1400.0471,
+      "round": 4,
+      "action": "returnToMonth"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 1677.3524,
+      "amountsMs": 1716.9571,
+      "categoryMs": 1725.8766,
+      "readyMs": 1725.8766,
+      "round": 5,
+      "action": "openMonth"
+    },
+    {
+      "period": "2026-annual",
+      "shellMs": 389.3554,
+      "amountsMs": 403.8307,
+      "categoryMs": 425.1588,
+      "readyMs": 425.1588,
+      "round": 5,
+      "action": "switchToYear"
+    },
+    {
+      "period": "2025-annual",
+      "shellMs": 815.9599,
+      "amountsMs": 827.3479,
+      "categoryMs": 839.3551,
+      "readyMs": 839.3551,
+      "round": 5,
+      "action": "previousYear"
+    },
+    {
+      "period": "2026-annual",
+      "shellMs": 834.6358,
+      "amountsMs": 900.9482,
+      "categoryMs": 914.8012,
+      "readyMs": 914.8012,
+      "round": 5,
+      "action": "returnToYear"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 127.222,
+      "amountsMs": 136.4321,
+      "categoryMs": 157.9779,
+      "readyMs": 157.9779,
+      "round": 5,
+      "action": "returnToMonthMode"
+    },
+    {
+      "period": "2026-10",
+      "shellMs": 621.6399,
+      "amountsMs": 632.8877,
+      "categoryMs": 641.3662,
+      "readyMs": 641.3662,
+      "round": 5,
+      "action": "previousMonth"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 602.8089,
+      "amountsMs": 609.7999,
+      "categoryMs": 618.6454,
+      "readyMs": 618.6454,
+      "round": 5,
+      "action": "returnToMonth"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 866.5722,
+      "amountsMs": 890.0976,
+      "categoryMs": 899.2389,
+      "readyMs": 899.2389,
+      "round": 6,
+      "action": "openMonth"
+    },
+    {
+      "period": "2026-annual",
+      "shellMs": 136.2554,
+      "amountsMs": 141.8838,
+      "categoryMs": 180.6495,
+      "readyMs": 180.6495,
+      "round": 6,
+      "action": "switchToYear"
+    },
+    {
+      "period": "2025-annual",
+      "shellMs": 449.3603,
+      "amountsMs": 456.7922,
+      "categoryMs": 475.7319,
+      "readyMs": 475.7319,
+      "round": 6,
+      "action": "previousYear"
+    },
+    {
+      "period": "2026-annual",
+      "shellMs": 548.1579,
+      "amountsMs": 555.407,
+      "categoryMs": 561.273,
+      "readyMs": 561.273,
+      "round": 6,
+      "action": "returnToYear"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 90.662,
+      "amountsMs": 95.2695,
+      "categoryMs": 135.1115,
+      "readyMs": 135.1115,
+      "round": 6,
+      "action": "returnToMonthMode"
+    },
+    {
+      "period": "2026-10",
+      "shellMs": 583.816,
+      "amountsMs": 608.4154,
+      "categoryMs": 622.142,
+      "readyMs": 622.142,
+      "round": 6,
+      "action": "previousMonth"
+    },
+    {
+      "period": "2026-11",
+      "shellMs": 574.7312,
+      "amountsMs": 580.1182,
+      "categoryMs": 584.378,
+      "readyMs": 584.378,
+      "round": 6,
+      "action": "returnToMonth"
+    }
+  ],
+  "yenLedgerAndCategoryVerified": true,
+  "businessTablesPreserved": true,
+  "originalSelectionRestored": true
+}

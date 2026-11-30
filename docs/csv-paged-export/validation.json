@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-21",
+  "baseCommit": "<private-development-baseline-24>",
+  "toolchain": { "agp": "8.6.1", "gradle": "8.7", "kotlin": "2.0.21", "jdk": 17 },
+  "pageSize": 512,
+  "unitTests": { "debugPassed": 43, "releasePassed": 43, "failed": 0 },
+  "api37": { "avd": "CsvReadClean", "instrumentationPassed": 41, "processRecoveryPassed": 3 },
+  "api28": { "avd": "AndroidLedger_Index_API28", "instrumentationPassed": 2 },
+  "denseDay": { "rows": [10000, 50000], "timedSamples": 40, "byteChecksPassed": 40 },
+  "schema8Sha256": "daa9a151c476c08bd5a3b5bbbb4a881d609aa4167cc5a1029a646763daf0b05e",
+  "packages": {
+    "appSha256": "2c47cc7c4806daa42b2e87f7d3ee2d592793f9d84a8e11599bcb6fc216e0b708",
+    "regularTestSha256": "ad3b0c4120f745ec486842f90dd9b41937230358a66940143731b6c1448ab0a3",
+    "performanceTestSha256": "388bfabb103a97ebc10d7249183df36c671342aca1818a950f00a9657657728e",
+    "denseBenchmarkInAppDex": false,
+    "denseBenchmarkInRegularTestDex": false
+  },
+  "evidence": {
+    "api37Tests": "api37-tests.txt",
+    "api28Tests": "api28-tests.txt",
+    "api37DenseDay": "api37-dense.json",
+    "api28DenseDay": "api28-dense.json",
+    "processRecovery": "process-recovery.json"
+  }
+}

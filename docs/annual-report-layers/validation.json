@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-21",
+  "baseCommit": "<private-development-baseline-13>",
+  "device": { "avd": "CsvReadClean", "serial": "emulator-5564", "api": 37 },
+  "toolchain": { "agp": "8.6.1", "gradle": "8.7", "kotlin": "2.0.21", "jdk": 17 },
+  "fixtureSizes": [10000, 50000],
+  "pairedRoundsPerBuild": 6,
+  "baseline": {
+    "backendSamples": 24,
+    "uiSamples": 24,
+    "appSha256": "2c47cc7c4806daa42b2e87f7d3ee2d592793f9d84a8e11599bcb6fc216e0b708",
+    "testSha256": "b0cc99ed2ba7704720f3a8c4a189e602abcbcbdd769264bdffb464b8eefc6e57"
+  },
+  "candidate": {
+    "backendSamples": 24,
+    "layerSamples": 12,
+    "uiSamples": 24,
+    "appSha256": "7c3412407dfc42c1a6e00228466be3a6b504d87025422bdad9a509805cbf3ddc",
+    "testSha256": "0e6e1219e35b76c45b253665f5022a7f5cfc59e1b588ea1b37f52ede44915e0d",
+    "regularTestSha256": "446d36374c6de2b5362847f7120ab9e1561fc25e428848a71711108c73421517",
+    "measurementFixtureInAppDex": false,
+    "measurementFixtureInRegularTestDex": false
+  },
+  "originalDataAndSelectionRestoredInBothRuns": true,
+  "unitTests": { "debugPassed": 43, "releasePassed": 43 },
+  "instrumentation": { "initialPassed": 36, "initialFailedLocator": 1, "layerRerunPassed": 3 },
+  "realProcessRecoveryPassed": ["save", "cancel"],
+  "schema8Sha256": "daa9a151c476c08bd5a3b5bbbb4a881d609aa4167cc5a1029a646763daf0b05e",
+  "evidence": {
+    "baseline": "baseline.json",
+    "candidate": "candidate.json",
+    "regression": "regression.txt",
+    "layerRerun": "rerun.txt",
+    "processRecovery": "process-recovery.json"
+  }
+}

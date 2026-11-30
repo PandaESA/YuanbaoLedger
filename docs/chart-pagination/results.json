@@ -1,0 +1,657 @@
+{
+  "backendSamples": [
+    {
+      "period": "YEAR",
+      "method": "sql-paged",
+      "chartMs": 14.8921,
+      "categoryMs": 10.8489,
+      "tailMs": 9.3519,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 1
+    },
+    {
+      "period": "YEAR",
+      "method": "full",
+      "chartMs": 214.1622,
+      "categoryMs": 36.7565,
+      "tailMs": 0.0397,
+      "chartDetailRows": 10000,
+      "categoryDetailRows": 6857,
+      "round": 1
+    },
+    {
+      "period": "WEEK",
+      "method": "sql-paged",
+      "chartMs": 9.5109,
+      "categoryMs": 7.5956,
+      "tailMs": 5.004,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 1
+    },
+    {
+      "period": "WEEK",
+      "method": "full",
+      "chartMs": 115.3822,
+      "categoryMs": 8.5874,
+      "tailMs": 0.0175,
+      "chartDetailRows": 6400,
+      "categoryDetailRows": 4388,
+      "round": 1
+    },
+    {
+      "period": "MONTH",
+      "method": "sql-paged",
+      "chartMs": 8.9821,
+      "categoryMs": 8.5859,
+      "tailMs": 6.0578,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 1
+    },
+    {
+      "period": "MONTH",
+      "method": "full",
+      "chartMs": 145.4782,
+      "categoryMs": 12.7901,
+      "tailMs": 0.0193,
+      "chartDetailRows": 7600,
+      "categoryDetailRows": 5212,
+      "round": 1
+    },
+    {
+      "period": "MONTH",
+      "method": "full",
+      "chartMs": 126.6066,
+      "categoryMs": 11.0574,
+      "tailMs": 0.0207,
+      "chartDetailRows": 7600,
+      "categoryDetailRows": 5212,
+      "round": 2
+    },
+    {
+      "period": "MONTH",
+      "method": "sql-paged",
+      "chartMs": 9.3991,
+      "categoryMs": 7.9738,
+      "tailMs": 5.6298,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 2
+    },
+    {
+      "period": "WEEK",
+      "method": "full",
+      "chartMs": 97.0448,
+      "categoryMs": 6.6971,
+      "tailMs": 0.0172,
+      "chartDetailRows": 6400,
+      "categoryDetailRows": 4388,
+      "round": 2
+    },
+    {
+      "period": "WEEK",
+      "method": "sql-paged",
+      "chartMs": 8.4096,
+      "categoryMs": 7.5585,
+      "tailMs": 6.8984,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 2
+    },
+    {
+      "period": "YEAR",
+      "method": "full",
+      "chartMs": 161.6563,
+      "categoryMs": 28.7824,
+      "tailMs": 0.3576,
+      "chartDetailRows": 10000,
+      "categoryDetailRows": 6857,
+      "round": 2
+    },
+    {
+      "period": "YEAR",
+      "method": "sql-paged",
+      "chartMs": 19.2451,
+      "categoryMs": 14.4119,
+      "tailMs": 16.5487,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 2
+    },
+    {
+      "period": "YEAR",
+      "method": "sql-paged",
+      "chartMs": 23.6842,
+      "categoryMs": 22.6896,
+      "tailMs": 24.3539,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 3
+    },
+    {
+      "period": "YEAR",
+      "method": "full",
+      "chartMs": 255.2949,
+      "categoryMs": 29.4295,
+      "tailMs": 0.0577,
+      "chartDetailRows": 10000,
+      "categoryDetailRows": 6857,
+      "round": 3
+    },
+    {
+      "period": "WEEK",
+      "method": "sql-paged",
+      "chartMs": 18.8609,
+      "categoryMs": 7.5621,
+      "tailMs": 4.902,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 3
+    },
+    {
+      "period": "WEEK",
+      "method": "full",
+      "chartMs": 80.481,
+      "categoryMs": 4.1533,
+      "tailMs": 0.036,
+      "chartDetailRows": 6400,
+      "categoryDetailRows": 4388,
+      "round": 3
+    },
+    {
+      "period": "MONTH",
+      "method": "sql-paged",
+      "chartMs": 9.7224,
+      "categoryMs": 7.2859,
+      "tailMs": 8.0027,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 3
+    },
+    {
+      "period": "MONTH",
+      "method": "full",
+      "chartMs": 124.3533,
+      "categoryMs": 9.5132,
+      "tailMs": 0.0186,
+      "chartDetailRows": 7600,
+      "categoryDetailRows": 5212,
+      "round": 3
+    },
+    {
+      "period": "MONTH",
+      "method": "full",
+      "chartMs": 110.3431,
+      "categoryMs": 6.5903,
+      "tailMs": 0.0172,
+      "chartDetailRows": 7600,
+      "categoryDetailRows": 5212,
+      "round": 4
+    },
+    {
+      "period": "MONTH",
+      "method": "sql-paged",
+      "chartMs": 10.7297,
+      "categoryMs": 8.7758,
+      "tailMs": 10.6911,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 4
+    },
+    {
+      "period": "WEEK",
+      "method": "full",
+      "chartMs": 110.1158,
+      "categoryMs": 3.1115,
+      "tailMs": 0.1358,
+      "chartDetailRows": 6400,
+      "categoryDetailRows": 4388,
+      "round": 4
+    },
+    {
+      "period": "WEEK",
+      "method": "sql-paged",
+      "chartMs": 8.5336,
+      "categoryMs": 6.3248,
+      "tailMs": 5.5673,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 4
+    },
+    {
+      "period": "YEAR",
+      "method": "full",
+      "chartMs": 165.9923,
+      "categoryMs": 15.2658,
+      "tailMs": 0.0234,
+      "chartDetailRows": 10000,
+      "categoryDetailRows": 6857,
+      "round": 4
+    },
+    {
+      "period": "YEAR",
+      "method": "sql-paged",
+      "chartMs": 16.1271,
+      "categoryMs": 12.8817,
+      "tailMs": 13.8942,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 4
+    },
+    {
+      "period": "YEAR",
+      "method": "sql-paged",
+      "chartMs": 14.4822,
+      "categoryMs": 12.9155,
+      "tailMs": 13.8994,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 5
+    },
+    {
+      "period": "YEAR",
+      "method": "full",
+      "chartMs": 156.6174,
+      "categoryMs": 18.9026,
+      "tailMs": 0.025,
+      "chartDetailRows": 10000,
+      "categoryDetailRows": 6857,
+      "round": 5
+    },
+    {
+      "period": "WEEK",
+      "method": "sql-paged",
+      "chartMs": 7.9624,
+      "categoryMs": 6.0627,
+      "tailMs": 4.6012,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 5
+    },
+    {
+      "period": "WEEK",
+      "method": "full",
+      "chartMs": 97.4275,
+      "categoryMs": 1.6774,
+      "tailMs": 0.0163,
+      "chartDetailRows": 6400,
+      "categoryDetailRows": 4388,
+      "round": 5
+    },
+    {
+      "period": "MONTH",
+      "method": "sql-paged",
+      "chartMs": 9.4955,
+      "categoryMs": 6.7437,
+      "tailMs": 4.8645,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 5
+    },
+    {
+      "period": "MONTH",
+      "method": "full",
+      "chartMs": 115.5026,
+      "categoryMs": 6.1818,
+      "tailMs": 0.0181,
+      "chartDetailRows": 7600,
+      "categoryDetailRows": 5212,
+      "round": 5
+    },
+    {
+      "period": "MONTH",
+      "method": "full",
+      "chartMs": 116.7756,
+      "categoryMs": 6.957,
+      "tailMs": 0.0187,
+      "chartDetailRows": 7600,
+      "categoryDetailRows": 5212,
+      "round": 6
+    },
+    {
+      "period": "MONTH",
+      "method": "sql-paged",
+      "chartMs": 9.2279,
+      "categoryMs": 6.6549,
+      "tailMs": 4.7776,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 6
+    },
+    {
+      "period": "WEEK",
+      "method": "full",
+      "chartMs": 93.5438,
+      "categoryMs": 1.8586,
+      "tailMs": 0.0163,
+      "chartDetailRows": 6400,
+      "categoryDetailRows": 4388,
+      "round": 6
+    },
+    {
+      "period": "WEEK",
+      "method": "sql-paged",
+      "chartMs": 7.3336,
+      "categoryMs": 6.036,
+      "tailMs": 3.721,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 6
+    },
+    {
+      "period": "YEAR",
+      "method": "full",
+      "chartMs": 148.1837,
+      "categoryMs": 19.5074,
+      "tailMs": 0.0262,
+      "chartDetailRows": 10000,
+      "categoryDetailRows": 6857,
+      "round": 6
+    },
+    {
+      "period": "YEAR",
+      "method": "sql-paged",
+      "chartMs": 15.4933,
+      "categoryMs": 9.68,
+      "tailMs": 9.9554,
+      "chartDetailRows": 0,
+      "categoryDetailRows": 256,
+      "round": 6
+    }
+  ],
+  "checks": [
+    {
+      "period": "MONTH",
+      "currency": "CNY",
+      "type": "EXPENSE",
+      "rows": 7600,
+      "categoryRows": 5212,
+      "rankingGroups": 2,
+      "zeroBuckets": 23,
+      "fractionalStoredAmounts": 7515
+    },
+    {
+      "period": "MONTH",
+      "currency": "CNY",
+      "type": "INCOME",
+      "rows": 7600,
+      "categoryRows": 1520,
+      "rankingGroups": 1,
+      "zeroBuckets": 23,
+      "fractionalStoredAmounts": 7515
+    },
+    {
+      "period": "WEEK",
+      "currency": "CNY",
+      "type": "EXPENSE",
+      "rows": 6400,
+      "categoryRows": 4388,
+      "rankingGroups": 2,
+      "zeroBuckets": 6,
+      "fractionalStoredAmounts": 6329
+    },
+    {
+      "period": "WEEK",
+      "currency": "CNY",
+      "type": "INCOME",
+      "rows": 6400,
+      "categoryRows": 1280,
+      "rankingGroups": 1,
+      "zeroBuckets": 6,
+      "fractionalStoredAmounts": 6329
+    },
+    {
+      "period": "YEAR",
+      "currency": "CNY",
+      "type": "EXPENSE",
+      "rows": 10000,
+      "categoryRows": 6857,
+      "rankingGroups": 2,
+      "zeroBuckets": 5,
+      "fractionalStoredAmounts": 9888
+    },
+    {
+      "period": "YEAR",
+      "currency": "CNY",
+      "type": "INCOME",
+      "rows": 10000,
+      "categoryRows": 2000,
+      "rankingGroups": 1,
+      "zeroBuckets": 5,
+      "fractionalStoredAmounts": 9888
+    },
+    {
+      "period": "MONTH",
+      "currency": "JPY",
+      "type": "EXPENSE",
+      "rows": 7600,
+      "categoryRows": 5212,
+      "rankingGroups": 2,
+      "zeroBuckets": 23,
+      "fractionalStoredAmounts": 262
+    },
+    {
+      "period": "MONTH",
+      "currency": "JPY",
+      "type": "INCOME",
+      "rows": 7600,
+      "categoryRows": 1520,
+      "rankingGroups": 1,
+      "zeroBuckets": 23,
+      "fractionalStoredAmounts": 262
+    },
+    {
+      "period": "WEEK",
+      "currency": "JPY",
+      "type": "EXPENSE",
+      "rows": 6400,
+      "categoryRows": 4388,
+      "rankingGroups": 2,
+      "zeroBuckets": 6,
+      "fractionalStoredAmounts": 220
+    },
+    {
+      "period": "WEEK",
+      "currency": "JPY",
+      "type": "INCOME",
+      "rows": 6400,
+      "categoryRows": 1280,
+      "rankingGroups": 1,
+      "zeroBuckets": 6,
+      "fractionalStoredAmounts": 220
+    },
+    {
+      "period": "YEAR",
+      "currency": "JPY",
+      "type": "EXPENSE",
+      "rows": 10000,
+      "categoryRows": 6857,
+      "rankingGroups": 2,
+      "zeroBuckets": 5,
+      "fractionalStoredAmounts": 344
+    },
+    {
+      "period": "YEAR",
+      "currency": "JPY",
+      "type": "INCOME",
+      "rows": 10000,
+      "categoryRows": 2000,
+      "rankingGroups": 1,
+      "zeroBuckets": 5,
+      "fractionalStoredAmounts": 344
+    }
+  ],
+  "crossMonthEditAndDeleteVerified": true,
+  "otherLedgerUnchanged": true,
+  "isolatedFixtureRemoved": true,
+  "uiSamples": [
+    {
+      "categoryHeaderMs": 485.3582,
+      "firstRowMs": 190.6298,
+      "tailMs": 415.9937,
+      "categoryRows": 5212,
+      "round": 1,
+      "period": "MONTH",
+      "chartMs": 601.1402
+    },
+    {
+      "categoryHeaderMs": 647.019,
+      "firstRowMs": 140.5113,
+      "tailMs": 323.9661,
+      "categoryRows": 6857,
+      "round": 1,
+      "period": "YEAR",
+      "chartMs": 284.2772
+    },
+    {
+      "categoryHeaderMs": 554.1915,
+      "firstRowMs": 77.9621,
+      "tailMs": 418.7659,
+      "categoryRows": 4388,
+      "round": 1,
+      "period": "WEEK",
+      "chartMs": 226.271
+    },
+    {
+      "categoryHeaderMs": 488.5531,
+      "firstRowMs": 122.5369,
+      "tailMs": 264.9667,
+      "categoryRows": 5212,
+      "round": 2,
+      "period": "MONTH",
+      "chartMs": 1046.76
+    },
+    {
+      "categoryHeaderMs": 390.7721,
+      "firstRowMs": 47.4516,
+      "tailMs": 259.321,
+      "categoryRows": 4388,
+      "round": 2,
+      "period": "WEEK",
+      "chartMs": 191.8233
+    },
+    {
+      "categoryHeaderMs": 508.599,
+      "firstRowMs": 50.1154,
+      "tailMs": 291.9459,
+      "categoryRows": 6857,
+      "round": 2,
+      "period": "YEAR",
+      "chartMs": 285.3052
+    },
+    {
+      "categoryHeaderMs": 533.5823,
+      "firstRowMs": 67.6463,
+      "tailMs": 263.9504,
+      "categoryRows": 5212,
+      "round": 3,
+      "period": "MONTH",
+      "chartMs": 537.9566
+    },
+    {
+      "categoryHeaderMs": 535.8429,
+      "firstRowMs": 149.2519,
+      "tailMs": 250.6108,
+      "categoryRows": 6857,
+      "round": 3,
+      "period": "YEAR",
+      "chartMs": 258.6566
+    },
+    {
+      "categoryHeaderMs": 436.1652,
+      "firstRowMs": 85.101,
+      "tailMs": 311.1919,
+      "categoryRows": 4388,
+      "round": 3,
+      "period": "WEEK",
+      "chartMs": 191.9118
+    },
+    {
+      "categoryHeaderMs": 528.9141,
+      "firstRowMs": 51.8901,
+      "tailMs": 261.5131,
+      "categoryRows": 5212,
+      "round": 4,
+      "period": "MONTH",
+      "chartMs": 433.8731
+    },
+    {
+      "categoryHeaderMs": 455.5708,
+      "firstRowMs": 93.924,
+      "tailMs": 592.6153,
+      "categoryRows": 4388,
+      "round": 4,
+      "period": "WEEK",
+      "chartMs": 201.8839
+    },
+    {
+      "categoryHeaderMs": 438.8576,
+      "firstRowMs": 40.6985,
+      "tailMs": 259.1797,
+      "categoryRows": 6857,
+      "round": 4,
+      "period": "YEAR",
+      "chartMs": 243.5484
+    },
+    {
+      "categoryHeaderMs": 508.4088,
+      "firstRowMs": 44.0263,
+      "tailMs": 199.8678,
+      "categoryRows": 5212,
+      "round": 5,
+      "period": "MONTH",
+      "chartMs": 461.5664
+    },
+    {
+      "categoryHeaderMs": 389.383,
+      "firstRowMs": 52.4903,
+      "tailMs": 353.1831,
+      "categoryRows": 6857,
+      "round": 5,
+      "period": "YEAR",
+      "chartMs": 218.0918
+    },
+    {
+      "categoryHeaderMs": 484.637,
+      "firstRowMs": 48.2066,
+      "tailMs": 260.5552,
+      "categoryRows": 4388,
+      "round": 5,
+      "period": "WEEK",
+      "chartMs": 174.7289
+    },
+    {
+      "categoryHeaderMs": 392.5827,
+      "firstRowMs": 121.4145,
+      "tailMs": 179.3116,
+      "categoryRows": 5212,
+      "round": 6,
+      "period": "MONTH",
+      "chartMs": 416.089
+    },
+    {
+      "categoryHeaderMs": 468.4022,
+      "firstRowMs": 48.7172,
+      "tailMs": 254.7024,
+      "categoryRows": 4388,
+      "round": 6,
+      "period": "WEEK",
+      "chartMs": 185.8195
+    },
+    {
+      "categoryHeaderMs": 519.4387,
+      "firstRowMs": 33.8452,
+      "tailMs": 280.8335,
+      "categoryRows": 6857,
+      "round": 6,
+      "period": "YEAR",
+      "chartMs": 238.9856
+    }
+  ],
+  "ledgerAndIncomeSwitchVerified": true,
+  "categoryPeriodSwitchVerified": true,
+  "businessTablesPreserved": true,
+  "originalSelectionRestored": true
+}

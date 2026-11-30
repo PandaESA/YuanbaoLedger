@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-22",
+  "productionBaseline": "<private-development-baseline-05>",
+  "device": {
+    "avd": "CsvReadClean",
+    "serial": "emulator-5564",
+    "api": 37,
+    "buildId": "CE2A.260420.019",
+    "screen": "1080x2400",
+    "densityDpi": 420,
+    "fontScale": 1.0,
+    "virtualCpuCount": 4,
+    "ramGiB": 2,
+    "gpu": "swiftshader_indirect"
+  },
+  "toolchain": { "jdk": 17, "gradle": "8.7", "agp": "8.6.1", "kotlin": "2.0.21" },
+  "build": {
+    "command": "gradlew.bat test assembleDebug assembleDebugAndroidTest --offline --max-workers=1 --console=plain",
+    "debugUnitTestsPassed": 43,
+    "releaseUnitTestsPassed": 43,
+    "unitTestFailuresErrorsSkipped": 0,
+    "roomSchemaVersion": 8,
+    "roomSchemaSha256": "daa9a151c476c08bd5a3b5bbbb4a881d609aa4167cc5a1029a646763daf0b05e",
+    "appSha256WithAndWithoutOptIn": "398799abe8e260382f7f2c0d7a844d76c57dee089dfbf0526c1eb87655f1b903",
+    "defaultTestApkSha256": "99da086af92ed6e0e11d6350a6f3e458ea568435be758439b2dbc3b17f0e3254",
+    "optInTestApkSha256": "4f0c542c3fd3d9f3e8ae5c53b35f883be1d18dbeb603292a896ac2a3444e46fe",
+    "sessionCaseInAppDex": false,
+    "sessionCaseInDefaultTestDex": false
+  },
+  "measurement": {
+    "test": "LargeLedgerPerformanceTest#measureRepeatedLedgerSession",
+    "smokeRoundsPassed": 2,
+    "formalRoundsPassed": 30,
+    "sameAppProcess": true,
+    "phaseSamples": 180,
+    "heapReadingsDuringPhases": 9055,
+    "pssReadingsDuringPhases": 512,
+    "pauseBetweenRoundsMs": 10000,
+    "workSpanIncludingPausesMs": 518039,
+    "idleAtHomeMs": 60000,
+    "pngCancelledPickerCount": 30,
+    "csvCancelledPickerCount": 30,
+    "allExportSnapshotsOfEachTypeByteIdentical": true,
+    "csvRowsVerified": 10000,
+    "originalBusinessTablesAndSelectionPreserved": true,
+    "originalExportCacheRestoredByApp": true,
+    "results": "results.jsonl"
+  },
+  "regression": {
+    "api37Passed": 9,
+    "tests": [
+      "BillReportLayersTest#homeRefreshesDayTotalsAndSecondPageAfterCrossMonthEditAndDelete",
+      "BillReportLayersTest#chartCategoryWindowRefreshesAfterCrossPeriodEditAndDelete",
+      "BillReportLayersTest#pagingRefreshesSummaryAndWindowTogetherAfterMovingAndDeletingRows",
+      "BudgetOverviewDataTest",
+      "MonthlyReportLifecycleTest#pendingDocumentCancellationSurvivesActivityRecreation",
+      "CsvExportLifecycleTest#recreatedActivityCancelsSelectionAndAllowsRetry",
+      "CsvExportLifecycleTest#recreatedActivitySavesAllSelectedLedgerRowsToRealDocument",
+      "CsvPagedExportTest"
+    ]
+  }
+}

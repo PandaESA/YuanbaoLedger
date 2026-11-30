@@ -1,0 +1,48 @@
+{
+  "fixtureRows": 10000,
+  "fixtureRemoved": true,
+  "samples": [
+    {
+      "round": 1,
+      "readyMs": 524.4741,
+      "headMs": 92.261,
+      "tailMs": 82.104,
+      "returnToHeadMs": 84.5473
+    },
+    {
+      "round": 2,
+      "readyMs": 438.5357,
+      "headMs": 74.5375,
+      "tailMs": 71.199,
+      "returnToHeadMs": 72.1774
+    },
+    {
+      "round": 3,
+      "readyMs": 464.7269,
+      "headMs": 75.5514,
+      "tailMs": 73.6753,
+      "returnToHeadMs": 67.2388
+    },
+    {
+      "round": 4,
+      "readyMs": 474.017,
+      "headMs": 89.0498,
+      "tailMs": 65.6277,
+      "returnToHeadMs": 59.9138
+    },
+    {
+      "round": 5,
+      "readyMs": 432.7037,
+      "headMs": 63.5671,
+      "tailMs": 75.6,
+      "returnToHeadMs": 53.6737
+    },
+    {
+      "round": 6,
+      "readyMs": 406.0121,
+      "headMs": 64.8158,
+      "tailMs": 68.1811,
+      "returnToHeadMs": 55.5612
+    }
+  ]
+}

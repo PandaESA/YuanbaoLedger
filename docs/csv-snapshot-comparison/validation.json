@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-20",
+  "baseCommit": "<private-development-baseline-25>",
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "kotlin": "2.0.21",
+    "jdk": 17
+  },
+  "datasetRows": [10000, 50000],
+  "timedSamples": 72,
+  "concurrentScenarios": {
+    "api37": 5,
+    "api28": 5
+  },
+  "schema": 8,
+  "selectedMethod": "KEYSET",
+  "installedExportMethod": "FULL_LIST",
+  "unitTests": {
+    "debug": { "tests": 43, "failures": 0, "errors": 0, "skipped": 0 },
+    "release": { "tests": 43, "failures": 0, "errors": 0, "skipped": 0 }
+  },
+  "instrumentation": {
+    "api": 37,
+    "initialAvd": "LedgerFeature",
+    "tests": 95,
+    "passed": 94,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "csvTestsPassed": 14,
+    "failedTest": "com.yuanbao.ledger.ChartAssetUiTest#accountChoicesValidatePrecisionAndDisplayNegativeNetWorth",
+    "targetedRerun": { "avd": "CsvReadClean", "passed": 1, "failures": 0 }
+  },
+  "packages": {
+    "appSha256": "ea7e8db37fad551da721d8633e98641da883324240e0a1fd495f7500456fbe87",
+    "regularTestSha256": "03ab5cb3c8d5227bec8a54740ecf86eaad4f155acfd588a78124fd3e5bd1e2c28",
+    "performanceTestSha256": "66368c39123caa8a243f1b3064cfedeac66f974a3e75f7a7665e9b40d85290ec",
+    "performanceFixtureInApplicationDex": false,
+    "performanceFixtureInRegularTestDex": false
+  },
+  "schema8Sha256": "daa9a151c476c08bd5a3b5bbbb4a881d609aa4167cc5a1029a646763daf0b05e",
+  "coldStartReachedLedgerHome": true,
+  "evidence": {
+    "performance": "api37/csv-read-performance.json",
+    "api37Concurrency": "api37/csv-read-concurrency.json",
+    "api28Concurrency": "api28/csv-read-concurrency.json",
+    "instrumentation": "api37/regression-tests.xml",
+    "targetedRerun": "api37/asset-regression-clean.txt",
+    "coldStart": "api37/cold-start.txt"
+  }
+}

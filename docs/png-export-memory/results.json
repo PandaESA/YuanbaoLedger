@@ -1,0 +1,3794 @@
+{
+  "avd": "CsvReadClean",
+  "serial": "emulator-5564",
+  "runs": [
+    {
+      "mode": "browse",
+      "run": "export-1-browse",
+      "pid": 8488,
+      "api": 37,
+      "model": "sdk_gphone64_x86_64",
+      "buildType": "debug",
+      "heapIntervalMs": 20,
+      "pssIntervalMs": 50,
+      "dwellMs": 1200,
+      "idleDurationMs": 30000,
+      "samples": [
+        {
+          "round": 1,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 289261,
+              "managedBytes": 31080592,
+              "nativeBytes": 39220416,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1627.184586,
+            "after": {
+              "pssKiB": 281282,
+              "managedBytes": 11045008,
+              "nativeBytes": 45524960,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 38,
+            "pssSamplesDuring": 26,
+            "managedPeakBytes": 34830496,
+            "nativePeakBytes": 46879104,
+            "pssPeakKiB": 302357
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 281390,
+              "managedBytes": 11241616,
+              "nativeBytes": 45491936,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1201.788378,
+            "after": {
+              "pssKiB": 281554,
+              "managedBytes": 11307200,
+              "nativeBytes": 45491984,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 40,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 11307200,
+            "nativePeakBytes": 45501744,
+            "pssPeakKiB": 281574
+          },
+          "returnedHome": {
+            "pssKiB": 282510,
+            "managedBytes": 12487040,
+            "nativeBytes": 45817520,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 2,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 282514,
+              "managedBytes": 12487040,
+              "nativeBytes": 45817520,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1360.702922,
+            "after": {
+              "pssKiB": 298228,
+              "managedBytes": 9959904,
+              "nativeBytes": 45831984,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 29,
+            "pssSamplesDuring": 23,
+            "managedPeakBytes": 18075344,
+            "nativePeakBytes": 48521008,
+            "pssPeakKiB": 298228
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 280846,
+              "managedBytes": 10254816,
+              "nativeBytes": 44997600,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1201.674267,
+            "after": {
+              "pssKiB": 281098,
+              "managedBytes": 10287632,
+              "nativeBytes": 44997200,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 40,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 10287632,
+            "nativePeakBytes": 45007312,
+            "pssPeakKiB": 281118
+          },
+          "returnedHome": {
+            "pssKiB": 281886,
+            "managedBytes": 11565776,
+            "nativeBytes": 45304032,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 3,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 281898,
+              "managedBytes": 11565776,
+              "nativeBytes": 45304032,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1419.548384,
+            "after": {
+              "pssKiB": 288572,
+              "managedBytes": 17063968,
+              "nativeBytes": 48193280,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 28,
+            "pssSamplesDuring": 23,
+            "managedPeakBytes": 17063968,
+            "nativePeakBytes": 48193280,
+            "pssPeakKiB": 288572
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 288594,
+              "managedBytes": 17096736,
+              "nativeBytes": 48145920,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1200.998469,
+            "after": {
+              "pssKiB": 288878,
+              "managedBytes": 17358928,
+              "nativeBytes": 48103312,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 37,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 17358928,
+            "nativePeakBytes": 48153680,
+            "pssPeakKiB": 288898
+          },
+          "returnedHome": {
+            "pssKiB": 281294,
+            "managedBytes": 10868976,
+            "nativeBytes": 45056640,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 4,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 281298,
+              "managedBytes": 10868976,
+              "nativeBytes": 45056640,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1345.659191,
+            "after": {
+              "pssKiB": 287842,
+              "managedBytes": 16305728,
+              "nativeBytes": 48539120,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 28,
+            "pssSamplesDuring": 22,
+            "managedPeakBytes": 16305728,
+            "nativePeakBytes": 48539120,
+            "pssPeakKiB": 287842
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 287846,
+              "managedBytes": 16535104,
+              "nativeBytes": 47865152,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1200.799167,
+            "after": {
+              "pssKiB": 288098,
+              "managedBytes": 16567920,
+              "nativeBytes": 47853872,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 40,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 16567920,
+            "nativePeakBytes": 47874128,
+            "pssPeakKiB": 288114
+          },
+          "returnedHome": {
+            "pssKiB": 289370,
+            "managedBytes": 17616688,
+            "nativeBytes": 48159696,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        }
+      ],
+      "idle": [
+        {
+          "pssKiB": 289366,
+          "managedBytes": 17616688,
+          "nativeBytes": 48158944,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 5000
+        },
+        {
+          "pssKiB": 289270,
+          "managedBytes": 17616688,
+          "nativeBytes": 48135664,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 10000
+        },
+        {
+          "pssKiB": 289270,
+          "managedBytes": 17616688,
+          "nativeBytes": 48135664,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 15000
+        },
+        {
+          "pssKiB": 289274,
+          "managedBytes": 17616688,
+          "nativeBytes": 48135664,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 20000
+        },
+        {
+          "pssKiB": 289375,
+          "managedBytes": 17616688,
+          "nativeBytes": 48134416,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 25000
+        },
+        {
+          "pssKiB": 289379,
+          "managedBytes": 17616688,
+          "nativeBytes": 48134416,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 30000
+        }
+      ],
+      "initialCache": {
+        "files": 0,
+        "bytes": 0
+      },
+      "fixture": {
+        "label": "dense-10000",
+        "rows": 10000,
+        "months": 1,
+        "incomeFen": 125627928,
+        "expenseFen": 376687072,
+        "categories": 10,
+        "noteShape": "unique token, comma, quotes, newline and 64 repeated Chinese characters"
+      },
+      "beforeRounds": {
+        "pssKiB": 289247,
+        "managedBytes": 31080592,
+        "nativeBytes": 39220400,
+        "maxHeapBytes": 201326592
+      },
+      "verified": true,
+      "cleanup": {
+        "originalDataPreserved": true,
+        "originalSelectionRestored": true,
+        "cacheRestored": true,
+        "exportCache": {
+          "files": 0,
+          "bytes": 0
+        }
+      },
+      "durationMs": 43657
+    },
+    {
+      "mode": "csv",
+      "run": "export-1-csv",
+      "pid": 8641,
+      "api": 37,
+      "model": "sdk_gphone64_x86_64",
+      "buildType": "debug",
+      "heapIntervalMs": 20,
+      "pssIntervalMs": 50,
+      "dwellMs": 1200,
+      "idleDurationMs": 30000,
+      "samples": [
+        {
+          "round": 1,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 289783,
+              "managedBytes": 31006864,
+              "nativeBytes": 39245472,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1618.955664,
+            "after": {
+              "pssKiB": 281834,
+              "managedBytes": 11176112,
+              "nativeBytes": 46515984,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 35,
+            "pssSamplesDuring": 27,
+            "managedPeakBytes": 34719904,
+            "nativePeakBytes": 47330368,
+            "pssPeakKiB": 302541
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 281850,
+              "managedBytes": 11438256,
+              "nativeBytes": 46061904,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 279817,
+              "managedBytes": 11036880,
+              "nativeBytes": 42458016,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 2828099,
+            "readyMs": 252.10518,
+            "afterCancel": {
+              "pssKiB": 279857,
+              "managedBytes": 11069648,
+              "nativeBytes": 42456448,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1202.075345,
+            "after": {
+              "pssKiB": 279833,
+              "managedBytes": 11102416,
+              "nativeBytes": 42448096,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 39,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 18340240,
+            "nativePeakBytes": 47851232,
+            "pssPeakKiB": 291305
+          },
+          "returnedHome": {
+            "pssKiB": 281021,
+            "managedBytes": 12446096,
+            "nativeBytes": 42773520,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 2,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 281033,
+              "managedBytes": 12446096,
+              "nativeBytes": 42773520,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1364.431495,
+            "after": {
+              "pssKiB": 281525,
+              "managedBytes": 10902048,
+              "nativeBytes": 44828128,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 32,
+            "pssSamplesDuring": 22,
+            "managedPeakBytes": 17059568,
+            "nativePeakBytes": 47617520,
+            "pssPeakKiB": 290533
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 281549,
+              "managedBytes": 11196960,
+              "nativeBytes": 44785536,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 286181,
+              "managedBytes": 16652352,
+              "nativeBytes": 42660512,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 2828099,
+            "readyMs": 169.674548,
+            "afterCancel": {
+              "pssKiB": 286217,
+              "managedBytes": 16685120,
+              "nativeBytes": 42660992,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1201.677892,
+            "after": {
+              "pssKiB": 286189,
+              "managedBytes": 16685120,
+              "nativeBytes": 42651472,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 40,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 17672912,
+            "nativePeakBytes": 47263392,
+            "pssPeakKiB": 290053
+          },
+          "returnedHome": {
+            "pssKiB": 287129,
+            "managedBytes": 18028800,
+            "nativeBytes": 44261872,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 3,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 287133,
+              "managedBytes": 18028800,
+              "nativeBytes": 44261872,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1238.074223,
+            "after": {
+              "pssKiB": 284713,
+              "managedBytes": 14199232,
+              "nativeBytes": 46344960,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 26,
+            "pssSamplesDuring": 21,
+            "managedPeakBytes": 19790880,
+            "nativePeakBytes": 46344960,
+            "pssPeakKiB": 289161
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 284741,
+              "managedBytes": 14428608,
+              "nativeBytes": 46113456,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 288257,
+              "managedBytes": 19134944,
+              "nativeBytes": 43044448,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 2828099,
+            "readyMs": 171.443696,
+            "afterCancel": {
+              "pssKiB": 288293,
+              "managedBytes": 19167712,
+              "nativeBytes": 43046288,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1201.524795,
+            "after": {
+              "pssKiB": 288265,
+              "managedBytes": 19167712,
+              "nativeBytes": 43035216,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 40,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 21068400,
+            "nativePeakBytes": 48071872,
+            "pssPeakKiB": 293945
+          },
+          "returnedHome": {
+            "pssKiB": 281397,
+            "managedBytes": 11459040,
+            "nativeBytes": 44211424,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 4,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 281405,
+              "managedBytes": 11459040,
+              "nativeBytes": 44211424,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1324.930781,
+            "after": {
+              "pssKiB": 288379,
+              "managedBytes": 16965264,
+              "nativeBytes": 47718800,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 27,
+            "pssSamplesDuring": 21,
+            "managedPeakBytes": 16965264,
+            "nativePeakBytes": 47718800,
+            "pssPeakKiB": 288379
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 288501,
+              "managedBytes": 17194640,
+              "nativeBytes": 47143536,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 289753,
+              "managedBytes": 20146176,
+              "nativeBytes": 42902240,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 2828099,
+            "readyMs": 163.911703,
+            "afterCancel": {
+              "pssKiB": 289789,
+              "managedBytes": 20178944,
+              "nativeBytes": 42904224,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1201.54622,
+            "after": {
+              "pssKiB": 289769,
+              "managedBytes": 20178944,
+              "nativeBytes": 42883024,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 38,
+            "pssSamplesDuring": 19,
+            "managedPeakBytes": 23441216,
+            "nativePeakBytes": 48912304,
+            "pssPeakKiB": 309665
+          },
+          "returnedHome": {
+            "pssKiB": 291865,
+            "managedBytes": 21457088,
+            "nativeBytes": 44496576,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        }
+      ],
+      "idle": [
+        {
+          "pssKiB": 291877,
+          "managedBytes": 21457088,
+          "nativeBytes": 44495472,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 5000
+        },
+        {
+          "pssKiB": 291877,
+          "managedBytes": 21457088,
+          "nativeBytes": 44487680,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 10000
+        },
+        {
+          "pssKiB": 291753,
+          "managedBytes": 21457088,
+          "nativeBytes": 44464416,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 15000
+        },
+        {
+          "pssKiB": 291753,
+          "managedBytes": 21457088,
+          "nativeBytes": 44464416,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 20000
+        },
+        {
+          "pssKiB": 291826,
+          "managedBytes": 21457088,
+          "nativeBytes": 44463168,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 25000
+        },
+        {
+          "pssKiB": 291830,
+          "managedBytes": 21457088,
+          "nativeBytes": 44463168,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 30000
+        }
+      ],
+      "initialCache": {
+        "files": 0,
+        "bytes": 0
+      },
+      "fixture": {
+        "label": "dense-10000",
+        "rows": 10000,
+        "months": 1,
+        "incomeFen": 125627928,
+        "expenseFen": 376687072,
+        "categories": 10,
+        "noteShape": "unique token, comma, quotes, newline and 64 repeated Chinese characters"
+      },
+      "beforeRounds": {
+        "pssKiB": 289769,
+        "managedBytes": 31006864,
+        "nativeBytes": 39245552,
+        "maxHeapBytes": 201326592
+      },
+      "csvRowsVerified": 10000,
+      "snapshotSha256": "7ca8ccc9913333b7e9d3dcdbdee29b9a964b2698c3ee8caef709508ff4fdb6f8",
+      "verified": true,
+      "cleanup": {
+        "originalDataPreserved": true,
+        "originalSelectionRestored": true,
+        "cacheRestored": true,
+        "exportCache": {
+          "files": 0,
+          "bytes": 0
+        }
+      },
+      "durationMs": 43793
+    },
+    {
+      "mode": "png",
+      "run": "export-1-png",
+      "pid": 8792,
+      "api": 37,
+      "model": "sdk_gphone64_x86_64",
+      "buildType": "debug",
+      "heapIntervalMs": 20,
+      "pssIntervalMs": 50,
+      "dwellMs": 1200,
+      "idleDurationMs": 30000,
+      "samples": [
+        {
+          "round": 1,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 288351,
+              "managedBytes": 31031424,
+              "nativeBytes": 39198032,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1831.276936,
+            "after": {
+              "pssKiB": 281101,
+              "managedBytes": 12299248,
+              "nativeBytes": 46419440,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 41,
+            "pssSamplesDuring": 30,
+            "managedPeakBytes": 32929488,
+            "nativePeakBytes": 47057360,
+            "pssPeakKiB": 296811
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 281229,
+              "managedBytes": 12528624,
+              "nativeBytes": 46474768,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 297691,
+              "managedBytes": 12627024,
+              "nativeBytes": 62614464,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 352844,
+            "readyMs": 294.063847,
+            "bitmapWidth": 1080,
+            "bitmapHeight": 3252,
+            "afterCancel": {
+              "pssKiB": 297767,
+              "managedBytes": 12659792,
+              "nativeBytes": 62618352,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1202.37817,
+            "after": {
+              "pssKiB": 297755,
+              "managedBytes": 12692560,
+              "nativeBytes": 62607408,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 39,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 12692560,
+            "nativePeakBytes": 62951200,
+            "pssPeakKiB": 297775,
+            "renderer": [
+              {
+                "pssKiB": 281449,
+                "managedBytes": 12594256,
+                "nativeBytes": 46358016,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_BITMAP",
+                "bitmapBytes": 0,
+                "atNs": 3646704323233
+              },
+              {
+                "pssKiB": 281465,
+                "managedBytes": 12594256,
+                "nativeBytes": 60409552,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_CREATED",
+                "bitmapBytes": 14048640,
+                "atNs": 3646747085754
+              },
+              {
+                "pssKiB": 297453,
+                "managedBytes": 12627024,
+                "nativeBytes": 62614016,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_ENCODING",
+                "bitmapBytes": 14048640,
+                "atNs": 3646793435129
+              },
+              {
+                "pssKiB": 297687,
+                "managedBytes": 12627024,
+                "nativeBytes": 62616032,
+                "maxHeapBytes": 201326592,
+                "stage": "ENCODED",
+                "bitmapBytes": 14048640,
+                "atNs": 3646952457307
+              },
+              {
+                "pssKiB": 297715,
+                "managedBytes": 12627024,
+                "nativeBytes": 62614400,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_RECYCLED",
+                "bitmapBytes": 0,
+                "atNs": 3646972013123
+              }
+            ]
+          },
+          "returnedHome": {
+            "pssKiB": 299231,
+            "managedBytes": 13872400,
+            "nativeBytes": 62932752,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 2,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 299239,
+              "managedBytes": 13872400,
+              "nativeBytes": 62932752,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1418.130364,
+            "after": {
+              "pssKiB": 284927,
+              "managedBytes": 12438432,
+              "nativeBytes": 48881536,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 28,
+            "pssSamplesDuring": 23,
+            "managedPeakBytes": 16523872,
+            "nativePeakBytes": 64229856,
+            "pssPeakKiB": 303503
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 284951,
+              "managedBytes": 12667808,
+              "nativeBytes": 48595136,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 299283,
+              "managedBytes": 12766160,
+              "nativeBytes": 62665424,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 352844,
+            "readyMs": 239.623818,
+            "bitmapWidth": 1080,
+            "bitmapHeight": 3252,
+            "afterCancel": {
+              "pssKiB": 299319,
+              "managedBytes": 12807120,
+              "nativeBytes": 62663920,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1202.494783,
+            "after": {
+              "pssKiB": 298867,
+              "managedBytes": 12807120,
+              "nativeBytes": 62654448,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 40,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 12807120,
+            "nativePeakBytes": 63000000,
+            "pssPeakKiB": 299323,
+            "renderer": [
+              {
+                "pssKiB": 285231,
+                "managedBytes": 12733392,
+                "nativeBytes": 48604160,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_BITMAP",
+                "bitmapBytes": 0,
+                "atNs": 3649890572786
+              },
+              {
+                "pssKiB": 285239,
+                "managedBytes": 12733392,
+                "nativeBytes": 62653808,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_CREATED",
+                "bitmapBytes": 14048640,
+                "atNs": 3649909662937
+              },
+              {
+                "pssKiB": 298995,
+                "managedBytes": 12766160,
+                "nativeBytes": 62665280,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_ENCODING",
+                "bitmapBytes": 14048640,
+                "atNs": 3649938590534
+              },
+              {
+                "pssKiB": 299275,
+                "managedBytes": 12766160,
+                "nativeBytes": 62663584,
+                "maxHeapBytes": 201326592,
+                "stage": "ENCODED",
+                "bitmapBytes": 14048640,
+                "atNs": 3650086666163
+              },
+              {
+                "pssKiB": 299279,
+                "managedBytes": 12766160,
+                "nativeBytes": 62663584,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_RECYCLED",
+                "bitmapBytes": 0,
+                "atNs": 3650105451158
+              }
+            ]
+          },
+          "returnedHome": {
+            "pssKiB": 300155,
+            "managedBytes": 13954192,
+            "nativeBytes": 62961472,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 3,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 300159,
+              "managedBytes": 13986960,
+              "nativeBytes": 62961472,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1428.802835,
+            "after": {
+              "pssKiB": 285403,
+              "managedBytes": 12770048,
+              "nativeBytes": 49374128,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 28,
+            "pssSamplesDuring": 22,
+            "managedPeakBytes": 16429536,
+            "nativePeakBytes": 64813232,
+            "pssPeakKiB": 303527
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 285415,
+              "managedBytes": 12999424,
+              "nativeBytes": 48616704,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 299611,
+              "managedBytes": 13065008,
+              "nativeBytes": 62686320,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 352844,
+            "readyMs": 259.614078,
+            "bitmapWidth": 1080,
+            "bitmapHeight": 3252,
+            "afterCancel": {
+              "pssKiB": 299651,
+              "managedBytes": 13105968,
+              "nativeBytes": 62688352,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1201.948354,
+            "after": {
+              "pssKiB": 299639,
+              "managedBytes": 13105968,
+              "nativeBytes": 62673216,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 38,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 13105968,
+            "nativePeakBytes": 63023472,
+            "pssPeakKiB": 299655,
+            "renderer": [
+              {
+                "pssKiB": 285699,
+                "managedBytes": 13032240,
+                "nativeBytes": 48626896,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_BITMAP",
+                "bitmapBytes": 0,
+                "atNs": 3653080298851
+              },
+              {
+                "pssKiB": 285707,
+                "managedBytes": 13032240,
+                "nativeBytes": 62678128,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_CREATED",
+                "bitmapBytes": 14048640,
+                "atNs": 3653109020801
+              },
+              {
+                "pssKiB": 299455,
+                "managedBytes": 13065008,
+                "nativeBytes": 62686320,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_ENCODING",
+                "bitmapBytes": 14048640,
+                "atNs": 3653141736515
+              },
+              {
+                "pssKiB": 299603,
+                "managedBytes": 13065008,
+                "nativeBytes": 62688016,
+                "maxHeapBytes": 201326592,
+                "stage": "ENCODED",
+                "bitmapBytes": 14048640,
+                "atNs": 3653294276332
+              },
+              {
+                "pssKiB": 299607,
+                "managedBytes": 13065008,
+                "nativeBytes": 62686320,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_RECYCLED",
+                "bitmapBytes": 0,
+                "atNs": 3653314557137
+              }
+            ]
+          },
+          "returnedHome": {
+            "pssKiB": 300783,
+            "managedBytes": 14253040,
+            "nativeBytes": 62978560,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 4,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 300787,
+              "managedBytes": 14285808,
+              "nativeBytes": 62978464,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1352.898144,
+            "after": {
+              "pssKiB": 284515,
+              "managedBytes": 11750496,
+              "nativeBytes": 47582160,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 29,
+            "pssSamplesDuring": 22,
+            "managedPeakBytes": 19034400,
+            "nativePeakBytes": 65896608,
+            "pssPeakKiB": 306583
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 284643,
+              "managedBytes": 12045408,
+              "nativeBytes": 47530640,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 298739,
+              "managedBytes": 12110992,
+              "nativeBytes": 61600848,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 352844,
+            "readyMs": 242.173193,
+            "bitmapWidth": 1080,
+            "bitmapHeight": 3252,
+            "afterCancel": {
+              "pssKiB": 298775,
+              "managedBytes": 12143760,
+              "nativeBytes": 61599488,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1200.592824,
+            "after": {
+              "pssKiB": 298755,
+              "managedBytes": 12143760,
+              "nativeBytes": 61590112,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 40,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 12143760,
+            "nativePeakBytes": 61935504,
+            "pssPeakKiB": 298775,
+            "renderer": [
+              {
+                "pssKiB": 284819,
+                "managedBytes": 12078224,
+                "nativeBytes": 47539664,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_BITMAP",
+                "bitmapBytes": 0,
+                "atNs": 3656110712137
+              },
+              {
+                "pssKiB": 284827,
+                "managedBytes": 12078224,
+                "nativeBytes": 61589456,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_CREATED",
+                "bitmapBytes": 14048640,
+                "atNs": 3656130297784
+              },
+              {
+                "pssKiB": 298575,
+                "managedBytes": 12110992,
+                "nativeBytes": 61600784,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_ENCODING",
+                "bitmapBytes": 14048640,
+                "atNs": 3656161909605
+              },
+              {
+                "pssKiB": 298731,
+                "managedBytes": 12110992,
+                "nativeBytes": 61599088,
+                "maxHeapBytes": 201326592,
+                "stage": "ENCODED",
+                "bitmapBytes": 14048640,
+                "atNs": 3656307305524
+              },
+              {
+                "pssKiB": 298735,
+                "managedBytes": 12110992,
+                "nativeBytes": 61599088,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_RECYCLED",
+                "bitmapBytes": 0,
+                "atNs": 3656326186631
+              }
+            ]
+          },
+          "returnedHome": {
+            "pssKiB": 299799,
+            "managedBytes": 13290832,
+            "nativeBytes": 61896256,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        }
+      ],
+      "idle": [
+        {
+          "pssKiB": 299823,
+          "managedBytes": 13290832,
+          "nativeBytes": 61895600,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 5000
+        },
+        {
+          "pssKiB": 299727,
+          "managedBytes": 13290832,
+          "nativeBytes": 61872320,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 10000
+        },
+        {
+          "pssKiB": 299711,
+          "managedBytes": 13290832,
+          "nativeBytes": 61864544,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 15000
+        },
+        {
+          "pssKiB": 299711,
+          "managedBytes": 13290832,
+          "nativeBytes": 61864544,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 20000
+        },
+        {
+          "pssKiB": 299672,
+          "managedBytes": 13290832,
+          "nativeBytes": 61864544,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 25000
+        },
+        {
+          "pssKiB": 299672,
+          "managedBytes": 13290832,
+          "nativeBytes": 61864544,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 30000
+        }
+      ],
+      "initialCache": {
+        "files": 0,
+        "bytes": 0
+      },
+      "fixture": {
+        "label": "dense-10000",
+        "rows": 10000,
+        "months": 1,
+        "incomeFen": 125627928,
+        "expenseFen": 376687072,
+        "categories": 10,
+        "noteShape": "unique token, comma, quotes, newline and 64 repeated Chinese characters"
+      },
+      "beforeRounds": {
+        "pssKiB": 288337,
+        "managedBytes": 31031424,
+        "nativeBytes": 39198016,
+        "maxHeapBytes": 201326592
+      },
+      "matchesUnobservedPng": true,
+      "snapshotSha256": "35997f3354c5f4a4f19b7178e0fc833687f7d4faae5df3a5514fcc9ba09cf9ae",
+      "verified": true,
+      "cleanup": {
+        "originalDataPreserved": true,
+        "originalSelectionRestored": true,
+        "cacheRestored": true,
+        "exportCache": {
+          "files": 0,
+          "bytes": 0
+        }
+      },
+      "durationMs": 44007
+    },
+    {
+      "mode": "csv",
+      "run": "export-2-csv",
+      "pid": 8941,
+      "api": 37,
+      "model": "sdk_gphone64_x86_64",
+      "buildType": "debug",
+      "heapIntervalMs": 20,
+      "pssIntervalMs": 50,
+      "dwellMs": 1200,
+      "idleDurationMs": 30000,
+      "samples": [
+        {
+          "round": 1,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 289555,
+              "managedBytes": 30887344,
+              "nativeBytes": 39248240,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1774.456331,
+            "after": {
+              "pssKiB": 281671,
+              "managedBytes": 11647824,
+              "nativeBytes": 46240624,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 39,
+            "pssSamplesDuring": 27,
+            "managedPeakBytes": 33666496,
+            "nativePeakBytes": 46240624,
+            "pssPeakKiB": 300432
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 281691,
+              "managedBytes": 11877200,
+              "nativeBytes": 46159488,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 279590,
+              "managedBytes": 11025264,
+              "nativeBytes": 42479984,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 2828099,
+            "readyMs": 250.49657,
+            "afterCancel": {
+              "pssKiB": 279630,
+              "managedBytes": 11058032,
+              "nativeBytes": 42478528,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1200.631547,
+            "after": {
+              "pssKiB": 279606,
+              "managedBytes": 11090800,
+              "nativeBytes": 42470176,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 39,
+            "pssSamplesDuring": 19,
+            "managedPeakBytes": 17632304,
+            "nativePeakBytes": 47958384,
+            "pssPeakKiB": 287074
+          },
+          "returnedHome": {
+            "pssKiB": 280894,
+            "managedBytes": 12368944,
+            "nativeBytes": 42795296,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 2,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 280902,
+              "managedBytes": 12368944,
+              "nativeBytes": 42795296,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1313.911802,
+            "after": {
+              "pssKiB": 281370,
+              "managedBytes": 11214000,
+              "nativeBytes": 44816224,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 30,
+            "pssSamplesDuring": 22,
+            "managedPeakBytes": 17645936,
+            "nativePeakBytes": 46853664,
+            "pssPeakKiB": 288026
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 281618,
+              "managedBytes": 11214000,
+              "nativeBytes": 44816368,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 286262,
+              "managedBytes": 16792272,
+              "nativeBytes": 42690880,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 2828099,
+            "readyMs": 167.37846,
+            "afterCancel": {
+              "pssKiB": 286298,
+              "managedBytes": 16825040,
+              "nativeBytes": 42691216,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1201.987613,
+            "after": {
+              "pssKiB": 286270,
+              "managedBytes": 16825040,
+              "nativeBytes": 42681840,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 40,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 17493344,
+            "nativePeakBytes": 47293760,
+            "pssPeakKiB": 289682
+          },
+          "returnedHome": {
+            "pssKiB": 287494,
+            "managedBytes": 18135952,
+            "nativeBytes": 44283104,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 3,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 287506,
+              "managedBytes": 18135952,
+              "nativeBytes": 44283104,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1215.038266,
+            "after": {
+              "pssKiB": 284862,
+              "managedBytes": 14290000,
+              "nativeBytes": 46154928,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 27,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 20021008,
+            "nativePeakBytes": 46736768,
+            "pssPeakKiB": 290062
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 284966,
+              "managedBytes": 14453840,
+              "nativeBytes": 46154496,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 284974,
+              "managedBytes": 15858448,
+              "nativeBytes": 42711456,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 2828099,
+            "readyMs": 161.816485,
+            "afterCancel": {
+              "pssKiB": 285010,
+              "managedBytes": 15891216,
+              "nativeBytes": 42712896,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1201.593995,
+            "after": {
+              "pssKiB": 284982,
+              "managedBytes": 15891216,
+              "nativeBytes": 42702128,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 40,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 21421312,
+            "nativePeakBytes": 48632032,
+            "pssPeakKiB": 293870
+          },
+          "returnedHome": {
+            "pssKiB": 287114,
+            "managedBytes": 17169360,
+            "nativeBytes": 44302960,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 4,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 287122,
+              "managedBytes": 17169360,
+              "nativeBytes": 44302960,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1192.811214,
+            "after": {
+              "pssKiB": 284642,
+              "managedBytes": 13540448,
+              "nativeBytes": 46134528,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 23,
+            "pssSamplesDuring": 19,
+            "managedPeakBytes": 19513552,
+            "nativePeakBytes": 46134528,
+            "pssPeakKiB": 289950
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 284766,
+              "managedBytes": 13769824,
+              "nativeBytes": 46133920,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 285226,
+              "managedBytes": 15858464,
+              "nativeBytes": 42724624,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 2828099,
+            "readyMs": 165.984876,
+            "afterCancel": {
+              "pssKiB": 285262,
+              "managedBytes": 15891232,
+              "nativeBytes": 42726752,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1200.958456,
+            "after": {
+              "pssKiB": 285234,
+              "managedBytes": 15891232,
+              "nativeBytes": 42705456,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 39,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 20540688,
+            "nativePeakBytes": 48611312,
+            "pssPeakKiB": 293302
+          },
+          "returnedHome": {
+            "pssKiB": 287302,
+            "managedBytes": 17169376,
+            "nativeBytes": 44306000,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        }
+      ],
+      "idle": [
+        {
+          "pssKiB": 287314,
+          "managedBytes": 17169376,
+          "nativeBytes": 44304800,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 5000
+        },
+        {
+          "pssKiB": 287314,
+          "managedBytes": 17169376,
+          "nativeBytes": 44304688,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 10000
+        },
+        {
+          "pssKiB": 287194,
+          "managedBytes": 17169376,
+          "nativeBytes": 44273744,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 15000
+        },
+        {
+          "pssKiB": 287194,
+          "managedBytes": 17169376,
+          "nativeBytes": 44272304,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 20000
+        },
+        {
+          "pssKiB": 287295,
+          "managedBytes": 17169376,
+          "nativeBytes": 44272304,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 25000
+        },
+        {
+          "pssKiB": 287299,
+          "managedBytes": 17169376,
+          "nativeBytes": 44272304,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 30000
+        }
+      ],
+      "initialCache": {
+        "files": 0,
+        "bytes": 0
+      },
+      "fixture": {
+        "label": "dense-10000",
+        "rows": 10000,
+        "months": 1,
+        "incomeFen": 125627928,
+        "expenseFen": 376687072,
+        "categories": 10,
+        "noteShape": "unique token, comma, quotes, newline and 64 repeated Chinese characters"
+      },
+      "beforeRounds": {
+        "pssKiB": 289537,
+        "managedBytes": 30887344,
+        "nativeBytes": 39248224,
+        "maxHeapBytes": 201326592
+      },
+      "csvRowsVerified": 10000,
+      "snapshotSha256": "7ca8ccc9913333b7e9d3dcdbdee29b9a964b2698c3ee8caef709508ff4fdb6f8",
+      "verified": true,
+      "cleanup": {
+        "originalDataPreserved": true,
+        "originalSelectionRestored": true,
+        "cacheRestored": true,
+        "exportCache": {
+          "files": 0,
+          "bytes": 0
+        }
+      },
+      "durationMs": 43593
+    },
+    {
+      "mode": "png",
+      "run": "export-2-png",
+      "pid": 9091,
+      "api": 37,
+      "model": "sdk_gphone64_x86_64",
+      "buildType": "debug",
+      "heapIntervalMs": 20,
+      "pssIntervalMs": 50,
+      "dwellMs": 1200,
+      "idleDurationMs": 30000,
+      "samples": [
+        {
+          "round": 1,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 288566,
+              "managedBytes": 31064240,
+              "nativeBytes": 39221952,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1624.965325,
+            "after": {
+              "pssKiB": 280670,
+              "managedBytes": 11910128,
+              "nativeBytes": 46972208,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 37,
+            "pssSamplesDuring": 25,
+            "managedPeakBytes": 33322752,
+            "nativePeakBytes": 46972208,
+            "pssPeakKiB": 301560
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 280682,
+              "managedBytes": 12139504,
+              "nativeBytes": 46153024,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 297266,
+              "managedBytes": 12237904,
+              "nativeBytes": 62394512,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 352844,
+            "readyMs": 297.615417,
+            "bitmapWidth": 1080,
+            "bitmapHeight": 3252,
+            "afterCancel": {
+              "pssKiB": 297338,
+              "managedBytes": 12278864,
+              "nativeBytes": 62397952,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1202.440211,
+            "after": {
+              "pssKiB": 297326,
+              "managedBytes": 12311632,
+              "nativeBytes": 62387904,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 39,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 12311632,
+            "nativePeakBytes": 62731248,
+            "pssPeakKiB": 297346,
+            "renderer": [
+              {
+                "pssKiB": 281026,
+                "managedBytes": 12205136,
+                "nativeBytes": 46138048,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_BITMAP",
+                "bitmapBytes": 0,
+                "atNs": 3756978953401
+              },
+              {
+                "pssKiB": 281038,
+                "managedBytes": 12205136,
+                "nativeBytes": 60187936,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_CREATED",
+                "bitmapBytes": 14048640,
+                "atNs": 3757003440822
+              },
+              {
+                "pssKiB": 297024,
+                "managedBytes": 12237904,
+                "nativeBytes": 62394224,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_ENCODING",
+                "bitmapBytes": 14048640,
+                "atNs": 3757060164582
+              },
+              {
+                "pssKiB": 297262,
+                "managedBytes": 12237904,
+                "nativeBytes": 62396080,
+                "maxHeapBytes": 201326592,
+                "stage": "ENCODED",
+                "bitmapBytes": 14048640,
+                "atNs": 3757222987948
+              },
+              {
+                "pssKiB": 297294,
+                "managedBytes": 12237904,
+                "nativeBytes": 62394896,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_RECYCLED",
+                "bitmapBytes": 0,
+                "atNs": 3757246756807
+              }
+            ]
+          },
+          "returnedHome": {
+            "pssKiB": 298830,
+            "managedBytes": 13458704,
+            "nativeBytes": 62712992,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 2,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 298838,
+              "managedBytes": 13491472,
+              "nativeBytes": 62712992,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1619.160599,
+            "after": {
+              "pssKiB": 285170,
+              "managedBytes": 12348304,
+              "nativeBytes": 48859248,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 27,
+            "pssSamplesDuring": 21,
+            "managedPeakBytes": 16204368,
+            "nativePeakBytes": 64681424,
+            "pssPeakKiB": 301830
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 285198,
+              "managedBytes": 12577680,
+              "nativeBytes": 48524752,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 299518,
+              "managedBytes": 12676032,
+              "nativeBytes": 62595568,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 352844,
+            "readyMs": 243.008964,
+            "bitmapWidth": 1080,
+            "bitmapHeight": 3252,
+            "afterCancel": {
+              "pssKiB": 299554,
+              "managedBytes": 12716992,
+              "nativeBytes": 62594208,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1203.059716,
+            "after": {
+              "pssKiB": 299106,
+              "managedBytes": 12716992,
+              "nativeBytes": 62585184,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 40,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 12716992,
+            "nativePeakBytes": 62930736,
+            "pssPeakKiB": 299558,
+            "renderer": [
+              {
+                "pssKiB": 285486,
+                "managedBytes": 12643264,
+                "nativeBytes": 48534896,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_BITMAP",
+                "bitmapBytes": 0,
+                "atNs": 3760373638614
+              },
+              {
+                "pssKiB": 285494,
+                "managedBytes": 12643264,
+                "nativeBytes": 62584544,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_CREATED",
+                "bitmapBytes": 14048640,
+                "atNs": 3760392457339
+              },
+              {
+                "pssKiB": 299242,
+                "managedBytes": 12676032,
+                "nativeBytes": 62596016,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_ENCODING",
+                "bitmapBytes": 14048640,
+                "atNs": 3760422318007
+              },
+              {
+                "pssKiB": 299510,
+                "managedBytes": 12676032,
+                "nativeBytes": 62594320,
+                "maxHeapBytes": 201326592,
+                "stage": "ENCODED",
+                "bitmapBytes": 14048640,
+                "atNs": 3760574345686
+              },
+              {
+                "pssKiB": 299514,
+                "managedBytes": 12676032,
+                "nativeBytes": 62593872,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_RECYCLED",
+                "bitmapBytes": 0,
+                "atNs": 3760593276347
+              }
+            ]
+          },
+          "returnedHome": {
+            "pssKiB": 300310,
+            "managedBytes": 13831296,
+            "nativeBytes": 62892144,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 3,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 300326,
+              "managedBytes": 13864064,
+              "nativeBytes": 62892144,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1415.515169,
+            "after": {
+              "pssKiB": 285366,
+              "managedBytes": 12696304,
+              "nativeBytes": 48579296,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 27,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 15916944,
+            "nativePeakBytes": 64231392,
+            "pssPeakKiB": 302938
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 285386,
+              "managedBytes": 12761840,
+              "nativeBytes": 48562432,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 299586,
+              "managedBytes": 13056800,
+              "nativeBytes": 62632384,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 352844,
+            "readyMs": 244.363614,
+            "bitmapWidth": 1080,
+            "bitmapHeight": 3252,
+            "afterCancel": {
+              "pssKiB": 299622,
+              "managedBytes": 13097760,
+              "nativeBytes": 62631024,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1201.600834,
+            "after": {
+              "pssKiB": 299606,
+              "managedBytes": 13097760,
+              "nativeBytes": 62617584,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 40,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 13097760,
+            "nativePeakBytes": 62967840,
+            "pssPeakKiB": 299626,
+            "renderer": [
+              {
+                "pssKiB": 285654,
+                "managedBytes": 13024032,
+                "nativeBytes": 48571264,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_BITMAP",
+                "bitmapBytes": 0,
+                "atNs": 3763505965396
+              },
+              {
+                "pssKiB": 285686,
+                "managedBytes": 13024032,
+                "nativeBytes": 62620912,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_CREATED",
+                "bitmapBytes": 14048640,
+                "atNs": 3763525324112
+              },
+              {
+                "pssKiB": 299434,
+                "managedBytes": 13056800,
+                "nativeBytes": 62632384,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_ENCODING",
+                "bitmapBytes": 14048640,
+                "atNs": 3763556511530
+              },
+              {
+                "pssKiB": 299578,
+                "managedBytes": 13056800,
+                "nativeBytes": 62630688,
+                "maxHeapBytes": 201326592,
+                "stage": "ENCODED",
+                "bitmapBytes": 14048640,
+                "atNs": 3763705490306
+              },
+              {
+                "pssKiB": 299582,
+                "managedBytes": 13056800,
+                "nativeBytes": 62630688,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_RECYCLED",
+                "bitmapBytes": 0,
+                "atNs": 3763724057534
+              }
+            ]
+          },
+          "returnedHome": {
+            "pssKiB": 300698,
+            "managedBytes": 14212064,
+            "nativeBytes": 62931568,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 4,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 300706,
+              "managedBytes": 14277600,
+              "nativeBytes": 62931568,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1282.310948,
+            "after": {
+              "pssKiB": 285288,
+              "managedBytes": 12295296,
+              "nativeBytes": 48978336,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 25,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 18596048,
+            "nativePeakBytes": 65836368,
+            "pssPeakKiB": 322674
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 285374,
+              "managedBytes": 12295296,
+              "nativeBytes": 48200144,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 299450,
+              "managedBytes": 12623024,
+              "nativeBytes": 62226464,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 352844,
+            "readyMs": 270.038421,
+            "bitmapWidth": 1080,
+            "bitmapHeight": 3252,
+            "afterCancel": {
+              "pssKiB": 299486,
+              "managedBytes": 12655792,
+              "nativeBytes": 62226800,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1202.037015,
+            "after": {
+              "pssKiB": 299466,
+              "managedBytes": 12655792,
+              "nativeBytes": 62217424,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 39,
+            "pssSamplesDuring": 19,
+            "managedPeakBytes": 12655792,
+            "nativePeakBytes": 62562880,
+            "pssPeakKiB": 299566,
+            "renderer": [
+              {
+                "pssKiB": 285430,
+                "managedBytes": 12590256,
+                "nativeBytes": 48167040,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_BITMAP",
+                "bitmapBytes": 0,
+                "atNs": 3766523262173
+              },
+              {
+                "pssKiB": 285666,
+                "managedBytes": 12590256,
+                "nativeBytes": 62216832,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_CREATED",
+                "bitmapBytes": 14048640,
+                "atNs": 3766545241250
+              },
+              {
+                "pssKiB": 299414,
+                "managedBytes": 12623024,
+                "nativeBytes": 62226464,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_ENCODING",
+                "bitmapBytes": 14048640,
+                "atNs": 3766583106642
+              },
+              {
+                "pssKiB": 299446,
+                "managedBytes": 12623024,
+                "nativeBytes": 62226464,
+                "maxHeapBytes": 201326592,
+                "stage": "ENCODED",
+                "bitmapBytes": 14048640,
+                "atNs": 3766740115825
+              },
+              {
+                "pssKiB": 299446,
+                "managedBytes": 12623024,
+                "nativeBytes": 62228304,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_RECYCLED",
+                "bitmapBytes": 0,
+                "atNs": 3766763177660
+              }
+            ]
+          },
+          "returnedHome": {
+            "pssKiB": 300618,
+            "managedBytes": 13835632,
+            "nativeBytes": 62531968,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        }
+      ],
+      "idle": [
+        {
+          "pssKiB": 300638,
+          "managedBytes": 13868400,
+          "nativeBytes": 62531312,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 5000
+        },
+        {
+          "pssKiB": 300550,
+          "managedBytes": 13868400,
+          "nativeBytes": 62508032,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 10000
+        },
+        {
+          "pssKiB": 300600,
+          "managedBytes": 13868400,
+          "nativeBytes": 62500256,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 15000
+        },
+        {
+          "pssKiB": 300600,
+          "managedBytes": 13868400,
+          "nativeBytes": 62500256,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 20000
+        },
+        {
+          "pssKiB": 300581,
+          "managedBytes": 13868400,
+          "nativeBytes": 62500256,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 25000
+        },
+        {
+          "pssKiB": 300581,
+          "managedBytes": 13901168,
+          "nativeBytes": 62500256,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 30000
+        }
+      ],
+      "initialCache": {
+        "files": 0,
+        "bytes": 0
+      },
+      "fixture": {
+        "label": "dense-10000",
+        "rows": 10000,
+        "months": 1,
+        "incomeFen": 125627928,
+        "expenseFen": 376687072,
+        "categories": 10,
+        "noteShape": "unique token, comma, quotes, newline and 64 repeated Chinese characters"
+      },
+      "beforeRounds": {
+        "pssKiB": 288552,
+        "managedBytes": 31064240,
+        "nativeBytes": 39221936,
+        "maxHeapBytes": 201326592
+      },
+      "matchesUnobservedPng": true,
+      "snapshotSha256": "35997f3354c5f4a4f19b7178e0fc833687f7d4faae5df3a5514fcc9ba09cf9ae",
+      "verified": true,
+      "cleanup": {
+        "originalDataPreserved": true,
+        "originalSelectionRestored": true,
+        "cacheRestored": true,
+        "exportCache": {
+          "files": 0,
+          "bytes": 0
+        }
+      },
+      "durationMs": 43971
+    },
+    {
+      "mode": "browse",
+      "run": "export-2-browse",
+      "pid": 9241,
+      "api": 37,
+      "model": "sdk_gphone64_x86_64",
+      "buildType": "debug",
+      "heapIntervalMs": 20,
+      "pssIntervalMs": 50,
+      "dwellMs": 1200,
+      "idleDurationMs": 30000,
+      "samples": [
+        {
+          "round": 1,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 288579,
+              "managedBytes": 30993872,
+              "nativeBytes": 39212176,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1671.359028,
+            "after": {
+              "pssKiB": 280414,
+              "managedBytes": 11697040,
+              "nativeBytes": 46342544,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 38,
+            "pssSamplesDuring": 26,
+            "managedPeakBytes": 33744352,
+            "nativePeakBytes": 46342544,
+            "pssPeakKiB": 298494
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 280434,
+              "managedBytes": 11926416,
+              "nativeBytes": 46135632,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1202.101274,
+            "after": {
+              "pssKiB": 280726,
+              "managedBytes": 11992000,
+              "nativeBytes": 46102720,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 39,
+            "pssSamplesDuring": 19,
+            "managedPeakBytes": 11992000,
+            "nativePeakBytes": 46143456,
+            "pssPeakKiB": 280742
+          },
+          "returnedHome": {
+            "pssKiB": 282210,
+            "managedBytes": 13171840,
+            "nativeBytes": 46428256,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 2,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 282230,
+              "managedBytes": 13204608,
+              "nativeBytes": 46428256,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1460.586155,
+            "after": {
+              "pssKiB": 281574,
+              "managedBytes": 11459808,
+              "nativeBytes": 45655600,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 27,
+            "pssSamplesDuring": 24,
+            "managedPeakBytes": 17165536,
+            "nativePeakBytes": 48677776,
+            "pssPeakKiB": 287806
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 281586,
+              "managedBytes": 11558112,
+              "nativeBytes": 45656000,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1201.4729,
+            "after": {
+              "pssKiB": 281842,
+              "managedBytes": 11754768,
+              "nativeBytes": 45655648,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 40,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 11754768,
+            "nativePeakBytes": 45665312,
+            "pssPeakKiB": 281862
+          },
+          "returnedHome": {
+            "pssKiB": 282434,
+            "managedBytes": 12934608,
+            "nativeBytes": 45962368,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 3,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 282446,
+              "managedBytes": 12934608,
+              "nativeBytes": 45962368,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1347.369111,
+            "after": {
+              "pssKiB": 281122,
+              "managedBytes": 11537168,
+              "nativeBytes": 45835008,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 27,
+            "pssSamplesDuring": 22,
+            "managedPeakBytes": 17134352,
+            "nativePeakBytes": 48958688,
+            "pssPeakKiB": 288274
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 281134,
+              "managedBytes": 11832080,
+              "nativeBytes": 45682256,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1200.954299,
+            "after": {
+              "pssKiB": 281378,
+              "managedBytes": 11864896,
+              "nativeBytes": 45682160,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 40,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 11864896,
+            "nativePeakBytes": 45692208,
+            "pssPeakKiB": 281406
+          },
+          "returnedHome": {
+            "pssKiB": 282546,
+            "managedBytes": 13044736,
+            "nativeBytes": 45983760,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 4,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 282558,
+              "managedBytes": 13044736,
+              "nativeBytes": 45983760,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1244.460073,
+            "after": {
+              "pssKiB": 288950,
+              "managedBytes": 18452816,
+              "nativeBytes": 49600400,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 27,
+            "pssSamplesDuring": 21,
+            "managedPeakBytes": 18452816,
+            "nativePeakBytes": 49600400,
+            "pssPeakKiB": 288950
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 289378,
+              "managedBytes": 18452816,
+              "nativeBytes": 48821744,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1200.889374,
+            "after": {
+              "pssKiB": 289634,
+              "managedBytes": 18715008,
+              "nativeBytes": 48768784,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 39,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 18715008,
+            "nativePeakBytes": 48829504,
+            "pssPeakKiB": 289654
+          },
+          "returnedHome": {
+            "pssKiB": 291062,
+            "managedBytes": 19763776,
+            "nativeBytes": 49074608,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        }
+      ],
+      "idle": [
+        {
+          "pssKiB": 291058,
+          "managedBytes": 19763776,
+          "nativeBytes": 49073856,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 5000
+        },
+        {
+          "pssKiB": 290974,
+          "managedBytes": 19763776,
+          "nativeBytes": 49050576,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 10000
+        },
+        {
+          "pssKiB": 290974,
+          "managedBytes": 19763776,
+          "nativeBytes": 49050576,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 15000
+        },
+        {
+          "pssKiB": 290978,
+          "managedBytes": 19763776,
+          "nativeBytes": 49050576,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 20000
+        },
+        {
+          "pssKiB": 290995,
+          "managedBytes": 19763776,
+          "nativeBytes": 49050576,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 25000
+        },
+        {
+          "pssKiB": 290999,
+          "managedBytes": 19796544,
+          "nativeBytes": 49050576,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 30000
+        }
+      ],
+      "initialCache": {
+        "files": 0,
+        "bytes": 0
+      },
+      "fixture": {
+        "label": "dense-10000",
+        "rows": 10000,
+        "months": 1,
+        "incomeFen": 125627928,
+        "expenseFen": 376687072,
+        "categories": 10,
+        "noteShape": "unique token, comma, quotes, newline and 64 repeated Chinese characters"
+      },
+      "beforeRounds": {
+        "pssKiB": 288557,
+        "managedBytes": 30993872,
+        "nativeBytes": 39212160,
+        "maxHeapBytes": 201326592
+      },
+      "verified": true,
+      "cleanup": {
+        "originalDataPreserved": true,
+        "originalSelectionRestored": true,
+        "cacheRestored": true,
+        "exportCache": {
+          "files": 0,
+          "bytes": 0
+        }
+      },
+      "durationMs": 43530
+    },
+    {
+      "mode": "png",
+      "run": "export-3-png",
+      "pid": 9383,
+      "api": 37,
+      "model": "sdk_gphone64_x86_64",
+      "buildType": "debug",
+      "heapIntervalMs": 20,
+      "pssIntervalMs": 50,
+      "dwellMs": 1200,
+      "idleDurationMs": 30000,
+      "samples": [
+        {
+          "round": 1,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 267472,
+              "managedBytes": 8547040,
+              "nativeBytes": 38414304,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 2294.848536,
+            "after": {
+              "pssKiB": 277215,
+              "managedBytes": 9330272,
+              "nativeBytes": 44699808,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 40,
+            "pssSamplesDuring": 35,
+            "managedPeakBytes": 13693776,
+            "nativePeakBytes": 46813792,
+            "pssPeakKiB": 281861
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 277341,
+              "managedBytes": 9494112,
+              "nativeBytes": 44666784,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 293464,
+              "managedBytes": 9592512,
+              "nativeBytes": 60935232,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 352844,
+            "readyMs": 318.085363,
+            "bitmapWidth": 1080,
+            "bitmapHeight": 3252,
+            "afterCancel": {
+              "pssKiB": 293489,
+              "managedBytes": 9625280,
+              "nativeBytes": 60935280,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1202.323177,
+            "after": {
+              "pssKiB": 293473,
+              "managedBytes": 9625280,
+              "nativeBytes": 60926416,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 33,
+            "pssSamplesDuring": 19,
+            "managedPeakBytes": 9625280,
+            "nativePeakBytes": 61281632,
+            "pssPeakKiB": 293532,
+            "renderer": [
+              {
+                "pssKiB": 277539,
+                "managedBytes": 9559744,
+                "nativeBytes": 44684816,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_BITMAP",
+                "bitmapBytes": 0,
+                "atNs": 3867999567942
+              },
+              {
+                "pssKiB": 277547,
+                "managedBytes": 9559744,
+                "nativeBytes": 58734656,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_CREATED",
+                "bitmapBytes": 14048640,
+                "atNs": 3868022880304
+              },
+              {
+                "pssKiB": 293303,
+                "managedBytes": 9592512,
+                "nativeBytes": 60941232,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_ENCODING",
+                "bitmapBytes": 14048640,
+                "atNs": 3868068646364
+              },
+              {
+                "pssKiB": 293444,
+                "managedBytes": 9592512,
+                "nativeBytes": 60942800,
+                "maxHeapBytes": 201326592,
+                "stage": "ENCODED",
+                "bitmapBytes": 14048640,
+                "atNs": 3868247611398
+              },
+              {
+                "pssKiB": 293480,
+                "managedBytes": 9592512,
+                "nativeBytes": 60941616,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_RECYCLED",
+                "bitmapBytes": 0,
+                "atNs": 3868276804595
+              }
+            ]
+          },
+          "returnedHome": {
+            "pssKiB": 294989,
+            "managedBytes": 10903424,
+            "nativeBytes": 61259552,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 2,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 294993,
+              "managedBytes": 10903424,
+              "nativeBytes": 61259552,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 2198.777671,
+            "after": {
+              "pssKiB": 283453,
+              "managedBytes": 12421888,
+              "nativeBytes": 48860032,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 33,
+            "pssSamplesDuring": 32,
+            "managedPeakBytes": 13419568,
+            "nativePeakBytes": 63144480,
+            "pssPeakKiB": 298037
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 283481,
+              "managedBytes": 12651264,
+              "nativeBytes": 48454368,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 297681,
+              "managedBytes": 12749616,
+              "nativeBytes": 62521520,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 352844,
+            "readyMs": 318.640235,
+            "bitmapWidth": 1080,
+            "bitmapHeight": 3252,
+            "afterCancel": {
+              "pssKiB": 297717,
+              "managedBytes": 12790576,
+              "nativeBytes": 62522304,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1201.885639,
+            "after": {
+              "pssKiB": 297701,
+              "managedBytes": 12790576,
+              "nativeBytes": 62513376,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 34,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 12790576,
+            "nativePeakBytes": 62857936,
+            "pssPeakKiB": 297797,
+            "renderer": [
+              {
+                "pssKiB": 283765,
+                "managedBytes": 12716848,
+                "nativeBytes": 48464096,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_BITMAP",
+                "bitmapBytes": 0,
+                "atNs": 3872168495700
+              },
+              {
+                "pssKiB": 283769,
+                "managedBytes": 12716848,
+                "nativeBytes": 62513632,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_CREATED",
+                "bitmapBytes": 14048640,
+                "atNs": 3872193528453
+              },
+              {
+                "pssKiB": 297521,
+                "managedBytes": 12749616,
+                "nativeBytes": 62521520,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_ENCODING",
+                "bitmapBytes": 14048640,
+                "atNs": 3872236851364
+              },
+              {
+                "pssKiB": 297673,
+                "managedBytes": 12749616,
+                "nativeBytes": 62521520,
+                "maxHeapBytes": 201326592,
+                "stage": "ENCODED",
+                "bitmapBytes": 14048640,
+                "atNs": 3872430344696
+              },
+              {
+                "pssKiB": 297673,
+                "managedBytes": 12749616,
+                "nativeBytes": 62523104,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_RECYCLED",
+                "bitmapBytes": 0,
+                "atNs": 3872456272134
+              }
+            ]
+          },
+          "returnedHome": {
+            "pssKiB": 298993,
+            "managedBytes": 13970416,
+            "nativeBytes": 62828432,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 3,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 299001,
+              "managedBytes": 14003184,
+              "nativeBytes": 62828432,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1819.388695,
+            "after": {
+              "pssKiB": 283245,
+              "managedBytes": 11705424,
+              "nativeBytes": 47362960,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 30,
+            "pssSamplesDuring": 25,
+            "managedPeakBytes": 18718864,
+            "nativePeakBytes": 66202832,
+            "pssPeakKiB": 314249
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 283489,
+              "managedBytes": 11738192,
+              "nativeBytes": 47362432,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 297441,
+              "managedBytes": 11803776,
+              "nativeBytes": 61431264,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 352844,
+            "readyMs": 358.93571,
+            "bitmapWidth": 1080,
+            "bitmapHeight": 3252,
+            "afterCancel": {
+              "pssKiB": 297465,
+              "managedBytes": 11869312,
+              "nativeBytes": 61431504,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1201.020046,
+            "after": {
+              "pssKiB": 297445,
+              "managedBytes": 11869312,
+              "nativeBytes": 61422128,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 32,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 11869312,
+            "nativePeakBytes": 61767232,
+            "pssPeakKiB": 297465,
+            "renderer": [
+              {
+                "pssKiB": 283533,
+                "managedBytes": 11771008,
+                "nativeBytes": 47371792,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_BITMAP",
+                "bitmapBytes": 0,
+                "atNs": 3875969912604
+              },
+              {
+                "pssKiB": 283537,
+                "managedBytes": 11771008,
+                "nativeBytes": 61423184,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_CREATED",
+                "bitmapBytes": 14048640,
+                "atNs": 3876002204129
+              },
+              {
+                "pssKiB": 297285,
+                "managedBytes": 11803776,
+                "nativeBytes": 61432400,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_ENCODING",
+                "bitmapBytes": 14048640,
+                "atNs": 3876050370390
+              },
+              {
+                "pssKiB": 297437,
+                "managedBytes": 11803776,
+                "nativeBytes": 61431264,
+                "maxHeapBytes": 201326592,
+                "stage": "ENCODED",
+                "bitmapBytes": 14048640,
+                "atNs": 3876253180836
+              },
+              {
+                "pssKiB": 297437,
+                "managedBytes": 11803776,
+                "nativeBytes": 61432960,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_RECYCLED",
+                "bitmapBytes": 0,
+                "atNs": 3876284378885
+              }
+            ]
+          },
+          "returnedHome": {
+            "pssKiB": 298517,
+            "managedBytes": 13049152,
+            "nativeBytes": 61736944,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 4,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 298525,
+              "managedBytes": 13049152,
+              "nativeBytes": 61736944,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1875.436927,
+            "after": {
+              "pssKiB": 305313,
+              "managedBytes": 18461152,
+              "nativeBytes": 64801872,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 28,
+            "pssSamplesDuring": 25,
+            "managedPeakBytes": 18461152,
+            "nativePeakBytes": 64801872,
+            "pssPeakKiB": 305313
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 305481,
+              "managedBytes": 18723296,
+              "nativeBytes": 64526928,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 297577,
+              "managedBytes": 11455888,
+              "nativeBytes": 61412464,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 352844,
+            "readyMs": 293.506515,
+            "bitmapWidth": 1080,
+            "bitmapHeight": 3252,
+            "afterCancel": {
+              "pssKiB": 297613,
+              "managedBytes": 11488656,
+              "nativeBytes": 61410720,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1202.593941,
+            "after": {
+              "pssKiB": 297593,
+              "managedBytes": 11488656,
+              "nativeBytes": 61401792,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 35,
+            "pssSamplesDuring": 19,
+            "managedPeakBytes": 18756112,
+            "nativePeakBytes": 64534688,
+            "pssPeakKiB": 322281,
+            "renderer": [
+              {
+                "pssKiB": 322285,
+                "managedBytes": 11292048,
+                "nativeBytes": 63036880,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_BITMAP",
+                "bitmapBytes": 0,
+                "atNs": 3879695258619
+              },
+              {
+                "pssKiB": 283661,
+                "managedBytes": 11324816,
+                "nativeBytes": 61400592,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_CREATED",
+                "bitmapBytes": 14048640,
+                "atNs": 3879721056856
+              },
+              {
+                "pssKiB": 297413,
+                "managedBytes": 11357584,
+                "nativeBytes": 61412064,
+                "maxHeapBytes": 201326592,
+                "stage": "BEFORE_ENCODING",
+                "bitmapBytes": 14048640,
+                "atNs": 3879754825242
+              },
+              {
+                "pssKiB": 297561,
+                "managedBytes": 11357584,
+                "nativeBytes": 61412064,
+                "maxHeapBytes": 201326592,
+                "stage": "ENCODED",
+                "bitmapBytes": 14048640,
+                "atNs": 3879928058516
+              },
+              {
+                "pssKiB": 297565,
+                "managedBytes": 11357584,
+                "nativeBytes": 61410368,
+                "maxHeapBytes": 201326592,
+                "stage": "BITMAP_RECYCLED",
+                "bitmapBytes": 0,
+                "atNs": 3879957127647
+              }
+            ]
+          },
+          "returnedHome": {
+            "pssKiB": 298701,
+            "managedBytes": 12799568,
+            "nativeBytes": 61716656,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        }
+      ],
+      "idle": [
+        {
+          "pssKiB": 298697,
+          "managedBytes": 12799568,
+          "nativeBytes": 61715792,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 5000
+        },
+        {
+          "pssKiB": 298617,
+          "managedBytes": 12799568,
+          "nativeBytes": 61692624,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 10000
+        },
+        {
+          "pssKiB": 298585,
+          "managedBytes": 12799568,
+          "nativeBytes": 61684848,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 15000
+        },
+        {
+          "pssKiB": 298682,
+          "managedBytes": 12799568,
+          "nativeBytes": 61684848,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 20000
+        },
+        {
+          "pssKiB": 298686,
+          "managedBytes": 12799568,
+          "nativeBytes": 61684848,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 25000
+        },
+        {
+          "pssKiB": 298686,
+          "managedBytes": 12799568,
+          "nativeBytes": 61684848,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 30000
+        }
+      ],
+      "initialCache": {
+        "files": 0,
+        "bytes": 0
+      },
+      "fixture": {
+        "label": "dense-10000",
+        "rows": 10000,
+        "months": 1,
+        "incomeFen": 125627928,
+        "expenseFen": 376687072,
+        "categories": 10,
+        "noteShape": "unique token, comma, quotes, newline and 64 repeated Chinese characters"
+      },
+      "beforeRounds": {
+        "pssKiB": 267478,
+        "managedBytes": 8514272,
+        "nativeBytes": 38414304,
+        "maxHeapBytes": 201326592
+      },
+      "matchesUnobservedPng": true,
+      "snapshotSha256": "35997f3354c5f4a4f19b7178e0fc833687f7d4faae5df3a5514fcc9ba09cf9ae",
+      "verified": true,
+      "cleanup": {
+        "originalDataPreserved": true,
+        "originalSelectionRestored": true,
+        "cacheRestored": true,
+        "exportCache": {
+          "files": 0,
+          "bytes": 0
+        }
+      },
+      "durationMs": 47627
+    },
+    {
+      "mode": "browse",
+      "run": "export-3-browse",
+      "pid": 9529,
+      "api": 37,
+      "model": "sdk_gphone64_x86_64",
+      "buildType": "debug",
+      "heapIntervalMs": 20,
+      "pssIntervalMs": 50,
+      "dwellMs": 1200,
+      "idleDurationMs": 30000,
+      "samples": [
+        {
+          "round": 1,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 288480,
+              "managedBytes": 31076528,
+              "nativeBytes": 39198080,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1876.634423,
+            "after": {
+              "pssKiB": 281421,
+              "managedBytes": 12807584,
+              "nativeBytes": 46416624,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 36,
+            "pssSamplesDuring": 29,
+            "managedPeakBytes": 32515504,
+            "nativePeakBytes": 46434880,
+            "pssPeakKiB": 295763
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 281689,
+              "managedBytes": 12807584,
+              "nativeBytes": 46383856,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1200.756431,
+            "after": {
+              "pssKiB": 281701,
+              "managedBytes": 12873168,
+              "nativeBytes": 46383904,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 31,
+            "pssSamplesDuring": 16,
+            "managedPeakBytes": 12873168,
+            "nativePeakBytes": 46393216,
+            "pssPeakKiB": 281721
+          },
+          "returnedHome": {
+            "pssKiB": 283265,
+            "managedBytes": 14053008,
+            "nativeBytes": 46709440,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 2,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 283269,
+              "managedBytes": 14118544,
+              "nativeBytes": 46709440,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1589.444183,
+            "after": {
+              "pssKiB": 283201,
+              "managedBytes": 12573680,
+              "nativeBytes": 46339664,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 28,
+            "pssSamplesDuring": 23,
+            "managedPeakBytes": 16003600,
+            "nativePeakBytes": 48270304,
+            "pssPeakKiB": 286769
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 283229,
+              "managedBytes": 12803056,
+              "nativeBytes": 46339408,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1206.870481,
+            "after": {
+              "pssKiB": 282969,
+              "managedBytes": 12835872,
+              "nativeBytes": 46338912,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 33,
+            "pssSamplesDuring": 17,
+            "managedPeakBytes": 12835872,
+            "nativePeakBytes": 46350224,
+            "pssPeakKiB": 283469
+          },
+          "returnedHome": {
+            "pssKiB": 284029,
+            "managedBytes": 14015712,
+            "nativeBytes": 46645840,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 3,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 284045,
+              "managedBytes": 14015712,
+              "nativeBytes": 46645840,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1483.645868,
+            "after": {
+              "pssKiB": 282857,
+              "managedBytes": 12790528,
+              "nativeBytes": 46613264,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 26,
+            "pssSamplesDuring": 24,
+            "managedPeakBytes": 16031824,
+            "nativePeakBytes": 47695664,
+            "pssPeakKiB": 286573
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 282873,
+              "managedBytes": 12856064,
+              "nativeBytes": 46395840,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1215.778238,
+            "after": {
+              "pssKiB": 283113,
+              "managedBytes": 13052720,
+              "nativeBytes": 46391056,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 32,
+            "pssSamplesDuring": 17,
+            "managedPeakBytes": 13052720,
+            "nativePeakBytes": 46405008,
+            "pssPeakKiB": 283133
+          },
+          "returnedHome": {
+            "pssKiB": 284197,
+            "managedBytes": 14232560,
+            "nativeBytes": 46704928,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 4,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 284213,
+              "managedBytes": 14232560,
+              "nativeBytes": 46704928,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1309.329907,
+            "after": {
+              "pssKiB": 282701,
+              "managedBytes": 12319376,
+              "nativeBytes": 46020512,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 24,
+            "pssSamplesDuring": 21,
+            "managedPeakBytes": 18157856,
+            "nativePeakBytes": 49466432,
+            "pssPeakKiB": 288813
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 282817,
+              "managedBytes": 12647056,
+              "nativeBytes": 45968992,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1208.636434,
+            "after": {
+              "pssKiB": 282969,
+              "managedBytes": 12679872,
+              "nativeBytes": 45968592,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 31,
+            "pssSamplesDuring": 16,
+            "managedPeakBytes": 12679872,
+            "nativePeakBytes": 45978112,
+            "pssPeakKiB": 282989
+          },
+          "returnedHome": {
+            "pssKiB": 284237,
+            "managedBytes": 13826944,
+            "nativeBytes": 46274960,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        }
+      ],
+      "idle": [
+        {
+          "pssKiB": 284241,
+          "managedBytes": 13826944,
+          "nativeBytes": 46274304,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 5000
+        },
+        {
+          "pssKiB": 284157,
+          "managedBytes": 13826944,
+          "nativeBytes": 46251024,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 10000
+        },
+        {
+          "pssKiB": 284157,
+          "managedBytes": 13826944,
+          "nativeBytes": 46251024,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 15000
+        },
+        {
+          "pssKiB": 284161,
+          "managedBytes": 13826944,
+          "nativeBytes": 46251024,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 20000
+        },
+        {
+          "pssKiB": 284182,
+          "managedBytes": 13826944,
+          "nativeBytes": 46251024,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 25000
+        },
+        {
+          "pssKiB": 284182,
+          "managedBytes": 13826944,
+          "nativeBytes": 46251024,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 30000
+        }
+      ],
+      "initialCache": {
+        "files": 0,
+        "bytes": 0
+      },
+      "fixture": {
+        "label": "dense-10000",
+        "rows": 10000,
+        "months": 1,
+        "incomeFen": 125627928,
+        "expenseFen": 376687072,
+        "categories": 10,
+        "noteShape": "unique token, comma, quotes, newline and 64 repeated Chinese characters"
+      },
+      "beforeRounds": {
+        "pssKiB": 288462,
+        "managedBytes": 31076528,
+        "nativeBytes": 39198192,
+        "maxHeapBytes": 201326592
+      },
+      "verified": true,
+      "cleanup": {
+        "originalDataPreserved": true,
+        "originalSelectionRestored": true,
+        "cacheRestored": true,
+        "exportCache": {
+          "files": 0,
+          "bytes": 0
+        }
+      },
+      "durationMs": 44596
+    },
+    {
+      "mode": "csv",
+      "run": "export-3-csv",
+      "pid": 9676,
+      "api": 37,
+      "model": "sdk_gphone64_x86_64",
+      "buildType": "debug",
+      "heapIntervalMs": 20,
+      "pssIntervalMs": 50,
+      "dwellMs": 1200,
+      "idleDurationMs": 30000,
+      "samples": [
+        {
+          "round": 1,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 289449,
+              "managedBytes": 30883984,
+              "nativeBytes": 39230896,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1704.294265,
+            "after": {
+              "pssKiB": 282220,
+              "managedBytes": 12314960,
+              "nativeBytes": 46441056,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 35,
+            "pssSamplesDuring": 25,
+            "managedPeakBytes": 32753376,
+            "nativePeakBytes": 46619824,
+            "pssPeakKiB": 297248
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 282244,
+              "managedBytes": 12544336,
+              "nativeBytes": 46415808,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 282135,
+              "managedBytes": 14084304,
+              "nativeBytes": 42442128,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 2828099,
+            "readyMs": 270.250572,
+            "afterCancel": {
+              "pssKiB": 282176,
+              "managedBytes": 14117072,
+              "nativeBytes": 42444400,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1207.177291,
+            "after": {
+              "pssKiB": 282156,
+              "managedBytes": 14149840,
+              "nativeBytes": 42434352,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 30,
+            "pssSamplesDuring": 17,
+            "managedPeakBytes": 18561392,
+            "nativePeakBytes": 48152800,
+            "pssPeakKiB": 286219
+          },
+          "returnedHome": {
+            "pssKiB": 283500,
+            "managedBytes": 15493520,
+            "nativeBytes": 42759744,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 2,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 283512,
+              "managedBytes": 15493520,
+              "nativeBytes": 42759744,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1386.215023,
+            "after": {
+              "pssKiB": 283968,
+              "managedBytes": 13339168,
+              "nativeBytes": 46206592,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 27,
+            "pssSamplesDuring": 23,
+            "managedPeakBytes": 17837776,
+            "nativePeakBytes": 46223680,
+            "pssPeakKiB": 287684
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 284208,
+              "managedBytes": 13339168,
+              "nativeBytes": 46206592,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 286892,
+              "managedBytes": 18454592,
+              "nativeBytes": 42655120,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 2828099,
+            "readyMs": 212.965599,
+            "afterCancel": {
+              "pssKiB": 286928,
+              "managedBytes": 18487360,
+              "nativeBytes": 42655600,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1209.067344,
+            "after": {
+              "pssKiB": 286392,
+              "managedBytes": 18487360,
+              "nativeBytes": 42645984,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 31,
+            "pssSamplesDuring": 17,
+            "managedPeakBytes": 18487360,
+            "nativePeakBytes": 47603648,
+            "pssPeakKiB": 289780
+          },
+          "returnedHome": {
+            "pssKiB": 279308,
+            "managedBytes": 9988160,
+            "nativeBytes": 43673360,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 3,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 279316,
+              "managedBytes": 9988160,
+              "nativeBytes": 43673360,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1247.689032,
+            "after": {
+              "pssKiB": 285778,
+              "managedBytes": 15658384,
+              "nativeBytes": 46632080,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 24,
+            "pssSamplesDuring": 20,
+            "managedPeakBytes": 15658384,
+            "nativePeakBytes": 46986784,
+            "pssPeakKiB": 285778
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 285904,
+              "managedBytes": 15887760,
+              "nativeBytes": 46614880,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 280476,
+              "managedBytes": 11598256,
+              "nativeBytes": 43030736,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 2828099,
+            "readyMs": 187.89536,
+            "afterCancel": {
+              "pssKiB": 280512,
+              "managedBytes": 11631024,
+              "nativeBytes": 43031072,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1201.926093,
+            "after": {
+              "pssKiB": 280484,
+              "managedBytes": 11631024,
+              "nativeBytes": 43021696,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 32,
+            "pssSamplesDuring": 17,
+            "managedPeakBytes": 21577280,
+            "nativePeakBytes": 48204400,
+            "pssPeakKiB": 293336
+          },
+          "returnedHome": {
+            "pssKiB": 282716,
+            "managedBytes": 12909168,
+            "nativeBytes": 44617824,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        },
+        {
+          "round": 4,
+          "browse": {
+            "phase": "browseReport",
+            "before": {
+              "pssKiB": 282720,
+              "managedBytes": 12909168,
+              "nativeBytes": 44617824,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1169.567958,
+            "after": {
+              "pssKiB": 289728,
+              "managedBytes": 18673616,
+              "nativeBytes": 47563168,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 22,
+            "pssSamplesDuring": 19,
+            "managedPeakBytes": 18673616,
+            "nativePeakBytes": 48140992,
+            "pssPeakKiB": 289728
+          },
+          "action": {
+            "phase": "action",
+            "before": {
+              "pssKiB": 289972,
+              "managedBytes": 18673616,
+              "nativeBytes": 47563168,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotReady": {
+              "pssKiB": 287740,
+              "managedBytes": 17836832,
+              "nativeBytes": 43772672,
+              "maxHeapBytes": 201326592
+            },
+            "snapshotBytes": 2828099,
+            "readyMs": 179.954341,
+            "afterCancel": {
+              "pssKiB": 287776,
+              "managedBytes": 17869600,
+              "nativeBytes": 43774560,
+              "maxHeapBytes": 201326592
+            },
+            "elapsedMs": 1202.882119,
+            "after": {
+              "pssKiB": 287748,
+              "managedBytes": 17869600,
+              "nativeBytes": 43753408,
+              "maxHeapBytes": 201326592
+            },
+            "heapSamples": 32,
+            "pssSamplesDuring": 16,
+            "managedPeakBytes": 18706432,
+            "nativePeakBytes": 48780448,
+            "pssPeakKiB": 290352
+          },
+          "returnedHome": {
+            "pssKiB": 289816,
+            "managedBytes": 19180512,
+            "nativeBytes": 45353936,
+            "maxHeapBytes": 201326592
+          },
+          "cacheAfter": {
+            "files": 0,
+            "bytes": 0
+          }
+        }
+      ],
+      "idle": [
+        {
+          "pssKiB": 289824,
+          "managedBytes": 19180512,
+          "nativeBytes": 45353280,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 5000
+        },
+        {
+          "pssKiB": 289728,
+          "managedBytes": 19180512,
+          "nativeBytes": 45330000,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 10000
+        },
+        {
+          "pssKiB": 289712,
+          "managedBytes": 19180512,
+          "nativeBytes": 45322224,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 15000
+        },
+        {
+          "pssKiB": 289712,
+          "managedBytes": 19180512,
+          "nativeBytes": 45322224,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 20000
+        },
+        {
+          "pssKiB": 289781,
+          "managedBytes": 19180512,
+          "nativeBytes": 45322224,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 25000
+        },
+        {
+          "pssKiB": 289785,
+          "managedBytes": 19180512,
+          "nativeBytes": 45322224,
+          "maxHeapBytes": 201326592,
+          "waitedMs": 30000
+        }
+      ],
+      "initialCache": {
+        "files": 0,
+        "bytes": 0
+      },
+      "fixture": {
+        "label": "dense-10000",
+        "rows": 10000,
+        "months": 1,
+        "incomeFen": 125627928,
+        "expenseFen": 376687072,
+        "categories": 10,
+        "noteShape": "unique token, comma, quotes, newline and 64 repeated Chinese characters"
+      },
+      "beforeRounds": {
+        "pssKiB": 289435,
+        "managedBytes": 30883984,
+        "nativeBytes": 39230880,
+        "maxHeapBytes": 201326592
+      },
+      "csvRowsVerified": 10000,
+      "snapshotSha256": "7ca8ccc9913333b7e9d3dcdbdee29b9a964b2698c3ee8caef709508ff4fdb6f8",
+      "verified": true,
+      "cleanup": {
+        "originalDataPreserved": true,
+        "originalSelectionRestored": true,
+        "cacheRestored": true,
+        "exportCache": {
+          "files": 0,
+          "bytes": 0
+        }
+      },
+      "durationMs": 43998
+    }
+  ],
+  "failures": [],
+  "summary": {
+    "browse": {
+      "first": {
+        "samples": 3,
+        "nativePeakIncreaseBytesMedian": 9360,
+        "pssPeakIncreaseKiBMedian": 184
+      },
+      "warm": {
+        "samples": 9,
+        "nativePeakIncreaseBytesMedian": 9168,
+        "pssPeakIncreaseKiBMedian": 272
+      },
+      "idlePssVsBeforeRoundsKiBMedian": 132,
+      "idlePssVsLastHomeKiBMedian": -55
+    },
+    "csv": {
+      "first": {
+        "samples": 3,
+        "nativePeakIncreaseBytesMedian": 1789328,
+        "pssPeakIncreaseKiBMedian": 5383
+      },
+      "warm": {
+        "samples": 9,
+        "nativePeakIncreaseBytesMedian": 1958416,
+        "pssPeakIncreaseKiBMedian": 8504
+      },
+      "idlePssVsBeforeRoundsKiBMedian": 350,
+      "idlePssVsLastHomeKiBMedian": -31,
+      "nativeAfterCancelVsBeforeBytesMedian": -3441600,
+      "pssAfterCancelVsBeforeKiBMedian": 1288,
+      "readyMsMedian": 169.674548,
+      "snapshotBytes": 2828099
+    },
+    "png": {
+      "first": {
+        "samples": 3,
+        "nativePeakIncreaseBytesMedian": 16578224,
+        "pssPeakIncreaseKiBMedian": 16546
+      },
+      "warm": {
+        "samples": 9,
+        "nativePeakIncreaseBytesMedian": 14404864,
+        "pssPeakIncreaseKiBMedian": 14240
+      },
+      "idlePssVsBeforeRoundsKiBMedian": 12029,
+      "idlePssVsLastHomeKiBMedian": -37,
+      "nativeAfterCancelVsBeforeBytesMedian": 14068784,
+      "pssAfterCancelVsBeforeKiBMedian": 14236,
+      "readyMsMedian": 259.614078,
+      "snapshotBytes": 352844,
+      "bitmap": {
+        "width": 1080,
+        "height": 3252,
+        "allocationBytes": 14048640
+      },
+      "stageDeltasFromBeforeBitmap": {
+        "BEFORE_BITMAP": {
+          "nativeBytesMedian": 0,
+          "pssKiBMedian": 0
+        },
+        "BITMAP_CREATED": {
+          "nativeBytesMedian": 14049648,
+          "pssKiBMedian": 8
+        },
+        "BEFORE_ENCODING": {
+          "nativeBytesMedian": 14060608,
+          "pssKiBMedian": 13756
+        },
+        "ENCODED": {
+          "nativeBytesMedian": 14059424,
+          "pssKiBMedian": 13912
+        },
+        "BITMAP_RECYCLED": {
+          "nativeBytesMedian": 14059424,
+          "pssKiBMedian": 13916
+        }
+      }
+    }
+  }
+}

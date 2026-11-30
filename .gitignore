@@ -1,0 +1,37 @@
+# Gradle and Android build outputs
+.gradle/
+.kotlin/
+**/build/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Machine-specific Android Studio / SDK configuration
+local.properties
+.idea/**
+!.idea/codeStyles/
+!.idea/codeStyles/Project.xml
+*.iml
+
+# Local secrets and signing materials
+.env
+.env.*
+!.env.example
+key.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Generated and OS files
+*.apk
+*.aab
+*.hprof
+.DS_Store
+Thumbs.db
+
+# Python audit-tool cache
+__pycache__/

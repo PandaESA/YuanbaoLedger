@@ -1,0 +1,389 @@
+{
+  "date": "2026-11-24",
+  "baselineCommit": "<private-development-baseline-34>",
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "kotlin": "2.0.21",
+    "jdk": 17
+  },
+  "debugApkSha256": "8bc907461f21d743e25063b08045986154a534fc20b44d340d3f187bed99f934",
+  "debugTestApkSha256": "4ad90f0ed543e14670ec7f6216d0889ff587a1378dc435f65d1ea78285f4e170",
+  "unitTests": {
+    "debug": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "release": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "scope": "Dedicated Debug emulators, native month report with three transactions, independent test DocumentsProvider",
+  "devices": [
+    {
+      "timestamp": "2026-11-24T05:10:07.480732+00:00",
+      "avd": "AndroidLedger_Index_API28",
+      "serial": "emulator-5568",
+      "api": "28",
+      "cases": [
+        {
+          "format": "png",
+          "mode": "early",
+          "worker_event": "PAUSED|DefaultDispatcher-worker-4|25",
+          "pid_before": "32627",
+          "pid_after": "761",
+          "provider_pid": "27718",
+          "breakpoint": {
+            "type": "com.yuanbao.ledger.ui.ExportSnapshotFile",
+            "method": "create",
+            "line": 25
+          },
+          "original_task": {
+            "record": "8fae2ea",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 231
+          },
+          "kill_method": "am kill",
+          "stopped_with_saved_state": true,
+          "staging_bytes": 0,
+          "staging_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "same_task": true,
+          "old_pid_disappeared": true,
+          "snapshot_published_before_kill": false,
+          "feedback": "图片生成已中断，请重新导出",
+          "retry_and_cancel_passed": false,
+          "image": {
+            "width": 1080,
+            "height": 3082
+          },
+          "data_rows": 3,
+          "retry_target": {
+            "id": "doc-151e8551-8b01-4107-ac8f-ededb0a6a8a8",
+            "mode": "normal",
+            "size": 241570,
+            "exists": true,
+            "deleted": false,
+            "blocked": false,
+            "opens": 1,
+            "active": 0,
+            "releases": 1,
+            "writes": 30,
+            "sha256": "9052f13c06d5f79d8ddfe87b7aa2ae1c3e3ec51d00e4679df81e85623acce2f7"
+          },
+          "own_cache_cleaned": true,
+          "target": null,
+          "passed": true
+        },
+        {
+          "format": "png",
+          "mode": "partial",
+          "worker_event": "PAUSED|DefaultDispatcher-worker-1|29",
+          "pid_before": "1101",
+          "pid_after": "1840",
+          "provider_pid": "27718",
+          "breakpoint": {
+            "type": "com.yuanbao.ledger.ui.ExportSnapshotFile",
+            "method": "create",
+            "line": 29
+          },
+          "original_task": {
+            "record": "674322a",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 232
+          },
+          "kill_method": "am kill",
+          "stopped_with_saved_state": true,
+          "staging_bytes": 241570,
+          "staging_sha256": "9052f13c06d5f79d8ddfe87b7aa2ae1c3e3ec51d00e4679df81e85623acce2f7",
+          "same_task": true,
+          "old_pid_disappeared": true,
+          "snapshot_published_before_kill": false,
+          "feedback": "图片生成已中断，请重新导出",
+          "retry_and_cancel_passed": false,
+          "image": {
+            "width": 1080,
+            "height": 3082
+          },
+          "data_rows": 3,
+          "retry_target": {
+            "id": "doc-f34bc5fd-0b3b-4e45-aa5c-97a928106fa0",
+            "mode": "normal",
+            "size": 241570,
+            "exists": true,
+            "deleted": false,
+            "blocked": false,
+            "opens": 1,
+            "active": 0,
+            "releases": 1,
+            "writes": 30,
+            "sha256": "9052f13c06d5f79d8ddfe87b7aa2ae1c3e3ec51d00e4679df81e85623acce2f7"
+          },
+          "own_cache_cleaned": true,
+          "target": null,
+          "passed": true
+        },
+        {
+          "format": "png",
+          "mode": "completed",
+          "worker_event": "PAUSED|DefaultDispatcher-worker-1|29",
+          "pid_before": "2367",
+          "pid_after": "3159",
+          "provider_pid": "27718",
+          "breakpoint": {
+            "type": "com.yuanbao.ledger.ui.ExportSnapshotFile",
+            "method": "create",
+            "line": 29
+          },
+          "original_task": {
+            "record": "e05c355",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 233
+          },
+          "kill_method": "am kill",
+          "stopped_with_saved_state": true,
+          "staging_bytes": 241570,
+          "staging_sha256": "9052f13c06d5f79d8ddfe87b7aa2ae1c3e3ec51d00e4679df81e85623acce2f7",
+          "same_task": true,
+          "old_pid_disappeared": true,
+          "snapshot_published_before_kill": true,
+          "feedback": "报告图片已保存",
+          "retry_and_cancel_passed": false,
+          "image": {
+            "width": 1080,
+            "height": 3082
+          },
+          "data_rows": 3,
+          "retry_target": null,
+          "own_cache_cleaned": true,
+          "target": {
+            "id": "doc-174c4642-2b2a-49c9-9d5a-e914e58b7ce7",
+            "mode": "normal",
+            "size": 241570,
+            "exists": true,
+            "deleted": false,
+            "blocked": false,
+            "opens": 1,
+            "active": 0,
+            "releases": 1,
+            "writes": 30,
+            "sha256": "9052f13c06d5f79d8ddfe87b7aa2ae1c3e3ec51d00e4679df81e85623acce2f7"
+          },
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "report_fixture": {
+        "originalLedgerId": 1,
+        "fixtureLedgerId": 64,
+        "rows": 3,
+        "month": "2026-11",
+        "incomeInFen": 40000,
+        "expenseInFen": 15000
+      },
+      "report_fixture_cleanup": {
+        "markerFound": true,
+        "restoredLedgerId": 1,
+        "removedLedgers": 2
+      },
+      "instrumentedRegressionPassed": [
+        "restoredGenerationNeverDeletesFilesOutsideItsOwnCacheDirectory",
+        "pngRotationDuringRenderingPreservesOneWriterAndItsBytes",
+        "interruptedPngGenerationRemovesItsPartialSnapshot",
+        "completedCsvRestoresFromAnOlderPreparingCheckpointWithoutRequery",
+        "completedPngRestoresItsShareActionWithoutRenderingAgain",
+        "pngRenderFailureRemovesPartialOutputAndAllowsRetry",
+        "interruptedCsvGenerationRemovesItsPartialSnapshot",
+        "csvRotationDuringQueryPreservesOneGenerationAndTheOriginalRows",
+        "completedPngRestoresItsSaveActionWithoutRenderingAgain",
+        "csvQueryFailureCleansItsOperationAndAllowsRetry",
+        "interruptedStagedCsvIsCleanedAndCanBeRetried",
+        "interruptedStagedPngIsCleanedAndCanBeRetried"
+      ]
+    },
+    {
+      "timestamp": "2026-11-24T05:10:58.999168+00:00",
+      "avd": "CsvReadClean",
+      "serial": "emulator-5564",
+      "api": "37",
+      "cases": [
+        {
+          "format": "png",
+          "mode": "early",
+          "worker_event": "PAUSED|DefaultDispatcher-worker-2|25",
+          "pid_before": "27666",
+          "pid_after": "28132",
+          "provider_pid": "23865",
+          "breakpoint": {
+            "type": "com.yuanbao.ledger.ui.ExportSnapshotFile",
+            "method": "create",
+            "line": 25
+          },
+          "original_task": {
+            "record": "148375834",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 706
+          },
+          "kill_method": "am kill",
+          "stopped_with_saved_state": true,
+          "staging_bytes": 0,
+          "staging_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "same_task": true,
+          "old_pid_disappeared": true,
+          "snapshot_published_before_kill": false,
+          "feedback": "图片生成已中断，请重新导出",
+          "retry_and_cancel_passed": false,
+          "image": {
+            "width": 1080,
+            "height": 3082
+          },
+          "data_rows": 3,
+          "retry_target": {
+            "id": "doc-e9a14f85-ba74-45a3-a7f7-87ea3c98829c",
+            "mode": "normal",
+            "size": 245793,
+            "exists": true,
+            "deleted": false,
+            "blocked": false,
+            "opens": 1,
+            "active": 0,
+            "releases": 1,
+            "writes": 31,
+            "sha256": "c1f31b8bc555f523f13226597d884f53b2da4748d818c6707d64ee7fe85770a9"
+          },
+          "own_cache_cleaned": true,
+          "target": null,
+          "passed": true
+        },
+        {
+          "format": "png",
+          "mode": "partial",
+          "worker_event": "PAUSED|DefaultDispatcher-worker-1|29",
+          "pid_before": "28442",
+          "pid_after": "28880",
+          "provider_pid": "23865",
+          "breakpoint": {
+            "type": "com.yuanbao.ledger.ui.ExportSnapshotFile",
+            "method": "create",
+            "line": 29
+          },
+          "original_task": {
+            "record": "177939107",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 707
+          },
+          "kill_method": "am kill",
+          "stopped_with_saved_state": true,
+          "staging_bytes": 245793,
+          "staging_sha256": "c1f31b8bc555f523f13226597d884f53b2da4748d818c6707d64ee7fe85770a9",
+          "same_task": true,
+          "old_pid_disappeared": true,
+          "snapshot_published_before_kill": false,
+          "feedback": "图片生成已中断，请重新导出",
+          "retry_and_cancel_passed": false,
+          "image": {
+            "width": 1080,
+            "height": 3082
+          },
+          "data_rows": 3,
+          "retry_target": {
+            "id": "doc-eb06eac6-3f2c-4c11-aa23-dad78e752ff0",
+            "mode": "normal",
+            "size": 245793,
+            "exists": true,
+            "deleted": false,
+            "blocked": false,
+            "opens": 1,
+            "active": 0,
+            "releases": 1,
+            "writes": 31,
+            "sha256": "c1f31b8bc555f523f13226597d884f53b2da4748d818c6707d64ee7fe85770a9"
+          },
+          "own_cache_cleaned": true,
+          "target": null,
+          "passed": true
+        },
+        {
+          "format": "png",
+          "mode": "completed",
+          "worker_event": "PAUSED|DefaultDispatcher-worker-3|29",
+          "pid_before": "29188",
+          "pid_after": "29648",
+          "provider_pid": "23865",
+          "breakpoint": {
+            "type": "com.yuanbao.ledger.ui.ExportSnapshotFile",
+            "method": "create",
+            "line": 29
+          },
+          "original_task": {
+            "record": "13265019",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 708
+          },
+          "kill_method": "am kill",
+          "stopped_with_saved_state": true,
+          "staging_bytes": 245793,
+          "staging_sha256": "c1f31b8bc555f523f13226597d884f53b2da4748d818c6707d64ee7fe85770a9",
+          "same_task": true,
+          "old_pid_disappeared": true,
+          "snapshot_published_before_kill": true,
+          "feedback": "报告图片已保存",
+          "retry_and_cancel_passed": false,
+          "image": {
+            "width": 1080,
+            "height": 3082
+          },
+          "data_rows": 3,
+          "retry_target": null,
+          "own_cache_cleaned": true,
+          "target": {
+            "id": "doc-04bf666d-5d28-4021-b8e8-fa0aec75c45f",
+            "mode": "normal",
+            "size": 245793,
+            "exists": true,
+            "deleted": false,
+            "blocked": false,
+            "opens": 1,
+            "active": 0,
+            "releases": 1,
+            "writes": 31,
+            "sha256": "c1f31b8bc555f523f13226597d884f53b2da4748d818c6707d64ee7fe85770a9"
+          },
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "report_fixture": {
+        "originalLedgerId": 1,
+        "fixtureLedgerId": 182,
+        "rows": 3,
+        "month": "2026-11",
+        "incomeInFen": 40000,
+        "expenseInFen": 15000
+      },
+      "report_fixture_cleanup": {
+        "markerFound": true,
+        "restoredLedgerId": 1,
+        "removedLedgers": 2
+      },
+      "instrumentedRegressionPassed": [
+        "restoredGenerationNeverDeletesFilesOutsideItsOwnCacheDirectory",
+        "pngRotationDuringRenderingPreservesOneWriterAndItsBytes",
+        "interruptedPngGenerationRemovesItsPartialSnapshot",
+        "completedCsvRestoresFromAnOlderPreparingCheckpointWithoutRequery",
+        "completedPngRestoresItsShareActionWithoutRenderingAgain",
+        "pngRenderFailureRemovesPartialOutputAndAllowsRetry",
+        "interruptedCsvGenerationRemovesItsPartialSnapshot",
+        "csvRotationDuringQueryPreservesOneGenerationAndTheOriginalRows",
+        "completedPngRestoresItsSaveActionWithoutRenderingAgain",
+        "csvQueryFailureCleansItsOperationAndAllowsRetry",
+        "interruptedStagedCsvIsCleanedAndCanBeRetried",
+        "interruptedStagedPngIsCleanedAndCanBeRetried"
+      ]
+    }
+  ]
+}

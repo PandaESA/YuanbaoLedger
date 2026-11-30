@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-23",
+  "baselineCommit": "<private-development-baseline-10>",
+  "fixture": {
+    "currency": "CNY",
+    "expenseInMinorUnits": 12575,
+    "incomeInMinorUnits": 40000
+  },
+  "build": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "kotlin": "2.0.21",
+    "jdk": 17,
+    "debugApkSha256": "e644b6eb10d9daba63848c737899ae931e21cb94b9449f058de22027a1454e93",
+    "debugTestApkSha256": "5f0e841e67d5f08f4b76c76d44b12c06552605e4659423dd5d8ce44707105bc6",
+    "unitTests": {
+      "debug": {
+        "tests": 43,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "release": {
+        "tests": 43,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    }
+  },
+  "instrumentedTests": [
+    {
+      "api": 28,
+      "android": "9",
+      "avd": "AndroidLedger_Index_API28",
+      "passed": [
+        "pendingDocumentCancellationSurvivesActivityRecreation",
+        "recreatedCallerSavesOriginalPngToRealDownloadsDocument",
+        "cancellingShareAfterCallerRecreationKeepsTheSnapshotAndRestoresButtons",
+        "unsharedReportCannotBeOpenedByTheReceivingUid",
+        "chooserAndReceiverRotationPreserveOneReadOnlyOriginalAttachment",
+        "recreatedActivitySavesAllSelectedLedgerRowsToRealDocument",
+        "backupIncludesSourceSettingsAndAssetsAfterFilePickerRecreation",
+        "recreatedActivityCancelsSelectionAndAllowsRetry"
+      ],
+      "evidence": {
+        "nativeReportCancel": {
+          "pickerPackage": "com.android.documentsui",
+          "month": "2026-11",
+          "callerRecreated": true,
+          "destinationCreated": false,
+          "retryGeneratedOneSnapshot": true,
+          "cacheRestored": true
+        },
+        "nativeReportSave": {
+          "pickerPackage": "com.android.documentsui",
+          "month": "2026-11",
+          "callerRecreated": true,
+          "sourceSha256": "791561189f4c885269d224fbdd86ace70a37dd703351d8f635eb353743b33465",
+          "savedSha256": "791561189f4c885269d224fbdd86ace70a37dd703351d8f635eb353743b33465",
+          "bytes": 243248,
+          "width": 1080,
+          "height": 3082,
+          "cacheRestored": true
+        },
+        "nativeShareCancel": {
+          "chooserPackage": "android",
+          "callerRecreated": true,
+          "snapshotSha256": "e9a98e454efc219eb4f8cf8efacde657438f7c51e544c1b8d0403ac6bdbf9196",
+          "snapshotRetainedForSharing": true,
+          "receiverLaunched": false,
+          "explicitRetryGeneratedOneSnapshot": true
+        },
+        "nativeShareReceipt": {
+          "chooserPackage": "android",
+          "senderPid": 8995,
+          "senderUid": 10086,
+          "receiverPid": 9268,
+          "receiverUid": 10087,
+          "receiptCount": 1,
+          "receiverCreations": 2,
+          "sourceSha256": "3286131f8640c24ff47affba643db4810a094f1fae055e736268c61acb5883ff",
+          "receivedSha256": "3286131f8640c24ff47affba643db4810a094f1fae055e736268c61acb5883ff",
+          "bytes": 243234,
+          "width": 1080,
+          "height": 3082,
+          "mime": "image/png",
+          "clipMatches": true,
+          "readGranted": true,
+          "writeDenied": true,
+          "readRevokedAfterFinish": true
+        }
+      }
+    },
+    {
+      "api": 37,
+      "android": "17",
+      "avd": "CsvReadClean",
+      "passed": [
+        "pendingDocumentCancellationSurvivesActivityRecreation",
+        "recreatedCallerSavesOriginalPngToRealDownloadsDocument",
+        "cancellingShareAfterCallerRecreationKeepsTheSnapshotAndRestoresButtons",
+        "unsharedReportCannotBeOpenedByTheReceivingUid",
+        "chooserAndReceiverRotationPreserveOneReadOnlyOriginalAttachment",
+        "recreatedActivitySavesAllSelectedLedgerRowsToRealDocument",
+        "backupIncludesSourceSettingsAndAssetsAfterFilePickerRecreation",
+        "recreatedActivityCancelsSelectionAndAllowsRetry"
+      ],
+      "evidence": {
+        "nativeReportCancel": {
+          "pickerPackage": "com.google.android.documentsui",
+          "month": "2026-11",
+          "callerRecreated": true,
+          "destinationCreated": false,
+          "retryGeneratedOneSnapshot": true,
+          "cacheRestored": true
+        },
+        "nativeReportSave": {
+          "pickerPackage": "com.google.android.documentsui",
+          "month": "2026-11",
+          "callerRecreated": true,
+          "sourceSha256": "4b73ab8dfdb9b2dbf5b1499931a51ace0fdc95807d555734b57547866fd81943",
+          "savedSha256": "4b73ab8dfdb9b2dbf5b1499931a51ace0fdc95807d555734b57547866fd81943",
+          "bytes": 247742,
+          "width": 1080,
+          "height": 3082,
+          "cacheRestored": true
+        },
+        "nativeShareCancel": {
+          "chooserPackage": "com.android.intentresolver",
+          "callerRecreated": true,
+          "snapshotSha256": "b24adf37933ef6d70b87bfea712854d472957abbe8660f5ba9d7d76064a4e84a",
+          "snapshotRetainedForSharing": true,
+          "receiverLaunched": false,
+          "explicitRetryGeneratedOneSnapshot": true
+        },
+        "nativeShareReceipt": {
+          "chooserPackage": "com.android.intentresolver",
+          "senderPid": 9271,
+          "senderUid": 10235,
+          "receiverPid": 9563,
+          "receiverUid": 10236,
+          "receiptCount": 1,
+          "receiverCreations": 2,
+          "sourceSha256": "3a93135a3f461f30a16bf353de8b101f25d2025cdf52da9b59806a7bb7fb28ea",
+          "receivedSha256": "3a93135a3f461f30a16bf353de8b101f25d2025cdf52da9b59806a7bb7fb28ea",
+          "bytes": 248055,
+          "width": 1080,
+          "height": 3082,
+          "mime": "image/png",
+          "clipMatches": true,
+          "readGranted": true,
+          "writeDenied": true,
+          "readRevokedAfterFinish": true
+        }
+      }
+    }
+  ],
+  "scope": {
+    "callerActivityRecreation": true,
+    "callerProcessReclamationOnApi28": false,
+    "thirdPartyReceiver": false,
+    "physicalDevice": false
+  }
+}

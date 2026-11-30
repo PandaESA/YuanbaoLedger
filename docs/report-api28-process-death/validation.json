@@ -1,0 +1,451 @@
+{
+  "date": "2026-11-24",
+  "baselineCommit": "<private-development-baseline-36>",
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "kotlin": "2.0.21",
+    "jdk": 17
+  },
+  "debugApkSha256": "8bc907461f21d743e25063b08045986154a534fc20b44d340d3f187bed99f934",
+  "debugTestApkSha256": "d61c6cfee2263edcf8eb78dffcd4a3075d97ac349d2e5d629f0ebb049e3db9b8",
+  "unitTests": {
+    "debug": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "release": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "devices": [
+    {
+      "api": 28,
+      "totalPassed": 5,
+      "picker": {
+        "timestamp": "2026-11-24T01:31:40.671138+00:00",
+        "avd": "AndroidLedger_Index_API28",
+        "serial": "emulator-5568",
+        "api": "28",
+        "cases": [
+          {
+            "mode": "save",
+            "month": "2026-10",
+            "pid_before": "9066",
+            "pid_after": "9745",
+            "kill_method": "am kill",
+            "original_task": {
+              "record": "cb5e903",
+              "component": "com.android.documentsui/.picker.PickActivity",
+              "task": 145
+            },
+            "same_system_task": true,
+            "stopped_with_saved_state": true,
+            "old_pid_disappeared": true,
+            "pending_png_sha256": "5ed8b647db8b433ce900c827d46ffc18553e56e767c9c65a072b19f965649835",
+            "pending_png_removed": true,
+            "scroll_and_route_restored": true,
+            "buttons_enabled": true,
+            "saved_png_sha256": "5ed8b647db8b433ce900c827d46ffc18553e56e767c9c65a072b19f965649835",
+            "saved_png_bytes": 194006,
+            "destination_created": true
+          },
+          {
+            "mode": "cancel",
+            "month": "2026-10",
+            "pid_before": "9868",
+            "pid_after": "10527",
+            "kill_method": "am kill",
+            "original_task": {
+              "record": "26e41ec",
+              "component": "com.android.documentsui/.picker.PickActivity",
+              "task": 146
+            },
+            "same_system_task": true,
+            "stopped_with_saved_state": true,
+            "old_pid_disappeared": true,
+            "pending_png_sha256": "5ed8b647db8b433ce900c827d46ffc18553e56e767c9c65a072b19f965649835",
+            "pending_png_removed": true,
+            "scroll_and_route_restored": true,
+            "buttons_enabled": true,
+            "destination_created": false
+          }
+        ],
+        "passed": true
+      },
+      "share": {
+        "timestamp": "2026-11-24T01:29:48.080741+00:00",
+        "avd": "AndroidLedger_Index_API28",
+        "serial": "emulator-5568",
+        "api": "28",
+        "cases": [
+          {
+            "mode": "chooser-cancel",
+            "month": "2026-10",
+            "pid_before": "6279",
+            "pid_after": "7016",
+            "receiver_pid": "6249",
+            "kill_method": "am kill",
+            "source_sha256": "5ed8b647db8b433ce900c827d46ffc18553e56e767c9c65a072b19f965649835",
+            "stopped_with_saved_state": true,
+            "old_pid_disappeared": true,
+            "opaque_settings_cover": true,
+            "original_task": {
+              "record": "5c1128c",
+              "component": "android/com.android.internal.app.ChooserActivity",
+              "task": 138
+            },
+            "same_system_task": true,
+            "received_before": null,
+            "received_after": null,
+            "permission_after_return": {
+              "uid": 10087,
+              "pid": 6249,
+              "readGranted": false,
+              "writeGranted": false,
+              "readable": false,
+              "writeDenied": true
+            },
+            "no_duplicate_generation_or_chooser": true,
+            "buttons_enabled": true,
+            "passed": true,
+            "audit_snapshot_removed_after_grant_check": true
+          },
+          {
+            "mode": "chooser-receive",
+            "month": "2026-10",
+            "pid_before": "7250",
+            "pid_after": "7847",
+            "receiver_pid": "6249",
+            "kill_method": "am kill",
+            "source_sha256": "5ed8b647db8b433ce900c827d46ffc18553e56e767c9c65a072b19f965649835",
+            "stopped_with_saved_state": true,
+            "old_pid_disappeared": true,
+            "opaque_settings_cover": true,
+            "original_task": {
+              "record": "37e07c7",
+              "component": "android/com.android.internal.app.ChooserActivity",
+              "task": 140
+            },
+            "same_system_task": true,
+            "received_before": null,
+            "received_after": {
+              "uid": 10087,
+              "pid": 6249,
+              "readGranted": true,
+              "writeGranted": false,
+              "readable": true,
+              "bytes": 194006,
+              "sha256": "5ed8b647db8b433ce900c827d46ffc18553e56e767c9c65a072b19f965649835",
+              "width": 1080,
+              "height": 3082,
+              "writeDenied": true,
+              "launches": 1,
+              "creations": 1,
+              "action": "android.intent.action.SEND",
+              "mime": "image/png",
+              "flags": 453509121,
+              "clipMatches": true
+            },
+            "permission_after_return": {
+              "uid": 10087,
+              "pid": 6249,
+              "readGranted": false,
+              "writeGranted": false,
+              "readable": false,
+              "writeDenied": true
+            },
+            "no_duplicate_generation_or_chooser": true,
+            "buttons_enabled": true,
+            "passed": true,
+            "audit_snapshot_removed_after_grant_check": true
+          },
+          {
+            "mode": "receiver-return",
+            "month": "2026-10",
+            "pid_before": "8146",
+            "pid_after": "8803",
+            "receiver_pid": "6249",
+            "kill_method": "am kill",
+            "source_sha256": "5ed8b647db8b433ce900c827d46ffc18553e56e767c9c65a072b19f965649835",
+            "stopped_with_saved_state": true,
+            "old_pid_disappeared": true,
+            "opaque_settings_cover": false,
+            "original_task": {
+              "record": "f577601",
+              "component": "com.yuanbao.ledger.test/com.yuanbao.ledger.testing.ShareReceiverActivity",
+              "task": 144
+            },
+            "same_system_task": true,
+            "received_before": {
+              "uid": 10087,
+              "pid": 6249,
+              "readGranted": true,
+              "writeGranted": false,
+              "readable": true,
+              "bytes": 194006,
+              "sha256": "5ed8b647db8b433ce900c827d46ffc18553e56e767c9c65a072b19f965649835",
+              "width": 1080,
+              "height": 3082,
+              "writeDenied": true,
+              "launches": 1,
+              "creations": 1,
+              "action": "android.intent.action.SEND",
+              "mime": "image/png",
+              "flags": 453509121,
+              "clipMatches": true
+            },
+            "received_after": {
+              "uid": 10087,
+              "pid": 6249,
+              "readGranted": true,
+              "writeGranted": false,
+              "readable": true,
+              "bytes": 194006,
+              "sha256": "5ed8b647db8b433ce900c827d46ffc18553e56e767c9c65a072b19f965649835",
+              "width": 1080,
+              "height": 3082,
+              "writeDenied": true,
+              "launches": 1,
+              "creations": 1,
+              "action": "android.intent.action.SEND",
+              "mime": "image/png",
+              "flags": 453509121,
+              "clipMatches": true
+            },
+            "permission_after_return": {
+              "uid": 10087,
+              "pid": 6249,
+              "readGranted": false,
+              "writeGranted": false,
+              "readable": false,
+              "writeDenied": true
+            },
+            "no_duplicate_generation_or_chooser": true,
+            "buttons_enabled": true,
+            "passed": true,
+            "audit_snapshot_removed_after_grant_check": true
+          }
+        ],
+        "passed": true
+      }
+    },
+    {
+      "api": 37,
+      "totalPassed": 5,
+      "picker": {
+        "timestamp": "2026-11-24T01:34:06.371326+00:00",
+        "avd": "CsvReadClean",
+        "serial": "emulator-5564",
+        "api": "37",
+        "cases": [
+          {
+            "mode": "save",
+            "month": "2026-10",
+            "pid_before": "6908",
+            "pid_after": "7557",
+            "kill_method": "am kill",
+            "original_task": {
+              "record": "235429972",
+              "component": "com.google.android.documentsui/com.android.documentsui.picker.PickActivity",
+              "task": 622
+            },
+            "same_system_task": true,
+            "stopped_with_saved_state": true,
+            "old_pid_disappeared": true,
+            "pending_png_sha256": "b531442258ddfb3492a0e533d4928348c4e0585f93b231f1284b5c6d07904240",
+            "pending_png_removed": true,
+            "scroll_and_route_restored": true,
+            "buttons_enabled": true,
+            "saved_png_sha256": "b531442258ddfb3492a0e533d4928348c4e0585f93b231f1284b5c6d07904240",
+            "saved_png_bytes": 197152,
+            "destination_created": true
+          },
+          {
+            "mode": "cancel",
+            "month": "2026-10",
+            "pid_before": "7708",
+            "pid_after": "8292",
+            "kill_method": "am kill",
+            "original_task": {
+              "record": "138101956",
+              "component": "com.google.android.documentsui/com.android.documentsui.picker.PickActivity",
+              "task": 623
+            },
+            "same_system_task": true,
+            "stopped_with_saved_state": true,
+            "old_pid_disappeared": true,
+            "pending_png_sha256": "b531442258ddfb3492a0e533d4928348c4e0585f93b231f1284b5c6d07904240",
+            "pending_png_removed": true,
+            "scroll_and_route_restored": true,
+            "buttons_enabled": true,
+            "destination_created": false
+          }
+        ],
+        "passed": true
+      },
+      "share": {
+        "timestamp": "2026-11-24T01:30:34.234182+00:00",
+        "avd": "CsvReadClean",
+        "serial": "emulator-5564",
+        "api": "37",
+        "cases": [
+          {
+            "mode": "chooser-cancel",
+            "month": "2026-10",
+            "pid_before": "4093",
+            "pid_after": "4687",
+            "receiver_pid": "4063",
+            "kill_method": "am kill",
+            "source_sha256": "b531442258ddfb3492a0e533d4928348c4e0585f93b231f1284b5c6d07904240",
+            "stopped_with_saved_state": true,
+            "old_pid_disappeared": true,
+            "opaque_settings_cover": true,
+            "original_task": {
+              "record": "158788230",
+              "component": "com.android.intentresolver/.ChooserActivityLauncher",
+              "task": 615
+            },
+            "same_system_task": true,
+            "received_before": null,
+            "received_after": null,
+            "permission_after_return": {
+              "uid": 10236,
+              "pid": 4063,
+              "readGranted": false,
+              "writeGranted": false,
+              "readable": false,
+              "writeDenied": true
+            },
+            "no_duplicate_generation_or_chooser": true,
+            "buttons_enabled": true,
+            "passed": true,
+            "audit_snapshot_removed_after_grant_check": true
+          },
+          {
+            "mode": "chooser-receive",
+            "month": "2026-10",
+            "pid_before": "4918",
+            "pid_after": "5481",
+            "receiver_pid": "4063",
+            "kill_method": "am kill",
+            "source_sha256": "b531442258ddfb3492a0e533d4928348c4e0585f93b231f1284b5c6d07904240",
+            "stopped_with_saved_state": true,
+            "old_pid_disappeared": true,
+            "opaque_settings_cover": true,
+            "original_task": {
+              "record": "125088081",
+              "component": "com.android.intentresolver/.ChooserActivityLauncher",
+              "task": 617
+            },
+            "same_system_task": true,
+            "received_before": null,
+            "received_after": {
+              "uid": 10236,
+              "pid": 4063,
+              "readGranted": true,
+              "writeGranted": false,
+              "readable": true,
+              "bytes": 197152,
+              "sha256": "b531442258ddfb3492a0e533d4928348c4e0585f93b231f1284b5c6d07904240",
+              "width": 1080,
+              "height": 3082,
+              "writeDenied": true,
+              "launches": 1,
+              "creations": 1,
+              "action": "android.intent.action.SEND",
+              "mime": "image/png",
+              "flags": 453509121,
+              "clipMatches": true
+            },
+            "permission_after_return": {
+              "uid": 10236,
+              "pid": 4063,
+              "readGranted": false,
+              "writeGranted": false,
+              "readable": false,
+              "writeDenied": true
+            },
+            "no_duplicate_generation_or_chooser": true,
+            "buttons_enabled": true,
+            "passed": true,
+            "audit_snapshot_removed_after_grant_check": true
+          },
+          {
+            "mode": "receiver-return",
+            "month": "2026-10",
+            "pid_before": "5815",
+            "pid_after": "6621",
+            "receiver_pid": "4063",
+            "kill_method": "run-as SIGKILL",
+            "source_sha256": "b531442258ddfb3492a0e533d4928348c4e0585f93b231f1284b5c6d07904240",
+            "stopped_with_saved_state": true,
+            "old_pid_disappeared": true,
+            "opaque_settings_cover": false,
+            "original_task": {
+              "record": "262082253",
+              "component": "com.yuanbao.ledger.test/com.yuanbao.ledger.testing.ShareReceiverActivity",
+              "task": 621
+            },
+            "same_system_task": true,
+            "received_before": {
+              "uid": 10236,
+              "pid": 4063,
+              "readGranted": true,
+              "writeGranted": false,
+              "readable": true,
+              "bytes": 197152,
+              "sha256": "b531442258ddfb3492a0e533d4928348c4e0585f93b231f1284b5c6d07904240",
+              "width": 1080,
+              "height": 3082,
+              "writeDenied": true,
+              "launches": 1,
+              "creations": 1,
+              "action": "android.intent.action.SEND",
+              "mime": "image/png",
+              "flags": 453509121,
+              "clipMatches": true
+            },
+            "received_after": {
+              "uid": 10236,
+              "pid": 4063,
+              "readGranted": true,
+              "writeGranted": false,
+              "readable": true,
+              "bytes": 197152,
+              "sha256": "b531442258ddfb3492a0e533d4928348c4e0585f93b231f1284b5c6d07904240",
+              "width": 1080,
+              "height": 3082,
+              "writeDenied": true,
+              "launches": 1,
+              "creations": 1,
+              "action": "android.intent.action.SEND",
+              "mime": "image/png",
+              "flags": 453509121,
+              "clipMatches": true
+            },
+            "permission_after_return": {
+              "uid": 10236,
+              "pid": 4063,
+              "readGranted": false,
+              "writeGranted": false,
+              "readable": false,
+              "writeDenied": true
+            },
+            "no_duplicate_generation_or_chooser": true,
+            "buttons_enabled": true,
+            "passed": true,
+            "audit_snapshot_removed_after_grant_check": true
+          }
+        ],
+        "passed": true
+      }
+    }
+  ],
+  "scope": "Dedicated Debug emulators, native DocumentsUI and system chooser, local test receiver, existing test ledger"
+}

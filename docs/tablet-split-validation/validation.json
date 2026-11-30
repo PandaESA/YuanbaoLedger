@@ -1,0 +1,238 @@
+{
+  "api": 37,
+  "orientation": "landscape",
+  "font_scale": 1.5,
+  "physical_profile": {
+    "size": "1600x2560",
+    "density": 320
+  },
+  "app_sha256": "15fc9cdeeba11a4aecf4133d8155ad17724f013d4f642e5915d88eaf19cddccd",
+  "test_sha256": "47a46a37b4a2d06cbc828f6f26f48f2d37d9687eb66ff89c6f92ac723e59c18d",
+  "checkpoints": {
+    "detailKeepsScrolledBillAndReturnsFromDetails": {
+      "tablet": {
+        "bounds": [
+          0,
+          0,
+          2560,
+          1600
+        ],
+        "width_dp": 1280,
+        "smallest_width_dp": 800,
+        "split_screen": false
+      },
+      "split": {
+        "bounds": [
+          0,
+          0,
+          1342,
+          1600
+        ],
+        "width_dp": 671,
+        "smallest_width_dp": 598,
+        "split_screen": true
+      },
+      "expanded": {
+        "bounds": [
+          0,
+          0,
+          2560,
+          1600
+        ],
+        "width_dp": 1280,
+        "smallest_width_dp": 800,
+        "split_screen": false
+      }
+    },
+    "recordKeepsUnconfirmedMemoAndAmountAcrossSplitAndResize": {
+      "tablet": {
+        "bounds": [
+          0,
+          0,
+          2560,
+          1600
+        ],
+        "width_dp": 1280,
+        "smallest_width_dp": 800,
+        "split_screen": false
+      },
+      "split": {
+        "bounds": [
+          0,
+          0,
+          1342,
+          1600
+        ],
+        "width_dp": 671,
+        "smallest_width_dp": 598,
+        "split_screen": true
+      },
+      "resized": {
+        "bounds": [
+          0,
+          0,
+          931,
+          1600
+        ],
+        "width_dp": 466,
+        "smallest_width_dp": 393,
+        "split_screen": true
+      },
+      "expanded": {
+        "bounds": [
+          0,
+          0,
+          2560,
+          1600
+        ],
+        "width_dp": 1280,
+        "smallest_width_dp": 800,
+        "split_screen": false
+      }
+    },
+    "reportKeepsSelectedMonthAndScrollableSection": {
+      "tablet": {
+        "bounds": [
+          0,
+          0,
+          2560,
+          1600
+        ],
+        "width_dp": 1280,
+        "smallest_width_dp": 800,
+        "split_screen": false
+      },
+      "split": {
+        "bounds": [
+          0,
+          0,
+          1342,
+          1600
+        ],
+        "width_dp": 671,
+        "smallest_width_dp": 598,
+        "split_screen": true
+      },
+      "expanded": {
+        "bounds": [
+          0,
+          0,
+          2560,
+          1600
+        ],
+        "width_dp": 1280,
+        "smallest_width_dp": 800,
+        "split_screen": false
+      }
+    },
+    "settingsKeepsNavigationAndAllowsFilePickerCancellation": {
+      "tablet": {
+        "bounds": [
+          0,
+          0,
+          2560,
+          1600
+        ],
+        "width_dp": 1280,
+        "smallest_width_dp": 800,
+        "split_screen": false
+      },
+      "split": {
+        "bounds": [
+          0,
+          0,
+          1342,
+          1600
+        ],
+        "width_dp": 671,
+        "smallest_width_dp": 598,
+        "split_screen": true
+      },
+      "resized": {
+        "bounds": [
+          0,
+          0,
+          931,
+          1600
+        ],
+        "width_dp": 466,
+        "smallest_width_dp": 393,
+        "split_screen": true
+      },
+      "expanded": {
+        "bounds": [
+          0,
+          0,
+          2560,
+          1600
+        ],
+        "width_dp": 1280,
+        "smallest_width_dp": 800,
+        "split_screen": false
+      }
+    }
+  },
+  "screenshots": {
+    "detail-split.png": {
+      "width": 2560,
+      "height": 1600,
+      "sha256": "0e847444409ae84d298c8959355ede580cff7e7f195f7f31910d6ab931655d51"
+    },
+    "record-tablet-keyboard.png": {
+      "width": 2560,
+      "height": 1600,
+      "sha256": "4423f3e5b3cd5b352b49fc10b9168c1eccaf688a9dcd8728f9adf3710b051fe3"
+    },
+    "record-split-keyboard.png": {
+      "width": 2560,
+      "height": 1600,
+      "sha256": "b30c61d0ed50ef22a1fc8d4f1bbc01616eaa63f038b24cd1da063fc48e80d6a5"
+    },
+    "record-resized-draft.png": {
+      "width": 2560,
+      "height": 1600,
+      "sha256": "0aabd17a6a5817ba1b19253ccc8107e0417a7f07cfa0286a939fceec085a88b9"
+    },
+    "report-split.png": {
+      "width": 2560,
+      "height": 1600,
+      "sha256": "5d687e71a7ed03ef7f76f1f869325b0dca133c57f8d63bcac574af7cb8b8aeec"
+    },
+    "settings-resized.png": {
+      "width": 2560,
+      "height": 1600,
+      "sha256": "bf3fb801140279564d5c36043068010c84f42d9aebc7dd62e7067c6ecd9b135a"
+    }
+  },
+  "passed": 4,
+  "success": true,
+  "settings_restored": true,
+  "date": "2026-11-25",
+  "baseline_commit": "<private-development-baseline-38>",
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "kotlin": "2.0.21",
+    "jdk": 17
+  },
+  "unit_tests": {
+    "debug": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "release": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "phone_regression": {
+    "api": 28,
+    "orientation": "portrait",
+    "font_scale": 2.0,
+    "passed": 4
+  }
+}

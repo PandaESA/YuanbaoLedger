@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-19",
+  "baseCommit": "<private-development-baseline-40>",
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "kotlin": "2.0.21",
+    "jdk": "17.0.20"
+  },
+  "indexExperiment": {
+    "datasetSizes": [
+      10000,
+      50000
+    ],
+    "fixtures": 6,
+    "arms": 3,
+    "samples": 684,
+    "passed": true,
+    "fixturesRemoved": true
+  },
+  "unitTests": {
+    "Debug": {
+      "tests": 35,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "Release": {
+      "tests": 35,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "targetedRegression": {
+    "classes": [
+      "TransactionMutationTest",
+      "AssetSnapshotMigrationTest"
+    ],
+    "tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "productionApk": {
+    "sha256": "f108c0f4ed162b422680c1ed0d24c3af40c88074f879b02ac984d2b8d2af359a",
+    "matchesPriorBaseline": true,
+    "performanceClassAbsent": true
+  },
+  "ordinaryTestApk": {
+    "performanceClassAbsent": true
+  },
+  "roomSchemaVersion": 6,
+  "decision": "Validate the additive index in a separate Room v6-to-v7 migration. Keep the existing ledger index for year summaries."
+}

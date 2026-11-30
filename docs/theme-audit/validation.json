@@ -1,0 +1,184 @@
+{
+  "started_date": "2026-11-26",
+  "completed_date": "2026-11-27",
+  "baseline_commit": "<private-development-baseline-39>",
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "kotlin": "2.0.21",
+    "jdk": 17
+  },
+  "device": {
+    "android": 17,
+    "api": 37,
+    "width": 720,
+    "height": 1600,
+    "density": 280,
+    "font_scale": 1.0
+  },
+  "unit_tests": {
+    "debug": {
+      "tests": 44,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "release": {
+      "tests": 44,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "apk_sha256": {
+    "app_debug": "f9b630c85f20791db7efb58f08a974be1b92246c5e86cf2652ad79cf1018ee80",
+    "android_test_debug": "4ed5f6765cb19a304b48f9b13aecbb5a7f366a865c8d81c509d800f44282bc72"
+  },
+  "theme_selections_passed": 10,
+  "page_tests_passed": 40,
+  "screenshot_count": 890,
+  "failed_attempts": [
+    {
+      "theme": "green",
+      "frames": 62,
+      "android_test_sha256": "c5de410971bbd89f13c195194534eff1ba2bb8787e0657b3a093f02efd2d32ae"
+    },
+    {
+      "theme": "pink",
+      "frames": 62,
+      "android_test_sha256": "c5de410971bbd89f13c195194534eff1ba2bb8787e0657b3a093f02efd2d32ae"
+    }
+  ],
+  "themes": {
+    "gold": {
+      "label": "元宝黄",
+      "color": "#FFD83D",
+      "screenshots": 89,
+      "theme_selected_in_ui": true,
+      "restored_after_cold_process_start": true,
+      "page_tests_passed": 4,
+      "android_test_sha256": "c5de410971bbd89f13c195194534eff1ba2bb8787e0657b3a093f02efd2d32ae",
+      "home_title_contrast": {
+        "foreground": "#292929",
+        "ratio": 10.49
+      }
+    },
+    "purple": {
+      "label": "紫色",
+      "color": "#6750A4",
+      "screenshots": 89,
+      "theme_selected_in_ui": true,
+      "restored_after_cold_process_start": true,
+      "page_tests_passed": 4,
+      "android_test_sha256": "c5de410971bbd89f13c195194534eff1ba2bb8787e0657b3a093f02efd2d32ae",
+      "home_title_contrast": {
+        "foreground": "#FFFFFF",
+        "ratio": 6.44
+      }
+    },
+    "blue": {
+      "label": "蓝色",
+      "color": "#1565C0",
+      "screenshots": 89,
+      "theme_selected_in_ui": true,
+      "restored_after_cold_process_start": true,
+      "page_tests_passed": 4,
+      "android_test_sha256": "c5de410971bbd89f13c195194534eff1ba2bb8787e0657b3a093f02efd2d32ae",
+      "home_title_contrast": {
+        "foreground": "#FFFFFF",
+        "ratio": 5.75
+      }
+    },
+    "green": {
+      "label": "绿色",
+      "color": "#2E7D32",
+      "screenshots": 89,
+      "theme_selected_in_ui": true,
+      "restored_after_cold_process_start": true,
+      "page_tests_passed": 4,
+      "android_test_sha256": "4ed5f6765cb19a304b48f9b13aecbb5a7f366a865c8d81c509d800f44282bc72",
+      "home_title_contrast": {
+        "foreground": "#FFFFFF",
+        "ratio": 5.13
+      }
+    },
+    "orange": {
+      "label": "橙色",
+      "color": "#E65100",
+      "screenshots": 89,
+      "theme_selected_in_ui": true,
+      "restored_after_cold_process_start": true,
+      "page_tests_passed": 4,
+      "android_test_sha256": "c5de410971bbd89f13c195194534eff1ba2bb8787e0657b3a093f02efd2d32ae",
+      "home_title_contrast": {
+        "foreground": "#000000",
+        "ratio": 5.54
+      }
+    },
+    "pink": {
+      "label": "粉色",
+      "color": "#AD1457",
+      "screenshots": 89,
+      "theme_selected_in_ui": true,
+      "restored_after_cold_process_start": true,
+      "page_tests_passed": 4,
+      "android_test_sha256": "4ed5f6765cb19a304b48f9b13aecbb5a7f366a865c8d81c509d800f44282bc72",
+      "home_title_contrast": {
+        "foreground": "#FFFFFF",
+        "ratio": 6.97
+      }
+    },
+    "baby-pink": {
+      "label": "Baby Pink",
+      "color": "#F4C2C2",
+      "screenshots": 89,
+      "theme_selected_in_ui": true,
+      "restored_after_cold_process_start": true,
+      "page_tests_passed": 4,
+      "android_test_sha256": "c5de410971bbd89f13c195194534eff1ba2bb8787e0657b3a093f02efd2d32ae",
+      "home_title_contrast": {
+        "foreground": "#292929",
+        "ratio": 9.24
+      }
+    },
+    "mint": {
+      "label": "薄荷绿",
+      "color": "#B9E6D0",
+      "screenshots": 89,
+      "theme_selected_in_ui": true,
+      "restored_after_cold_process_start": true,
+      "page_tests_passed": 4,
+      "android_test_sha256": "c5de410971bbd89f13c195194534eff1ba2bb8787e0657b3a093f02efd2d32ae",
+      "home_title_contrast": {
+        "foreground": "#292929",
+        "ratio": 10.59
+      }
+    },
+    "mist-blue": {
+      "label": "雾霾蓝",
+      "color": "#BDD7EE",
+      "screenshots": 89,
+      "theme_selected_in_ui": true,
+      "restored_after_cold_process_start": true,
+      "page_tests_passed": 4,
+      "android_test_sha256": "c5de410971bbd89f13c195194534eff1ba2bb8787e0657b3a093f02efd2d32ae",
+      "home_title_contrast": {
+        "foreground": "#292929",
+        "ratio": 9.78
+      }
+    },
+    "lavender": {
+      "label": "薰衣草紫",
+      "color": "#D9CCFA",
+      "screenshots": 89,
+      "theme_selected_in_ui": true,
+      "restored_after_cold_process_start": true,
+      "page_tests_passed": 4,
+      "android_test_sha256": "c5de410971bbd89f13c195194534eff1ba2bb8787e0657b3a093f02efd2d32ae",
+      "home_title_contrast": {
+        "foreground": "#292929",
+        "ratio": 9.68
+      }
+    }
+  }
+}

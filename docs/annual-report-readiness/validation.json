@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-21",
+  "baseCommit": "<private-development-baseline-14>",
+  "device": {
+    "avd": "CsvReadClean",
+    "serial": "emulator-5564",
+    "api": 37,
+    "resolution": "1080x2400",
+    "density": 420,
+    "fontScale": 1.0,
+    "hostHadAnotherEmulator": true
+  },
+  "toolchain": { "agp": "8.6.1", "gradle": "8.7", "kotlin": "2.0.21", "jdk": 17 },
+  "performance": {
+    "fixtureSizes": [10000, 50000],
+    "pairedRounds": 6,
+    "backendSamples": 24,
+    "uiSamples": 24,
+    "originalDataUnchanged": true,
+    "originalSelectionRestored": true,
+    "apkSha256": "2c47cc7c4806daa42b2e87f7d3ee2d592793f9d84a8e11599bcb6fc216e0b708",
+    "testApkSha256": "b0cc99ed2ba7704720f3a8c4a189e602abcbcbdd769264bdffb464b8eefc6e57"
+  },
+  "regularBuild": {
+    "debugUnitPassed": 43,
+    "releaseUnitPassed": 43,
+    "api37NavigationPassed": 2,
+    "apkSha256": "b6bd5ae8ce15b4a680a8770dcb9370a87e434617a4e7633ae74f265472c2ab2a",
+    "testApkSha256": "3e0cc0450bc858d17d45980766ce3299bba4eb56daa780163329e5fb8e6acdf5",
+    "benchmarkInAppDex": false,
+    "benchmarkInTestDex": false,
+    "schema8Sha256": "daa9a151c476c08bd5a3b5bbbb4a881d609aa4167cc5a1029a646763daf0b05e"
+  },
+  "evidence": {
+    "performance": "results.json",
+    "performanceInstrumentation": "instrumentation.txt",
+    "regression": "regression.txt"
+  }
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:name=".LedgerApplication"
+        android:allowBackup="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_yuanbao"
+        android:label="元宝记账"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.YuanbaoLedger">
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.report-files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/report_file_paths" />
+        </provider>
+        <activity android:name=".MainActivity" android:exported="true" android:theme="@style/Theme.YuanbaoLedger.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

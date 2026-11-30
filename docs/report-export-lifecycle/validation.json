@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-14",
+  "base_commit": "<private-development-baseline-09>",
+  "unit_tests": {
+    "testDebugUnitTest": {
+      "tests": 27,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "testReleaseUnitTest": {
+      "tests": 27,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "instrumentation": {
+    "tests": 36,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "focused_export_tests": 8,
+  "process_restore": {
+    "timestamp": "2026-11-14T14:58:09.798077+00:00",
+    "avd": "AndroidLedger_Visual_1114",
+    "serial": "emulator-5558",
+    "cases": [
+      {
+        "mode": "save",
+        "month": "2026-10",
+        "pid_before": "26612",
+        "pid_after": "27181",
+        "pending_png_sha256": "b531442258ddfb3492a0e533d4928348c4e0585f93b231f1284b5c6d07904240",
+        "pending_png_removed": true,
+        "scroll_and_route_restored": true,
+        "saved_png_sha256": "b531442258ddfb3492a0e533d4928348c4e0585f93b231f1284b5c6d07904240",
+        "saved_png_bytes": 197152,
+        "destination": "/sdcard/Download/_ledger-lifecycle-20261114-225601.png"
+      },
+      {
+        "mode": "cancel",
+        "month": "2026-10",
+        "pid_before": "27308",
+        "pid_after": "27768",
+        "pending_png_sha256": "b531442258ddfb3492a0e533d4928348c4e0585f93b231f1284b5c6d07904240",
+        "pending_png_removed": true,
+        "scroll_and_route_restored": true
+      }
+    ],
+    "passed": true
+  },
+  "apk_sha256": "004012e8649a6a475a386d99c9fa4742f6b4c8e724fe312bab3c662bd15def06",
+  "toolchain": {
+    "AGP": "8.6.1",
+    "Gradle": "8.7",
+    "Kotlin": "2.0.21",
+    "JDK": "17",
+    "JVM target": "17"
+  },
+  "scope": "Report PNG destination-selection stage; API 37 on a dedicated emulator. Generation/write-time process death and CSV lifecycle remain separate follow-up work."
+}

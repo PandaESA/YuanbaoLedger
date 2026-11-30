@@ -1,0 +1,2 @@
+--------- beginning of main
+11-19 03:02:44.163  3728  3743 I LedgerIndexV7: API 37, SQLite 3.50.6; all=SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=?) | SEARCH c USING INTEGER PRIMARY KEY (rowid=?); range=SEARCH t USING INDEX index_transactions_ledgerId_occurredAt_createdAt (ledgerId=? AND occurredAt>? AND occurredAt<?) | SEARCH c USING INTEGER PRIMARY KEY (rowid=?); years=SEARCH transactions USING INDEX index_transactions_ledgerId (ledgerId=?) | USE TEMP B-TREE FOR GROUP BY | USE TEMP B-TREE FOR ORDER BY

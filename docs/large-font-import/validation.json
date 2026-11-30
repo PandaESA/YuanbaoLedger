@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-25",
+  "baseline_commit": "<private-development-baseline-30>",
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "kotlin": "2.0.21",
+    "jdk": 17
+  },
+  "unit_tests": {
+    "debug": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "release": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "apk_sha256": {
+    "app_debug": "f0d0c9a7b7bee4a9ae9e99c30b461c4f980e64fed34da9a36cec71f5bd33048b",
+    "android_test_debug": "aebc4d51b60e4382767bee0e2ea5d76793bc6a34b0fc2fa397d5e6b90bc69d8c"
+  },
+  "fixtures_sha256": {
+    "backup.csv": "d4536de376c5f037ed94b8939c2a67b73be46a781e867d7b68222f15ef2fd90f",
+    "bills.csv": "d2e6e6e605701359c30aaedbb83bb6c9cc718986e71dd2e38b7da28c8d553a0c"
+  },
+  "instrumentation_passed": 16,
+  "devices": [
+    {
+      "api": 28,
+      "font_scale": 2.0,
+      "display": {
+        "size": "Physical size: 1080x1920",
+        "density": "Physical density: 420"
+      },
+      "profiles": {
+        "portrait": {
+          "passed": 4,
+          "success": true
+        },
+        "landscape": {
+          "passed": 4,
+          "success": true
+        }
+      },
+      "settings_restored": true
+    },
+    {
+      "api": 37,
+      "font_scale": 2.0,
+      "display": {
+        "size": "Physical size: 1080x2400",
+        "density": "Physical density: 420"
+      },
+      "profiles": {
+        "portrait": {
+          "passed": 4,
+          "success": true
+        },
+        "landscape": {
+          "passed": 4,
+          "success": true
+        }
+      },
+      "settings_restored": true
+    }
+  ],
+  "screenshots": {
+    "android9-portrait-target.png": {
+      "api": 28,
+      "profile": "portrait",
+      "source": "csv-target.png",
+      "sha256": "eb547b1e47b3ccf0b911f5f8e1df2348de9356b41a4d0fa994c159d9fdbe7d41",
+      "width": 1080,
+      "height": 1920
+    },
+    "android9-landscape-bill-preview.png": {
+      "api": 28,
+      "profile": "landscape",
+      "source": "csv-bill-preview.png",
+      "sha256": "535a5d9ea834826d3fcfc78924bf461744d706664ae0036fb6428f3879970987",
+      "width": 1920,
+      "height": 1080
+    },
+    "android17-portrait-ledger-manager.png": {
+      "api": 37,
+      "profile": "portrait",
+      "source": "ledger-manager.png",
+      "sha256": "cb49fd518639db2aead62de3da96470716218fa7d821cd57dc100bc163460792",
+      "width": 1080,
+      "height": 2400
+    },
+    "android17-landscape-backup.png": {
+      "api": 37,
+      "profile": "landscape",
+      "source": "csv-backup-preview.png",
+      "sha256": "c9d20e99f3d459887522c68fcdfd48d85d23aca9ef187b3780b6b847a882128d",
+      "width": 2400,
+      "height": 1080
+    }
+  }
+}

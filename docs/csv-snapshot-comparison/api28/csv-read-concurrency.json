@@ -1,0 +1,135 @@
+{
+  "avd": "AndroidLedger_Index_API28",
+  "serial": "emulator-5562",
+  "apkSha256": "ea7e8db37fad551da721d8633e98641da883324240e0a1fd495f7500456fbe87",
+  "testApkSha256": "66368c39123caa8a243f1b3064cfedeac66f974a3e75f7a7665e9b40d85290ec",
+  "api": 28,
+  "model": "Android SDK built for x86_64",
+  "scenarios": [
+    {
+      "method": "FULL_LIST",
+      "pinned": false,
+      "sqlite": "3.22.0",
+      "firstBatchRows": 6443,
+      "batches": 2,
+      "writerCommittedDuringRead": true,
+      "writerElapsedMs": 5.1824,
+      "before": {
+        "bytes": 2054766,
+        "sha256": "6ed1883e92286f8bae38a182b01c6a1af32bcd121dc65c2432ea9fcbc9d29d24"
+      },
+      "exported": {
+        "bytes": 2074666,
+        "sha256": "e84b78e178961dab1fb8ecf7348ebcd2edaf5478627014331537d61f0b21aefa"
+      },
+      "after": {
+        "bytes": 2110742,
+        "sha256": "c5d8fee29f72cf9e33c91df9454e8eb60b64ae06327c5c8ca83ac0a3eece4f06"
+      },
+      "other": {
+        "bytes": 17742,
+        "sha256": "d464eaaf95971b7c073a49db538d4e67b566ca0cc493991b195c2161735d57d9"
+      }
+    },
+    {
+      "method": "CURSOR",
+      "pinned": true,
+      "sqlite": "3.22.0",
+      "firstBatchRows": 7984,
+      "batches": 2,
+      "writerCommittedDuringRead": false,
+      "writerElapsedMs": 380.7764,
+      "before": {
+        "bytes": 2054766,
+        "sha256": "6ed1883e92286f8bae38a182b01c6a1af32bcd121dc65c2432ea9fcbc9d29d24"
+      },
+      "exported": {
+        "bytes": 2054766,
+        "sha256": "6ed1883e92286f8bae38a182b01c6a1af32bcd121dc65c2432ea9fcbc9d29d24"
+      },
+      "after": {
+        "bytes": 2110742,
+        "sha256": "c5d8fee29f72cf9e33c91df9454e8eb60b64ae06327c5c8ca83ac0a3eece4f06"
+      },
+      "other": {
+        "bytes": 17742,
+        "sha256": "d464eaaf95971b7c073a49db538d4e67b566ca0cc493991b195c2161735d57d9"
+      }
+    },
+    {
+      "method": "CURSOR",
+      "pinned": false,
+      "sqlite": "3.22.0",
+      "firstBatchRows": 7984,
+      "batches": 2,
+      "writerCommittedDuringRead": true,
+      "writerElapsedMs": 2.7662,
+      "before": {
+        "bytes": 2054766,
+        "sha256": "6ed1883e92286f8bae38a182b01c6a1af32bcd121dc65c2432ea9fcbc9d29d24"
+      },
+      "exported": {
+        "bytes": 2066000,
+        "sha256": "75981fa22ff33df847487c9897a8b67772142be868bff56b5a9b9529a09bf57f"
+      },
+      "after": {
+        "bytes": 2110742,
+        "sha256": "c5d8fee29f72cf9e33c91df9454e8eb60b64ae06327c5c8ca83ac0a3eece4f06"
+      },
+      "other": {
+        "bytes": 17742,
+        "sha256": "d464eaaf95971b7c073a49db538d4e67b566ca0cc493991b195c2161735d57d9"
+      }
+    },
+    {
+      "method": "KEYSET",
+      "pinned": true,
+      "sqlite": "3.22.0",
+      "firstBatchRows": 512,
+      "batches": 20,
+      "writerCommittedDuringRead": false,
+      "writerElapsedMs": 336.4706,
+      "before": {
+        "bytes": 2054766,
+        "sha256": "6ed1883e92286f8bae38a182b01c6a1af32bcd121dc65c2432ea9fcbc9d29d24"
+      },
+      "exported": {
+        "bytes": 2054766,
+        "sha256": "6ed1883e92286f8bae38a182b01c6a1af32bcd121dc65c2432ea9fcbc9d29d24"
+      },
+      "after": {
+        "bytes": 2110742,
+        "sha256": "c5d8fee29f72cf9e33c91df9454e8eb60b64ae06327c5c8ca83ac0a3eece4f06"
+      },
+      "other": {
+        "bytes": 17742,
+        "sha256": "d464eaaf95971b7c073a49db538d4e67b566ca0cc493991b195c2161735d57d9"
+      }
+    },
+    {
+      "method": "KEYSET",
+      "pinned": false,
+      "sqlite": "3.22.0",
+      "firstBatchRows": 512,
+      "batches": 20,
+      "writerCommittedDuringRead": true,
+      "writerElapsedMs": 3.7021,
+      "before": {
+        "bytes": 2054766,
+        "sha256": "6ed1883e92286f8bae38a182b01c6a1af32bcd121dc65c2432ea9fcbc9d29d24"
+      },
+      "exported": {
+        "bytes": 2107925,
+        "sha256": "7a1d65e59eb03c0f026fea750de2965c8bc7c1ed362b6345b69e8b83c7c13ebd"
+      },
+      "after": {
+        "bytes": 2110742,
+        "sha256": "c5d8fee29f72cf9e33c91df9454e8eb60b64ae06327c5c8ca83ac0a3eece4f06"
+      },
+      "other": {
+        "bytes": 17742,
+        "sha256": "d464eaaf95971b7c073a49db538d4e67b566ca0cc493991b195c2161735d57d9"
+      }
+    }
+  ]
+}

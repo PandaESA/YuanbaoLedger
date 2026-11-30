@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-25",
+  "baseline_commit": "<private-development-baseline-29>",
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "kotlin": "2.0.21",
+    "jdk": 17
+  },
+  "unit_tests": {
+    "debug": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "release": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "apk_sha256": {
+    "app_debug": "4ea30b571cafbda5b8d949bb3c6cdb542eb12b5f8057fa3f530b06b9f7f37e57",
+    "android_test_debug": "55c22db84362cc34791b0944c591a0bf47965ab8c8e60e9c615ad34f6c3854d9"
+  },
+  "instrumentation_passed": 12,
+  "devices": [
+    {
+      "api": 28,
+      "font_scale": 2.0,
+      "display": {
+        "size": "Physical size: 1080x1920",
+        "density": "Physical density: 420"
+      },
+      "profiles": {
+        "portrait": {
+          "passed": 3,
+          "success": true
+        },
+        "landscape": {
+          "passed": 3,
+          "success": true
+        }
+      },
+      "settings_restored": true
+    },
+    {
+      "api": 37,
+      "font_scale": 2.0,
+      "display": {
+        "size": "Physical size: 1080x2400",
+        "density": "Physical density: 420"
+      },
+      "profiles": {
+        "landscape": {
+          "passed": 3,
+          "success": true
+        },
+        "portrait": {
+          "passed": 3,
+          "success": true
+        }
+      },
+      "settings_restored": true
+    }
+  ],
+  "screenshots": {
+    "android9-portrait-budget.png": {
+      "api": 28,
+      "profile": "portrait",
+      "source": "budget-category.png",
+      "sha256": "12262ff21209b0ce530c982cfa9f3e48a887c5c8d0621d464326d81f8072abe4",
+      "width": 1080,
+      "height": 1920
+    },
+    "android9-landscape-asset.png": {
+      "api": 28,
+      "profile": "landscape",
+      "source": "asset-readout.png",
+      "sha256": "f35da45311ccb968bd74ee052ef9c7e071b6ca0f94826f26813e21c59aa758ca",
+      "width": 1920,
+      "height": 1080
+    },
+    "android17-portrait-net-worth.png": {
+      "api": 37,
+      "profile": "portrait",
+      "source": "asset-net-worth.png",
+      "sha256": "7cff380edc7002161d73bd50f0fba5db61145d6687e4a52535a90269900edb36",
+      "width": 1080,
+      "height": 2400
+    },
+    "android17-landscape-chart.png": {
+      "api": 37,
+      "profile": "landscape",
+      "source": "chart-readout.png",
+      "sha256": "38d1c02e12c1d4c1663d626495dcda62629bf3d66a9ab058823b6b6610c992ac",
+      "width": 2400,
+      "height": 1080
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-25",
+  "baseline_commit": "<private-development-baseline-28>",
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "kotlin": "2.0.21",
+    "jdk": 17
+  },
+  "unit_tests": {
+    "debug": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "release": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "apk_sha256": {
+    "app_debug": "cdd097c472aa4c4f7882a3820254ebabf9c116ab30aac7b5a6cbef89ad9690bd",
+    "android_test_debug": "1fad0ccb61a781756ef02d089be49b3ab64c9df682d9e5eb55057ce23f9cfb51"
+  },
+  "instrumentation_passed": 16,
+  "devices": [
+    {
+      "api": 28,
+      "font_scale": 2.0,
+      "display": {
+        "size": "Physical size: 1080x1920",
+        "density": "Physical density: 420"
+      },
+      "profiles": {
+        "portrait": {
+          "passed": 4,
+          "success": true
+        },
+        "landscape": {
+          "passed": 4,
+          "success": true
+        }
+      },
+      "settings_restored": true
+    },
+    {
+      "api": 37,
+      "font_scale": 2.0,
+      "display": {
+        "size": "Physical size: 1080x2400",
+        "density": "Physical density: 420"
+      },
+      "profiles": {
+        "portrait": {
+          "passed": 4,
+          "success": true
+        },
+        "landscape": {
+          "passed": 4,
+          "success": true
+        }
+      },
+      "settings_restored": true
+    }
+  ],
+  "screenshots": {
+    "android9-portrait-details.png": {
+      "api": 28,
+      "profile": "portrait",
+      "source": "details.png",
+      "sha256": "67e0d2662b542982adbd3a2b5fec38df935f02a78dc8f2fbc4c1d05bf9601b86",
+      "width": 1080,
+      "height": 1920
+    },
+    "android9-landscape-record.png": {
+      "api": 28,
+      "profile": "landscape",
+      "source": "record-save.png",
+      "sha256": "1d95387b8a9bdd70d13f78c632c62eb024d0231b1cd00ee265b5d011bbb60a96",
+      "width": 1920,
+      "height": 1080
+    },
+    "android17-portrait-settings.png": {
+      "api": 37,
+      "profile": "portrait",
+      "source": "settings-exported.png",
+      "sha256": "d28f8433514f1f6713fe7815ea2b7b145465853a7bed69c2498957e5ddb91e7f",
+      "width": 1080,
+      "height": 2400
+    },
+    "android17-landscape-monthly.png": {
+      "api": 37,
+      "profile": "landscape",
+      "source": "monthly-actions.png",
+      "sha256": "900da4b18ce106eacca409fee914b5c3f96bc310c53cb72aa5031b68a0b7133c",
+      "width": 2400,
+      "height": 1080
+    }
+  }
+}

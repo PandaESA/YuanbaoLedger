@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-21",
+  "productionBaseline": "<private-development-baseline-20>",
+  "device": { "avd": "CsvReadClean", "serial": "emulator-5564", "api": 37 },
+  "toolchain": { "jdk": 17, "gradle": "8.7", "agp": "8.6.1", "kotlin": "2.0.21" },
+  "build": {
+    "command": "gradlew.bat test assembleDebug assembleDebugAndroidTest --offline --max-workers=1 --console=plain",
+    "debugUnitTestsPassed": 43,
+    "releaseUnitTestsPassed": 43,
+    "unitTestFailuresErrorsSkipped": 0,
+    "appSha256WithAndWithoutOptIn": "0972fcf242e16515a1fa831a74579f5034c3c85a399fbaea44f085cc5d029cac",
+    "optInTestApkSha256": "184fcd8d5e5f75fb1640a76e9903eb6c47c269139c4485b96fd59125ef0ab92f",
+    "defaultTestApkSha256": "3078bf6f89b9030744e01ddbf646e4a024580f096dcdae16fb84d635e8b54bf4",
+    "performanceClassInAppDex": false,
+    "performanceClassInDefaultTestDex": false
+  },
+  "measurement": {
+    "backendSamples": 36,
+    "backendWarmupsExcluded": 6,
+    "uiSamples": 18,
+    "uiWarmupsExcluded": 3,
+    "currencyPeriodAndTypeCases": 12,
+    "oldAppBusinessTablesPreserved": true,
+    "tests": [
+      "ChartReadPerformanceTest#compareChartReads",
+      "ChartReadPerformanceTest#measureProductionChartNavigation"
+    ],
+    "results": "results.json"
+  },
+  "defaultInstrumentation": {
+    "passed": 10,
+    "tests": [
+      "ChartAssetUiTest",
+      "TransactionInteractionUiTest#chartLongPressAndDragShowExactDatesZeroAndLastPointAndResetOnPeriodChange",
+      "TransactionInteractionUiTest#pieAndCategoryTrendSupportLongPress",
+      "TransactionInteractionUiTest#menuDetailAndEditReuseFormAndRetainDraftAcrossRecreation",
+      "TransactionMutationTest",
+      "LedgerCurrencyUiTest"
+    ]
+  }
+}

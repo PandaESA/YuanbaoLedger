@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-11-21T08:00:53.942597+00:00",
+  "avd": "CsvReadClean",
+  "serial": "emulator-5564",
+  "cases": [
+    {
+      "mode": "save",
+      "month": "2026-10",
+      "pid_before": "12955",
+      "pid_after": "13576",
+      "pending_png_sha256": "b531442258ddfb3492a0e533d4928348c4e0585f93b231f1284b5c6d07904240",
+      "pending_png_removed": true,
+      "scroll_and_route_restored": true,
+      "saved_png_sha256": "b531442258ddfb3492a0e533d4928348c4e0585f93b231f1284b5c6d07904240",
+      "saved_png_bytes": 197152,
+      "destination": "/sdcard/Download/_ledger-lifecycle-20261121-155843.png"
+    },
+    {
+      "mode": "cancel",
+      "month": "2026-10",
+      "pid_before": "13709",
+      "pid_after": "14249",
+      "pending_png_sha256": "b531442258ddfb3492a0e533d4928348c4e0585f93b231f1284b5c6d07904240",
+      "pending_png_removed": true,
+      "scroll_and_route_restored": true
+    }
+  ],
+  "passed": true
+}
