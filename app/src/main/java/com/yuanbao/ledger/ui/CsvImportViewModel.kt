@@ -201,8 +201,8 @@ internal class CsvImportViewModel @Inject constructor(
             try { action() }
             catch (cancelled: CancellationException) { throw cancelled }
             catch (error: CsvImportException) { mutableState.update { it.copy(error = error.message) } }
-            catch (error: Exception) {
-                Log.e("CsvImport", "CSV import failed during $phase", error)
+            catch (_: Exception) {
+                Log.e("CsvImport", "CSV import failed during $phase")
                 mutableState.update { it.copy(error = when (phase) {
                     CsvImportPhase.READING -> "无法读取 CSV，请检查文件后重试"
                     CsvImportPhase.CHECKING -> "无法核对账本，请重新选择目标账本"

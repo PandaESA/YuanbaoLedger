@@ -91,13 +91,13 @@ internal class CsvExportViewModel @Inject constructor(
                 }
                 update(state.value.copy(phase = CsvExportPhase.READY, path = file.absolutePath))
             } catch (cancelled: CancellationException) { ExportSnapshotFile.discard(file); throw cancelled }
-            catch (error: Exception) { ExportSnapshotFile.discard(file); fail("无法生成CSV，请重试", error) }
+            catch (_: Exception) { ExportSnapshotFile.discard(file); fail("无法生成CSV，请重试") }
         }
     }
 
     fun pickerOpened() { update(state.value.copy(phase = CsvExportPhase.PICKING)) }
     fun feedbackVisible() { update(state.value.copy(feedbackPending = false)) }
-    fun launchFailed(error: Exception) { pendingFile()?.delete(); fail("无法打开保存位置，请重试", error) }
+    fun launchFailed() { pendingFile()?.delete(); fail("无法打开保存位置，请重试") }
     fun documentSelected(uri: Uri?) {
         if (state.value.phase != CsvExportPhase.PICKING) return
         if (uri == null) {
@@ -129,7 +129,7 @@ internal class CsvExportViewModel @Inject constructor(
             } catch (cancelled: CancellationException) { throw cancelled }
             catch (error: Exception) {
                 discardSnapshot = (error as? ExportDocumentWriteException)?.snapshotMayBeDiscarded ?: false
-                fail(if ((error as? ExportDocumentWriteException)?.partialDocumentMayRemain == true) writeStatus(ExportWriteResult.INCOMPLETE) else "导出失败，请重试", error)
+                fail(if ((error as? ExportDocumentWriteException)?.partialDocumentMayRemain == true) writeStatus(ExportWriteResult.INCOMPLETE) else "导出失败，请重试")
             }
             finally { if (discardSnapshot) file.delete() }
         }
@@ -143,7 +143,10 @@ internal class CsvExportViewModel @Inject constructor(
     private fun pendingFile(): File? = state.value.path?.let { path ->
         File(path).takeIf { it.canonicalFile.parentFile == File(context.cacheDir, "csv_exports").canonicalFile }
     }
-    private fun fail(message: String, error: Exception) { android.util.Log.e("CsvExport", message, error); finish(message) }
+    private fun fail(message: String) {
+        android.util.Log.e("CsvExport", message)
+        finish(message)
+    }
     private fun finish(status: String) {
         update(state.value.copy(phase = CsvExportPhase.IDLE, path = null, destination = null, status = status, feedbackPending = true))
     }

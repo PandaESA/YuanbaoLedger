@@ -31,7 +31,7 @@ internal fun rememberCsvExport(model: CsvExportViewModel = hiltViewModel()): Csv
                 if (state.phase == CsvExportPhase.READY) {
                     try { model.pickerOpened(); launcher.launch(requireNotNull(state.filename)) }
                     catch (cancelled: CancellationException) { throw cancelled }
-                    catch (error: Exception) { model.launchFailed(error) }
+                    catch (_: Exception) { model.launchFailed() }
                 }
             }
         }

@@ -50,7 +50,7 @@ internal fun rememberMonthlyReportExport(model: MonthlyReportExportViewModel = v
                         else -> Unit
                     }
                 } catch (cancelled: CancellationException) { throw cancelled }
-                catch (error: Exception) { model.launchFailed(error) }
+                catch (_: Exception) { model.launchFailed() }
             }
         }
     }

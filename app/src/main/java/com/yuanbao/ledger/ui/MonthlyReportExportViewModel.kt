@@ -71,14 +71,14 @@ internal class MonthlyReportExportViewModel @JvmOverloads constructor(
                 withContext(Dispatchers.IO) { ExportSnapshotFile.create(file) { renderer(report, it) } }
                 update(state.value.copy(phase = if (share) ReportExportPhase.READY_SHARE else ReportExportPhase.READY_SAVE, path = file.absolutePath))
             } catch (cancelled: CancellationException) { ExportSnapshotFile.discard(file); throw cancelled }
-            catch (error: Exception) { ExportSnapshotFile.discard(file); fail("无法导出报告图片，请重试", error) }
+            catch (_: Exception) { ExportSnapshotFile.discard(file); fail("无法导出报告图片，请重试") }
         }
     }
 
     fun feedbackVisible() { update(state.value.copy(feedbackPending = false)) }
     fun pickerOpened() { update(state.value.copy(phase = ReportExportPhase.PICKING)) }
     fun shareOpened() { finish(null) } // Keep the shared file until the existing cache expiry removes it.
-    fun launchFailed(error: Exception) { pendingFile()?.delete(); fail("无法导出报告图片，请重试", error) }
+    fun launchFailed() { pendingFile()?.delete(); fail("无法导出报告图片，请重试") }
 
     fun documentSelected(uri: Uri?) {
         if (state.value.phase != ReportExportPhase.PICKING) return
@@ -112,7 +112,7 @@ internal class MonthlyReportExportViewModel @JvmOverloads constructor(
             } catch (cancelled: CancellationException) { throw cancelled }
             catch (error: Exception) {
                 discardSnapshot = (error as? ExportDocumentWriteException)?.snapshotMayBeDiscarded ?: false
-                fail(if ((error as? ExportDocumentWriteException)?.partialDocumentMayRemain == true) writeStatus(ExportWriteResult.INCOMPLETE) else "保存失败，请重试", error)
+                fail(if ((error as? ExportDocumentWriteException)?.partialDocumentMayRemain == true) writeStatus(ExportWriteResult.INCOMPLETE) else "保存失败，请重试")
             }
             finally { if (discardSnapshot) file.delete() }
         }
@@ -128,8 +128,8 @@ internal class MonthlyReportExportViewModel @JvmOverloads constructor(
         file.takeIf { it.canonicalFile.parentFile == File(context.cacheDir, "monthly_reports").canonicalFile }
     }
 
-    private fun fail(message: String, error: Exception) {
-        android.util.Log.e("MonthlyReport", message, error)
+    private fun fail(message: String) {
+        android.util.Log.e("MonthlyReport", message)
         finish(message)
     }
     private fun finish(status: String?) {

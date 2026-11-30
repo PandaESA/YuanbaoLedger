@@ -31,8 +31,8 @@ internal object ExportDocumentWriter {
             val uri = Uri.parse(json.getString("destination"))
             check(uri.scheme == "content")
             ExportWriteRecord(uri, ExportWriteResult.valueOf(json.getString("result")))
-        } catch (error: Exception) {
-            android.util.Log.w("ExportWrite", "Unable to recover export metadata", error)
+        } catch (_: Exception) {
+            android.util.Log.w("ExportWrite", "Unable to recover export metadata")
             null
         }
     }
@@ -49,9 +49,9 @@ internal object ExportDocumentWriter {
             stream.write(JSONObject().put("version", 1).put("destination", uri.toString()).put("result", result.name).toString().toByteArray(Charsets.UTF_8))
             atomic.finishWrite(stream)
             true
-        } catch (error: Exception) {
+        } catch (_: Exception) {
             atomic?.failWrite(stream)
-            android.util.Log.w("ExportWrite", "Unable to checkpoint export metadata", error)
+            android.util.Log.w("ExportWrite", "Unable to checkpoint export metadata")
             false
         }
     }
@@ -89,8 +89,8 @@ internal object ExportDocumentWriter {
             !DocumentsContract.deleteDocument(context.contentResolver, uri)
         } catch (_: FileNotFoundException) {
             false // The newly created target has already gone away.
-        } catch (error: Exception) {
-            android.util.Log.w("ExportWrite", "Unable to remove incomplete export", error)
+        } catch (_: Exception) {
+            android.util.Log.w("ExportWrite", "Unable to remove incomplete export")
             true
         }
     }
