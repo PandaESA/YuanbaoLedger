@@ -110,7 +110,7 @@ internal fun CsvImportPage(
                             if (source != null) {
                                 Text("来源账本 · ${source.name}（编号 ${source.sourceId}）")
                                 val targetName = when (val target = state.target) {
-                                    is CsvImportTarget.Existing -> target.ledger.name
+                                    is CsvImportTarget.Existing -> target.name
                                     is CsvImportTarget.New -> target.name.ifBlank { "新建账本" }
                                     null -> "请选择账本"
                                 }
@@ -233,7 +233,7 @@ private fun CsvTargetInput(target: CsvImportTarget?, ledgers: List<Ledger>, enab
             colors = ButtonDefaults.outlinedButtonColors(contentColor = MaterialTheme.colorScheme.onSurface)
         ) {
             Text(when (target) {
-                is CsvImportTarget.Existing -> "${target.ledger.name} · ${ledgerCurrency(target.currency).label}"
+                is CsvImportTarget.Existing -> "${target.name} · ${ledgerCurrency(target.currency).label}"
                 is CsvImportTarget.New -> "新建账本"
                 null -> "选择账本"
             }, maxLines = if (largeFont) Int.MAX_VALUE else 2, overflow = TextOverflow.Ellipsis)

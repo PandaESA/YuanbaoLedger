@@ -30,8 +30,8 @@ import javax.inject.Inject
 internal sealed interface CsvImportTarget {
     val currency: String
 
-    data class Existing(val ledger: Ledger) : CsvImportTarget {
-        override val currency get() = ledger.currencyCode
+    data class Existing(val id: Long, val name: String, override val currency: String) : CsvImportTarget {
+        constructor(ledger: Ledger) : this(ledger.id, ledger.name, ledger.currencyCode)
     }
 
     data class New(val name: String = "", override val currency: String = "CNY") : CsvImportTarget
@@ -71,7 +71,7 @@ internal class CsvImportRepository @Inject constructor(
         val categoryDao = database.categoryDao()
         return TransactionType.entries.flatMap { type ->
             when (target) {
-                is CsvImportTarget.Existing -> categoryDao.getManagedForLedger(target.ledger.id, type)
+                is CsvImportTarget.Existing -> categoryDao.getManagedForLedger(target.id, type)
                 is CsvImportTarget.New -> categoryDao.getGlobalForType(type)
             }.filter { it.isCustom || it.name != "设置" }.map {
                 CsvDestinationCategory(it.id, CsvCategory(type, it.name), it.isCustom, it.isEnabled)
@@ -84,7 +84,7 @@ internal class CsvImportRepository @Inject constructor(
         file: ParsedBillCsv,
         choices: Map<CsvCategory, CsvCategoryChoice>
     ): CsvImportReview = database.withTransaction {
-        val ledgerId = (target as? CsvImportTarget.Existing)?.ledger?.id
+        val ledgerId = (target as? CsvImportTarget.Existing)?.id
         if (ledgerId != null && dao.hasBatch(ledgerId, file.fingerprint)) return@withTransaction CsvImportReview(alreadyImported = true)
         validateTarget(file, target, ledgerId)
         if (ledgerId == null) return@withTransaction CsvImportReview()
@@ -103,7 +103,7 @@ internal class CsvImportRepository @Inject constructor(
         skipDuplicates: Boolean,
         replaceAssets: Boolean = false
     ): CsvImportResult = database.withTransaction {
-        val targetId = (target as? CsvImportTarget.Existing)?.ledger?.id
+        val targetId = (target as? CsvImportTarget.Existing)?.id
         if (targetId != null && dao.hasBatch(targetId, file.fingerprint)) throw CsvImportException("此文件已导入该账本")
         val current = validateTarget(file, target, targetId)
         val backup = file.backup

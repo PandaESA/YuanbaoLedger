@@ -45,7 +45,7 @@ class CsvImportDataTest {
         withDatabase { db ->
             val fixture = fixture(db)
             val target = fixture.selectedTarget()
-            val id = target.ledger.id
+            val id = target.id
             val other = fixture.ledgers.createLedger(LedgerInput("其他 USD 账本", currencyCode = "USD"))
             val budgets = RoomBudgetRepository(db)
             val assets = RoomAssetRepository(db, db.assetDao(), db.assetSnapshotDao())
@@ -97,14 +97,14 @@ class CsvImportDataTest {
             val file = csv(row, row, "2026-01-01,支出,餐饮,1,另一个备注")
             val choices = optionsFor(file, fixture.importer.targetCategories(target))
             val category = (choices.getValue(file.bills.first().category) as CsvCategoryChoice.Existing).id
-            db.transactionDao().insert(TransactionEntity(ledgerId = target.ledger.id, categoryId = category,
+            db.transactionDao().insert(TransactionEntity(ledgerId = target.id, categoryId = category,
                 type = TransactionType.EXPENSE, amountInFen = 100, note = "同日同额", occurredAt = LocalDate.of(2026, 1, 1)))
             val review = fixture.importer.review(target, file, choices)
             assertEquals(listOf(2), review.duplicateLines)
             val result = fixture.importer.commit(target, file, choices, review, true)
             assertEquals(1, result.skipped)
             assertEquals(2, result.totals.count)
-            assertEquals(3, fixture.transactions.getAllTransactions(target.ledger.id).size)
+            assertEquals(3, fixture.transactions.getAllTransactions(target.id).size)
             assertTrue(fixture.importer.review(target, file, choices).alreadyImported)
             expect<CsvImportException> { fixture.importer.commit(target, file, choices, review, false) }
 
@@ -123,7 +123,7 @@ class CsvImportDataTest {
             val category = fixture.importer.targetCategories(target).single { it.key == file.bills.single().category }
             val choices = mapOf(category.key to CsvCategoryChoice.Existing(category.id))
             val initial = fixture.importer.review(target, file, choices)
-            val id = target.ledger.id
+            val id = target.id
             db.transactionDao().insert(TransactionEntity(ledgerId = id, categoryId = category.id, type = category.key.type,
                 amountInFen = 100, occurredAt = LocalDate.of(2026, 1, 1)))
             expect<CsvReviewChanged> { fixture.importer.commit(target, file, choices, initial, false) }
@@ -161,7 +161,7 @@ class CsvImportDataTest {
         withDatabase { db ->
             val fixture = fixture(db)
             val target = fixture.selectedTarget()
-            val id = target.ledger.id
+            val id = target.id
             val file = csv("2026-01-01,支出,餐饮,0.01,")
             val choices = optionsFor(file, fixture.importer.targetCategories(target))
             val category = (choices.getValue(file.bills.first().category) as CsvCategoryChoice.Existing).id

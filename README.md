@@ -95,6 +95,33 @@
 
 需要用自己的密钥生成可持续覆盖安装的个人构建时，按[日常开发与个人构建](RELEASE_SIGNING.md#日常开发与个人构建)设置个人签名。个人 Release 使用应用 ID `com.yuanbao.ledger.personal`。
 
+### CSV 与备份恢复专项测试
+
+在 Windows 上使用专用 Android 9（API 28）模拟器和虚构账本。将 `ANDROID_HOME` 设为 Android SDK 目录，`JAVA_HOME` 设为 JDK 17，使用 Python 3.10 或更高版本。CSV 与 Excel 往返测试还需要安装桌面版 Excel 和 Power Query。
+
+从项目根目录构建两份 Debug APK。将 `$serial` 与 `$avd` 换成专用模拟器的实际值，核对 `emu avd name` 的第一行与预期名称一致后再安装。启动应用并等待默认账本建立。
+
+```powershell
+.\gradlew.bat :app:assembleDebug :app:assembleDebugAndroidTest
+$adb = Join-Path $env:ANDROID_HOME 'platform-tools\adb.exe'
+$serial = '填入专用模拟器的 adb 序列'
+$avd = '填入专用 AVD 名称'
+& $adb devices
+& $adb -s $serial emu avd name
+& $adb -s $serial install -r app/build/outputs/apk/debug/app-debug.apk
+& $adb -s $serial install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+& $adb -s $serial shell am start -W -n com.yuanbao.ledger/.MainActivity
+```
+
+下表链接记录历史 Debug 构建的结果及复现命令。运行各工具后，本次验证结果写入命令指定的 `--output` 目录。正式 APK 的签名、安装与功能结果由对应候选的验收记录跟踪。
+
+| 专项 | 历史结果与复现命令 |
+| --- | --- |
+| CSV 与外部表格往返、无效文件及读取授权撤销 | [CSV 外部兼容性](docs/csv-external-compatibility/validation.json) |
+| v2 备份在生成、保存选择和写入期间的中断恢复 | [v2 备份进程恢复](docs/v2-backup-process-recovery/validation.json) |
+| CSV 导入中断后保留目标账本并恢复或重试 | [CSV 导入进程恢复](docs/csv-import-process-recovery/validation.json) |
+| CSV、v2 备份和 PNG 导出在授权撤销、缓存失效后的反馈与重试 | [导出失效处理](docs/export-expiry-validation/validation.json) |
+
 ## 已知限制与开发计划
 
 - **导出失败**时，若系统文件提供器无法清理目标，可能留下不完整的文件。第三方云盘、微信等接收方及较旧 Android 真机仍待专项验收。[写入验收记录](EXPORT_WRITE_RELIABILITY.md) · [分享验收记录](REPORT_SHARE_RELIABILITY.md)

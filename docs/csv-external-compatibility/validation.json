@@ -1,0 +1,176 @@
+{
+  "validationDate": "2026-11-27",
+  "evidenceScope": "本报告记录历史 Debug 构建的专用模拟器验收。当前整合候选的结果以该候选的构建与验收记录为准。",
+  "applicationSourceCommit": "<private-development-baseline>",
+  "application": {
+    "id": "com.yuanbao.ledger",
+    "variant": "debug",
+    "versionName": "0.1.0",
+    "versionCode": 1,
+    "apkSha256": "96da55ab9a0c7996585cd511087b1ac7604c867ca0e18f4bcf9a8b65735eb8d9"
+  },
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "jdk": 17
+  },
+  "scope": {
+    "roundtrip": "Android 通过系统文件选择器真实保存五列 UTF-8 CSV。Excel Power Query 的 Csv.Document 使用逗号、UTF-8 和引号内换行支持，五列设为文本并保留首行表头。Excel 原生另存 UTF-8 CSV 后，校验实际单元格及文件，随后在 Android 通过系统选择器打开另存文件。",
+    "autoConversion": "Excel 自动识别的原始探测直接读取单元格 Value2。超长金额被转为 12345678901234.5。用于往返的数据由 Power Query 保留原始文本。",
+    "invalidDocuments": "测试实际选择未知 v2 版本、缺引用类别、五列账单带引号字段截断和 v2 资产字段截断文件。缺引用和截断文件在异常前含有效记录。",
+    "revokedRead": "真实系统 OpenDocument 授予测试文档 URI 读权限。JDI 在 ContentResolver.openInputStream 前暂停应用工作线程。独立文档提供器撤销读授权，系统确认从已授予变为已撤销。随后使用相同有效字节通过 Downloads 导入。",
+    "database": "只读复制 Room 数据库及 WAL。逐案对照相关账本、类别、账单、备注、预算、资产、快照和导入批次，核对整批拒绝和成功往返。"
+  },
+  "tests": {
+    "unit": {
+      "debug": {
+        "passed": 44,
+        "failed": 0,
+        "skipped": 0
+      },
+      "release": {
+        "passed": 44,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    "instrumented": {
+      "api": 28,
+      "classes": [
+        "CsvImportDataTest",
+        "CsvLedgerBackupDataTest"
+      ],
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "reproduction": {
+    "prerequisites": "安装 Microsoft Excel 与 Power Query。在安装 APK 前使用 adb emu avd name 核对专用 AVD 名称。构建两个 APK，安装后启动应用并等待首次账本建立。",
+    "build": ".\\gradlew.bat test assembleDebug assembleDebugAndroidTest --max-workers=1 --console=plain",
+    "command": "python tools/verify_csv_external_compatibility.py --serial $serial --expected-avd $avd --output app/build/reports/csv-external-compatibility --adb $adb",
+    "excelDocumentation": [
+      "https://learn.microsoft.com/en-us/powerquery-m/csv-document",
+      "https://learn.microsoft.com/en-us/office/vba/api/excel.xlfileformat"
+    ]
+  },
+  "run": {
+    "timestamp": "2026-11-27T05:24:23.481810+00:00",
+    "serial": "$serial",
+    "avd": "$avd",
+    "api": "28",
+    "excel": {
+      "engine": "Microsoft Excel",
+      "importEngine": "Excel Power Query CSV",
+      "version": "16.0",
+      "build": "20625",
+      "generalFirstDateAndAmount": {
+        "date": 46343,
+        "amount": 12345678901234.5
+      },
+      "cells": [
+        [
+          "日期",
+          "类型",
+          "类别",
+          "金额",
+          "备注"
+        ],
+        [
+          "2026-11-17",
+          "支出",
+          "表格差旅",
+          "12345678901234.56",
+          "差旅, \"往返\"\n第二行😀"
+        ],
+        [
+          "2024-02-29",
+          "收入",
+          "表格报销",
+          "30.50",
+          "中文报销"
+        ]
+      ],
+      "sourceSha256": "b2ab31696081440872d201a3ef5bcd20e972ea652d9bbe408f26df9fa87f26e6",
+      "savedSha256": "c90de75d65d9029a43022562909c025331183a95e69b28af48f3832828ffbceb",
+      "savedBytes": 175,
+      "utf8Bom": true
+    },
+    "import": {
+      "target_id": 9,
+      "target_name_preserved": true,
+      "source_unchanged": true,
+      "original_target_bill_preserved": true,
+      "added_rows": 2,
+      "bills": [
+        [
+          "2024-02-29",
+          "INCOME",
+          "表格报销",
+          3050,
+          "中文报销"
+        ],
+        [
+          "2026-11-17",
+          "EXPENSE",
+          "表格差旅",
+          1234567890123456,
+          "差旅, \"往返\"\n第二行😀"
+        ]
+      ],
+      "fingerprint": "c90de75d65d9029a43022562909c025331183a95e69b28af48f3832828ffbceb"
+    },
+    "rejected": [
+      {
+        "case": "unknown-version",
+        "feedback": "第 1 行 · 不支持的账本备份版本",
+        "entire_batch_rejected": true,
+        "target_preserved": true
+      },
+      {
+        "case": "missing-category",
+        "feedback": "第 5 行 · 找不到账单对应的类别",
+        "entire_batch_rejected": true,
+        "target_preserved": true
+      },
+      {
+        "case": "truncated-bills",
+        "feedback": "第 4 行 CSV 格式错误 · 双引号未闭合",
+        "entire_batch_rejected": true,
+        "target_preserved": true
+      },
+      {
+        "case": "truncated-backup",
+        "feedback": "第 5 行 CSV 格式错误 · 双引号未闭合",
+        "entire_batch_rejected": true,
+        "target_preserved": true
+      },
+      {
+        "case": "revoked-read",
+        "feedback": "无法读取 CSV，请检查文件后重试",
+        "entire_batch_rejected": true,
+        "target_preserved": true,
+        "read_grant_before": true,
+        "read_grant_after": false,
+        "source_sha256": "c90de75d65d9029a43022562909c025331183a95e69b28af48f3832828ffbceb",
+        "breakpoint": "PAUSED|DefaultDispatcher-worker-1|104"
+      }
+    ],
+    "fixture": {
+      "originalLedgerId": 1,
+      "fixtureLedgerId": 8,
+      "rows": 2,
+      "bytes": 186,
+      "sha256": "b2ab31696081440872d201a3ef5bcd20e972ea652d9bbe408f26df9fa87f26e6",
+      "ledgerName": "表格往返 285707",
+      "targetLedgerId": 9,
+      "targetLedgerName": "表格往返 285707 隔离"
+    },
+    "fixture_cleanup": {
+      "markerFound": true,
+      "restoredLedgerId": 1,
+      "removedLedgers": 2
+    },
+    "passed": true
+  }
+}

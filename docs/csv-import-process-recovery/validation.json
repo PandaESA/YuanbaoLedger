@@ -1,0 +1,301 @@
+{
+  "validationDate": "2026-11-27",
+  "evidenceScope": "本报告记录历史 Debug 构建的专用模拟器验收。当前整合候选的结果以该候选的构建与验收记录为准。",
+  "baseCommit": "<private-development-baseline>",
+  "application": {
+    "id": "com.yuanbao.ledger",
+    "variant": "debug",
+    "versionName": "0.1.0",
+    "versionCode": 1,
+    "apkSha256": "b10b019aa1b3327c762e85110ffa0febb0f25ae515d547c0d069423b5fab613d"
+  },
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "jdk": 17
+  },
+  "baseline": {
+    "apkSha256": "03711bb6e377f8afbb7a61f19b7864ca32d6cdf58a413f0ba8a1bdce940b4faf",
+    "format": "bills",
+    "phase": "picker",
+    "explicitlyChosenTarget": "验收账单-079559",
+    "targetDisplayedAfterRecovery": "个人 · 人民币（CNY）",
+    "originalTaskReturned": true,
+    "filePreviewRows": 2
+  },
+  "scope": {
+    "picker": "在真实系统 DocumentsUI 上等待应用停止并保存任务状态，回收原应用进程后在同一选择器选中合成文件。",
+    "reading": "源文件已读取表头，在解析工作线程暂停后回收。返回原任务保留目标，并检查重新选文件提示。",
+    "preview": "在完成预览后回收并重新选文件。v2 回收前勾选资产替换，重新预览后仍需明确确认。",
+    "writing": "在 Room 外层事务已写入账单、备注及适用的备份资产后，于批次记录写入前暂停。五列在生成的 DAO 入口，v2 在调用 DAO 的仓储协程中。",
+    "committed": "五列在界面显示导入完成后回收。v2 在 Room 提交返回后、界面显示完成前暂停并回收。",
+    "database": "用 run-as 读取 Room 数据库与 WAL 的只读副本。逐表对照目标账本、账单、类别、备注、资产、历史快照和去重批次，并核对原当前账本的数据与选择状态。",
+    "deviceScope": "两种格式均在专用 Android 9 模拟器中以真实合成文件验证。"
+  },
+  "unitTests": {
+    "debug": {
+      "passed": 44,
+      "failed": 0,
+      "skipped": 0
+    },
+    "release": {
+      "passed": 44,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "instrumentationRegression": {
+    "api": 28,
+    "classes": [
+      "CsvImportDataTest",
+      "CsvLedgerBackupDataTest"
+    ],
+    "passed": 10,
+    "failed": 0,
+    "skipped": 0
+  },
+  "reproduction": {
+    "setup": "确认 adb emu avd name 返回专用 AVD 的准确名称后，再安装两个 Debug APK。启动应用并等待首次账本建成。脚本通过 --serial 和 --expected-avd 再核验目标。",
+    "build": ".\\gradlew.bat test assembleDebug assembleDebugAndroidTest --max-workers=1 --console=plain",
+    "command": "python tools/verify_csv_import_process_restore.py --serial $serial --expected-avd $avd --output app/build/reports/csv-import-process-recovery --adb $adb",
+    "testProbes": "测试脚本在读取表头后和 Room 生成的 DAO 入口使用 JDI。提交后等界面显示完成再回收。"
+  },
+  "bills": {
+    "timestamp": "2026-11-27T04:31:50.546850+00:00",
+    "serial": "$serial",
+    "avd": "$avd",
+    "api": "28",
+    "fixture": {
+      "selectedId": 1,
+      "selectedName": "个人",
+      "bills": {
+        "id": 18,
+        "name": "验收账单-436733"
+      },
+      "backup": {
+        "id": 19,
+        "name": "验收备份-436733"
+      }
+    },
+    "fixture_cleanup": {
+      "selectedId": 1,
+      "selectedName": "个人",
+      "removedLedgers": 2
+    },
+    "cases": {
+      "bills": [
+        {
+          "pid_before": "8617",
+          "kill_method": "am kill",
+          "app_task": {
+            "record": "3068b67",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 63
+          },
+          "picker_task": {
+            "record": "5f450a8",
+            "component": "com.android.documentsui/.picker.PickActivity",
+            "task": 63
+          },
+          "pid_after": "9103",
+          "same_app_task": true,
+          "old_pid_disappeared": true,
+          "phase": "picker",
+          "preview": true,
+          "database_unchanged": true
+        },
+        {
+          "pid_before": "9103",
+          "kill_method": "am kill",
+          "app_task": {
+            "record": "3068b67",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 63
+          },
+          "picker_task": null,
+          "pid_after": "9356",
+          "same_app_task": true,
+          "old_pid_disappeared": true,
+          "phase": "reading",
+          "breakpoint": "PAUSED|DefaultDispatcher-worker-1|62",
+          "reselected": true,
+          "database_unchanged": true
+        },
+        {
+          "pid_before": "9356",
+          "kill_method": "am kill",
+          "app_task": {
+            "record": "3068b67",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 63
+          },
+          "picker_task": null,
+          "pid_after": "9678",
+          "same_app_task": true,
+          "old_pid_disappeared": true,
+          "phase": "preview",
+          "reselected": true,
+          "database_unchanged": true,
+          "replace_consent_required_again": false
+        },
+        {
+          "pid_before": "9678",
+          "kill_method": "am kill",
+          "app_task": {
+            "record": "3068b67",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 63
+          },
+          "picker_task": null,
+          "pid_after": "10046",
+          "same_app_task": true,
+          "old_pid_disappeared": true,
+          "phase": "writing",
+          "breakpoint": "PAUSED|arch_disk_io_0|121",
+          "transaction_rolled_back": true,
+          "reselected": true,
+          "replace_consent_required_again": false
+        },
+        {
+          "pid_before": "10046",
+          "kill_method": "am kill",
+          "app_task": {
+            "record": "3068b67",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 63
+          },
+          "picker_task": null,
+          "pid_after": "10398",
+          "same_app_task": true,
+          "old_pid_disappeared": true,
+          "phase": "committed",
+          "completion_feedback_visible": true,
+          "source_sha256": "f063947a89e6531a7e1276f1d87ff0618d1f01a0ebff0c041d1eead15ab68e74",
+          "committed_rows": 2,
+          "duplicate_rejected": true,
+          "committed_snapshot_unchanged": true
+        }
+      ]
+    },
+    "passed": true
+  },
+  "backup": {
+    "timestamp": "2026-11-27T04:30:20.411651+00:00",
+    "serial": "$serial",
+    "avd": "$avd",
+    "api": "28",
+    "fixture": {
+      "selectedId": 1,
+      "selectedName": "个人",
+      "bills": {
+        "id": 2,
+        "name": "验收账单-725537"
+      },
+      "backup": {
+        "id": 3,
+        "name": "验收备份-725537"
+      }
+    },
+    "fixture_cleanup": {
+      "selectedId": 1,
+      "selectedName": "个人",
+      "removedLedgers": 2
+    },
+    "cases": {
+      "backup": [
+        {
+          "pid_before": "4374",
+          "kill_method": "am kill",
+          "app_task": {
+            "record": "1014a6b",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 7
+          },
+          "picker_task": {
+            "record": "43993d5",
+            "component": "com.android.documentsui/.picker.PickActivity",
+            "task": 7
+          },
+          "pid_after": "6239",
+          "same_app_task": true,
+          "old_pid_disappeared": true,
+          "phase": "picker",
+          "preview": true,
+          "database_unchanged": true
+        },
+        {
+          "pid_before": "6239",
+          "kill_method": "am kill",
+          "app_task": {
+            "record": "1014a6b",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 7
+          },
+          "picker_task": null,
+          "pid_after": "6781",
+          "same_app_task": true,
+          "old_pid_disappeared": true,
+          "phase": "reading",
+          "breakpoint": "PAUSED|DefaultDispatcher-worker-1|62",
+          "reselected": true,
+          "database_unchanged": true
+        },
+        {
+          "pid_before": "6781",
+          "kill_method": "am kill",
+          "app_task": {
+            "record": "1014a6b",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 7
+          },
+          "picker_task": null,
+          "pid_after": "7357",
+          "same_app_task": true,
+          "old_pid_disappeared": true,
+          "phase": "preview",
+          "reselected": true,
+          "database_unchanged": true,
+          "replace_consent_required_again": true
+        },
+        {
+          "pid_before": "7357",
+          "kill_method": "am kill",
+          "app_task": {
+            "record": "1014a6b",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 7
+          },
+          "picker_task": null,
+          "pid_after": "8062",
+          "same_app_task": true,
+          "old_pid_disappeared": true,
+          "phase": "writing",
+          "breakpoint": "PAUSED|arch_disk_io_3|159",
+          "transaction_rolled_back": true,
+          "reselected": true,
+          "replace_consent_required_again": true
+        },
+        {
+          "pid_before": "8062",
+          "kill_method": "am kill",
+          "app_task": {
+            "record": "1014a6b",
+            "component": "com.yuanbao.ledger/.MainActivity",
+            "task": 7
+          },
+          "picker_task": null,
+          "pid_after": "8598",
+          "same_app_task": true,
+          "old_pid_disappeared": true,
+          "phase": "committed",
+          "breakpoint": "PAUSED|DefaultDispatcher-worker-3|177",
+          "source_sha256": "09a4e38dc032d47864901006509bdbbae799bc4850f6c6d348a7931cccf1812d",
+          "committed_rows": 2,
+          "duplicate_rejected": true,
+          "committed_snapshot_unchanged": true
+        }
+      ]
+    },
+    "passed": true
+  }
+}

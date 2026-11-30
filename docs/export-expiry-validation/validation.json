@@ -1,0 +1,358 @@
+{
+  "validationDate": "2026-11-27",
+  "evidenceScope": "本报告记录历史 Debug 构建的专用模拟器验收。当前整合候选的结果以该候选的构建与验收记录为准。",
+  "applicationSourceCommit": "<private-development-baseline>",
+  "application": {
+    "id": "com.yuanbao.ledger",
+    "variant": "debug",
+    "versionName": "0.1.0",
+    "versionCode": 1,
+    "apkSha256": "6e694482abd5da18ad0334b9346ab7778c7f7073faf2c95c1cd180163cde10d8"
+  },
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "jdk": 17
+  },
+  "scope": {
+    "cacheTrim": "在真实系统保存选择器打开时执行 pm trim-caches 1099511627776 internal。确认 Android 删除本次应用缓存快照，并在原选择器继续确认保存以核对反馈。",
+    "uriRevocation": "由受控文档提供器撤销 Android 正式授予的读写 URI 权限。JDI 在记录写入检查点后、首次打开目标之前暂停应用工作线程。系统权限检查从已授予变为已撤销。受控提供器记录目标从未打开。",
+    "taskRemoval": "通过 Pixel 系统概览上划移除打开文件选择器的旧任务，核对旧任务消失，重新启动获得新任务并完成新导出。",
+    "stagingExpiry": "使用本次真实快照创建两份测试暂存，将一份的修改时间设为约八天前。下一次生成清理过期暂存，保留较新的暂存。",
+    "completedFiles": "每种格式首先通过系统 Downloads 保存成品。每个场景重新读取成品并逐字节比较。五列账单和 v2 文件解析出三笔合成账单，月报 PNG 另外经过完整图像解码。",
+    "retry": "重导使用受控提供器中的新文档。夹具清理该提供器内的本轮目标，之前保存在 Downloads 的成品独立保留至核验完成。"
+  },
+  "finding": {
+    "formats": [
+      "csv",
+      "backup",
+      "png"
+    ],
+    "description": "清理快照后，系统选择器确认保存创建了目标，应用提示临时文件失效并允许重导。测试文档提供器仍保留 0 字节目标。",
+    "targetBytes": 0
+  },
+  "unitTests": {
+    "debug": {
+      "passed": 44,
+      "failed": 0,
+      "skipped": 0
+    },
+    "release": {
+      "passed": 44,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "instrumentationRegression": {
+    "api": 28,
+    "class": "com.yuanbao.ledger.ExportWriteInterruptionTest",
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0
+  },
+  "decodedOriginalPng": {
+    "format": "PNG",
+    "width": 1080,
+    "height": 3082,
+    "mode": "RGBA"
+  },
+  "reproduction": {
+    "setup": "使用专用 AVD，并在安装前用 adb emu avd name 核对名称。构建和安装两个 Debug APK 后，启动应用并等待首次账本建成。",
+    "build": ".\\gradlew.bat test assembleDebug assembleDebugAndroidTest --max-workers=1 --console=plain",
+    "commands": [
+      "python tools/verify_export_expiry.py --serial $serial --expected-avd $avd --formats csv backup --output app/build/reports/export-expiry-csv --adb $adb",
+      "python tools/verify_export_expiry.py --serial $serial --expected-avd $avd --formats png --output app/build/reports/export-expiry-png --adb $adb"
+    ]
+  },
+  "csvAndBackupRun": {
+    "timestamp": "2026-11-27T05:06:45.170709+00:00",
+    "avd": "$avd",
+    "serial": "$serial",
+    "api": "28",
+    "report_fixture": {
+      "originalLedgerId": 1,
+      "fixtureLedgerId": 6,
+      "rows": 3,
+      "month": "2026-11",
+      "ledgerName": "月报 PNG 进程恢复 20261127-130230-371950",
+      "incomeInFen": 40000,
+      "expenseInFen": 15000
+    },
+    "fixture_cleanup": {
+      "markerFound": true,
+      "restoredLedgerId": 1,
+      "removedLedgers": 2
+    },
+    "formats": {
+      "csv": {
+        "baseline": {
+          "filename": "月报 PNG 进程恢复 20261127-130230-371950-2026-11-27.csv",
+          "bytes": 234,
+          "sha256": "a474f12d4df367d1334bcccf912f0bf7a1dd54c25a2bfe86b4e4d41690524559",
+          "rows": 3
+        },
+        "cases": [
+          {
+            "phase": "cache_trim",
+            "picker": {
+              "record": "c1645ff",
+              "component": "com.android.documentsui/.picker.PickActivity",
+              "task": 10
+            },
+            "removed_snapshot_sha256": "a474f12d4df367d1334bcccf912f0bf7a1dd54c25a2bfe86b4e4d41690524559",
+            "feedback": "临时CSV已失效，请重新导出",
+            "target_deleted": false,
+            "target_bytes": 0,
+            "retry": {
+              "bytes": 234,
+              "sha256": "a474f12d4df367d1334bcccf912f0bf7a1dd54c25a2bfe86b4e4d41690524559"
+            },
+            "completed_sha256": {
+              "csv": "a474f12d4df367d1334bcccf912f0bf7a1dd54c25a2bfe86b4e4d41690524559"
+            }
+          },
+          {
+            "phase": "uri_revoked",
+            "breakpoint": "PAUSED|DefaultDispatcher-worker-4|64",
+            "write_grant_before": true,
+            "write_grant_after": false,
+            "opens": 0,
+            "feedback": "导出失败，目标文件可能不完整，请重新导出",
+            "retry": {
+              "bytes": 234,
+              "sha256": "a474f12d4df367d1334bcccf912f0bf7a1dd54c25a2bfe86b4e4d41690524559"
+            },
+            "completed_sha256": {
+              "csv": "a474f12d4df367d1334bcccf912f0bf7a1dd54c25a2bfe86b4e4d41690524559"
+            }
+          },
+          {
+            "phase": "task_removed",
+            "old_task": {
+              "record": "3be53c9",
+              "component": "com.yuanbao.ledger/.MainActivity",
+              "task": 10
+            },
+            "new_task": {
+              "record": "1521e76",
+              "component": "com.yuanbao.ledger/.MainActivity",
+              "task": 11
+            },
+            "old_task_gone": true,
+            "old_picker_reopened": false,
+            "no_destination_created_by_old_task": true,
+            "retry": {
+              "bytes": 234,
+              "sha256": "a474f12d4df367d1334bcccf912f0bf7a1dd54c25a2bfe86b4e4d41690524559"
+            },
+            "completed_sha256": {
+              "csv": "a474f12d4df367d1334bcccf912f0bf7a1dd54c25a2bfe86b4e4d41690524559"
+            }
+          },
+          {
+            "phase": "staging_expired",
+            "age_seconds": 691200,
+            "expired_removed": true,
+            "fresh_stage_unchanged": true,
+            "retry": {
+              "bytes": 234,
+              "sha256": "a474f12d4df367d1334bcccf912f0bf7a1dd54c25a2bfe86b4e4d41690524559"
+            },
+            "completed_sha256": {
+              "csv": "a474f12d4df367d1334bcccf912f0bf7a1dd54c25a2bfe86b4e4d41690524559"
+            }
+          }
+        ]
+      },
+      "backup": {
+        "baseline": {
+          "filename": "月报 PNG 进程恢复 20261127-130230-371950_CNY_账本6_2026-11-27_050501.csv",
+          "bytes": 487,
+          "sha256": "daa01222ad08a4c973a03f43ca7abbd4161c962c3440af16200057d53bd13b62",
+          "rows": 3
+        },
+        "cases": [
+          {
+            "phase": "cache_trim",
+            "picker": {
+              "record": "42f2663",
+              "component": "com.android.documentsui/.picker.PickActivity",
+              "task": 12
+            },
+            "removed_snapshot_sha256": "daa01222ad08a4c973a03f43ca7abbd4161c962c3440af16200057d53bd13b62",
+            "feedback": "临时CSV已失效，请重新导出",
+            "target_deleted": false,
+            "target_bytes": 0,
+            "retry": {
+              "bytes": 487,
+              "sha256": "daa01222ad08a4c973a03f43ca7abbd4161c962c3440af16200057d53bd13b62"
+            },
+            "completed_sha256": {
+              "csv": "a474f12d4df367d1334bcccf912f0bf7a1dd54c25a2bfe86b4e4d41690524559",
+              "backup": "daa01222ad08a4c973a03f43ca7abbd4161c962c3440af16200057d53bd13b62"
+            }
+          },
+          {
+            "phase": "uri_revoked",
+            "breakpoint": "PAUSED|DefaultDispatcher-worker-3|64",
+            "write_grant_before": true,
+            "write_grant_after": false,
+            "opens": 0,
+            "feedback": "导出失败，目标文件可能不完整，请重新导出",
+            "retry": {
+              "bytes": 487,
+              "sha256": "daa01222ad08a4c973a03f43ca7abbd4161c962c3440af16200057d53bd13b62"
+            },
+            "completed_sha256": {
+              "csv": "a474f12d4df367d1334bcccf912f0bf7a1dd54c25a2bfe86b4e4d41690524559",
+              "backup": "daa01222ad08a4c973a03f43ca7abbd4161c962c3440af16200057d53bd13b62"
+            }
+          },
+          {
+            "phase": "task_removed",
+            "old_task": {
+              "record": "d060b83",
+              "component": "com.yuanbao.ledger/.MainActivity",
+              "task": 12
+            },
+            "new_task": {
+              "record": "7ca3599",
+              "component": "com.yuanbao.ledger/.MainActivity",
+              "task": 13
+            },
+            "old_task_gone": true,
+            "old_picker_reopened": false,
+            "no_destination_created_by_old_task": true,
+            "retry": {
+              "bytes": 487,
+              "sha256": "daa01222ad08a4c973a03f43ca7abbd4161c962c3440af16200057d53bd13b62"
+            },
+            "completed_sha256": {
+              "csv": "a474f12d4df367d1334bcccf912f0bf7a1dd54c25a2bfe86b4e4d41690524559",
+              "backup": "daa01222ad08a4c973a03f43ca7abbd4161c962c3440af16200057d53bd13b62"
+            }
+          },
+          {
+            "phase": "staging_expired",
+            "age_seconds": 691200,
+            "expired_removed": true,
+            "fresh_stage_unchanged": true,
+            "retry": {
+              "bytes": 487,
+              "sha256": "daa01222ad08a4c973a03f43ca7abbd4161c962c3440af16200057d53bd13b62"
+            },
+            "completed_sha256": {
+              "csv": "a474f12d4df367d1334bcccf912f0bf7a1dd54c25a2bfe86b4e4d41690524559",
+              "backup": "daa01222ad08a4c973a03f43ca7abbd4161c962c3440af16200057d53bd13b62"
+            }
+          }
+        ]
+      }
+    },
+    "passed": true
+  },
+  "pngRun": {
+    "timestamp": "2026-11-27T05:05:46.551632+00:00",
+    "avd": "$avd",
+    "serial": "$serial",
+    "api": "28",
+    "report_fixture": {
+      "originalLedgerId": 1,
+      "fixtureLedgerId": 20,
+      "rows": 3,
+      "month": "2026-11",
+      "ledgerName": "月报 PNG 进程恢复 20261127-130313-541851",
+      "incomeInFen": 40000,
+      "expenseInFen": 15000
+    },
+    "fixture_cleanup": {
+      "markerFound": true,
+      "restoredLedgerId": 1,
+      "removedLedgers": 2
+    },
+    "formats": {
+      "png": {
+        "baseline": {
+          "filename": "2026-11-月账单.png",
+          "bytes": 241473,
+          "sha256": "7449fa856be15dcf559c39e121d750cd7aaeb70d96298671a164169d6b167a59",
+          "width": 1080,
+          "height": 3082
+        },
+        "cases": [
+          {
+            "phase": "cache_trim",
+            "picker": {
+              "record": "86cd65f",
+              "component": "com.android.documentsui/.picker.PickActivity",
+              "task": 65
+            },
+            "removed_snapshot_sha256": "7449fa856be15dcf559c39e121d750cd7aaeb70d96298671a164169d6b167a59",
+            "feedback": "临时报告已失效，请重新导出",
+            "target_deleted": false,
+            "target_bytes": 0,
+            "retry": {
+              "bytes": 241473,
+              "sha256": "7449fa856be15dcf559c39e121d750cd7aaeb70d96298671a164169d6b167a59"
+            },
+            "completed_sha256": {
+              "png": "7449fa856be15dcf559c39e121d750cd7aaeb70d96298671a164169d6b167a59"
+            }
+          },
+          {
+            "phase": "uri_revoked",
+            "breakpoint": "PAUSED|DefaultDispatcher-worker-5|64",
+            "write_grant_before": true,
+            "write_grant_after": false,
+            "opens": 0,
+            "feedback": "保存失败，目标文件可能不完整，请重新导出",
+            "retry": {
+              "bytes": 241473,
+              "sha256": "7449fa856be15dcf559c39e121d750cd7aaeb70d96298671a164169d6b167a59"
+            },
+            "completed_sha256": {
+              "png": "7449fa856be15dcf559c39e121d750cd7aaeb70d96298671a164169d6b167a59"
+            }
+          },
+          {
+            "phase": "task_removed",
+            "old_task": {
+              "record": "db0a454",
+              "component": "com.yuanbao.ledger/.MainActivity",
+              "task": 65
+            },
+            "new_task": {
+              "record": "a23dfb2",
+              "component": "com.yuanbao.ledger/.MainActivity",
+              "task": 66
+            },
+            "old_task_gone": true,
+            "old_picker_reopened": false,
+            "no_destination_created_by_old_task": true,
+            "retry": {
+              "bytes": 241473,
+              "sha256": "7449fa856be15dcf559c39e121d750cd7aaeb70d96298671a164169d6b167a59"
+            },
+            "completed_sha256": {
+              "png": "7449fa856be15dcf559c39e121d750cd7aaeb70d96298671a164169d6b167a59"
+            }
+          },
+          {
+            "phase": "staging_expired",
+            "age_seconds": 691200,
+            "expired_removed": true,
+            "fresh_stage_unchanged": true,
+            "retry": {
+              "bytes": 241473,
+              "sha256": "7449fa856be15dcf559c39e121d750cd7aaeb70d96298671a164169d6b167a59"
+            },
+            "completed_sha256": {
+              "png": "7449fa856be15dcf559c39e121d750cd7aaeb70d96298671a164169d6b167a59"
+            }
+          }
+        ]
+      }
+    },
+    "passed": true
+  }
+}

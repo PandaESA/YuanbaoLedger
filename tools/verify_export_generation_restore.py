@@ -68,7 +68,7 @@ class GenerationAudit(WriteAudit):
         self.node(description=inventory)
         if format == 'csv':
             self.tap(self.node(text='设置')); self.node(description='设置列表')
-            return self.node(text='数据导出')
+            return self.node(text=self.export_action(format))
         self.tap(self.node(text='账单'))
         if self.report_fixture is not None:
             self.confirm_populated_report()
@@ -95,7 +95,7 @@ class GenerationAudit(WriteAudit):
         self.shell(f'run-as {PACKAGE} mkdir -p {CHECKPOINTS}')
         before = self.names(CHECKPOINTS)
         self.save_to_provider()
-        feedback = '账单已导出' if format == 'csv' else '报告图片已保存'
+        feedback = self.saved_feedback(format)
         self.node(text=feedback)
         docs = self.documents()
         assert len(docs) == 1, docs
@@ -120,7 +120,8 @@ class GenerationAudit(WriteAudit):
         assert re.fullmatch(r'\d+', pid), pid
         provider_pid = self.shell('pidof ' + PROVIDER_PROCESS)
         assert re.fullmatch(r'\d+', provider_pid) and provider_pid != pid
-        paged_csv = format == 'csv' and self.csv_fixture is not None
+        fixture_csv = format == 'csv' and self.csv_fixture is not None
+        paged_csv = fixture_csv and not self.args.ledger_backup
         report = self.report_fixture.fixture if format == 'png' and self.report_fixture is not None else None
         type_name, method, line = self.breakpoint(mode, paged_csv)
         gate = Gate(self, pid, line, label, type_name, method)
@@ -142,7 +143,7 @@ class GenerationAudit(WriteAudit):
         image = png_dimensions(original) if report is not None and mode != 'early' else None
         if paged_csv and mode == 'partial':
             assert size < self.csv_fixture.fixture['bytes'], size
-        if paged_csv and mode == 'completed':
+        if fixture_csv and size > 0 and (not paged_csv or mode == 'completed'):
             self.csv_fixture.validate_csv(original)
         self.node(text='正在生成CSV…' if format == 'csv' else '正在生成…')
         self.screenshot(label + '-generating')
@@ -179,7 +180,7 @@ class GenerationAudit(WriteAudit):
         assert self.resumed_activity() == task, 'Recovery must resume the original MainActivity record'
         self.node(description='设置列表' if format == 'csv' else '单月报告列表')
         self.wait('staging and snapshot removed',lambda: self.cache_missing(staging) and self.cache_missing(source))
-        action = '数据导出' if format == 'csv' else '保存图片'
+        action = self.export_action(format)
         assert self.node(text=action).get('enabled') == 'true'
         self.screenshot(label + '-restored')
         retry = mode != 'completed'
@@ -192,9 +193,9 @@ class GenerationAudit(WriteAudit):
             pattern = r'ledger-[\w.-]+\.csv' if format == 'csv' else r'monthly-[\w.-]+\.png'
             fresh_source = self.owned_file(directory, before_retry, pattern)
             assert fresh_source != source
-            if paged_csv or report is not None:
+            if fixture_csv or report is not None:
                 fresh = self.adb('exec-out', 'run-as', PACKAGE, 'cat', fresh_source)
-                if paged_csv:
+                if fixture_csv:
                     self.csv_fixture.validate_csv(fresh)
                     assert fresh.startswith(original), 'Retry changed the verified CSV prefix'
                 else:
@@ -208,12 +209,13 @@ class GenerationAudit(WriteAudit):
                 self.node(text='已取消导出' if format == 'csv' else '已取消保存')
             self.wait('retry snapshot removed',lambda: self.cache_missing(fresh_source))
         assert not (self.names(directory) - before), 'An audit snapshot was not removed'
-        result = {'format':format,'mode':mode,'worker_event':event,'pid_before':pid,'pid_after':new_pid,'provider_pid':provider_pid,
+        result = {'format':'v2 backup' if format == 'csv' and self.args.ledger_backup else format,
+                  'mode':mode,'worker_event':event,'pid_before':pid,'pid_after':new_pid,'provider_pid':provider_pid,
                   'breakpoint': {'type': type_name, 'method': method, 'line': line}, 'original_task': task,
                   'kill_method':kill_method,'stopped_with_saved_state':True,'staging_bytes':size,'staging_sha256':original_hash,
                   'same_task': True, 'old_pid_disappeared': True,
                   'snapshot_published_before_kill':mode=='completed','feedback':feedback,
-                  'retry_and_cancel_passed':retry and not paged_csv and report is None,
+                  'retry_and_cancel_passed':retry and not fixture_csv and report is None,
                   'image':image, 'data_rows':report['rows'] if report is not None else None,
                   'retry_target': retry_target, 'own_cache_cleaned':True,'target':target,'passed':True}
         print(json.dumps(result,ensure_ascii=False),flush=True); return result
@@ -228,16 +230,12 @@ class GenerationAudit(WriteAudit):
         settings={key:self.shell('settings get system '+key) for key in ('accelerometer_rotation','user_rotation')}
         self.active_gate = None
         cases = []
-        if self.args.paged_fixture:
-            assert 'csv' in self.args.formats, 'The paged fixture requires CSV'
-            self.csv_fixture = CsvAudit(self.args)
+        fixture_scope = nullcontext()
+        if self.args.paged_fixture or self.args.ledger_backup:
+            fixture_scope = self.csv_fixture_scope()
         elif self.args.populated_report:
             assert 'png' in self.args.formats, 'The populated report fixture requires PNG'
             self.report_fixture = CsvAudit(self.args)
-        fixture_scope = nullcontext()
-        if self.csv_fixture is not None:
-            fixture_scope = self.csv_fixture.paged_fixture()
-        elif self.report_fixture is not None:
             fixture_scope = self.report_fixture.seeded_fixture('report')
         try:
             with fixture_scope:
@@ -287,5 +285,6 @@ if __name__=='__main__':
     fixtures = parser.add_mutually_exclusive_group()
     fixtures.add_argument('--paged-fixture', action='store_true', help='Use isolated cross-page records and pause CSV after its first page.')
     fixtures.add_argument('--populated-report', action='store_true', help='Use a month report with isolated income and expenses.')
+    fixtures.add_argument('--ledger-backup', action='store_true', help='Exercise the v2 backup action with an isolated ledger (use --formats csv).')
     parser.add_argument('--output',type=Path,default=Path(__file__).resolve().parents[1]/'app/build/reports/export-generation-interruption')
     GenerationAudit(parser.parse_args()).run()

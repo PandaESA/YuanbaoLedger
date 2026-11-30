@@ -1,0 +1,544 @@
+{
+  "validationDate": "2026-11-27",
+  "evidenceScope": "本报告记录历史 Debug 构建的专用模拟器验收。当前整合候选的结果以该候选的构建与验收记录为准。",
+  "applicationSourceCommit": "<private-development-baseline>",
+  "application": {
+    "id": "com.yuanbao.ledger",
+    "variant": "debug",
+    "versionName": "0.1.0",
+    "versionCode": 1,
+    "apkSha256": "a7b5d47a60fc682a8a7cf80b68f4a837b425b71dabfa59df0636432bcc2b19b4"
+  },
+  "toolchain": {
+    "agp": "8.6.1",
+    "gradle": "8.7",
+    "jdk": 17
+  },
+  "device": {
+    "serial": "$serial",
+    "avd": "$avd",
+    "android": "9",
+    "api": 28,
+    "build": "6736742",
+    "emulatedProfile": "Pixel 2"
+  },
+  "unitTests": {
+    "debug": {
+      "passed": 43
+    },
+    "release": {
+      "passed": 43
+    }
+  },
+  "instrumentationRegression": {
+    "api": 28,
+    "classes": [
+      "com.yuanbao.ledger.CsvLedgerBackupDataTest",
+      "com.yuanbao.ledger.ExportGenerationInterruptionTest",
+      "com.yuanbao.ledger.ExportWriteInterruptionTest"
+    ],
+    "passed": 23,
+    "failed": 0,
+    "skipped": 0
+  },
+  "scope": {
+    "generation": "JDI 仅暂停 Debug APK 的生成工作线程。分别在输出暂存字节前、完整暂存发布前、后台完成发布后，使用 am kill 验证返回原系统任务。",
+    "picker": "Android DocumentsUI 在横屏选择 Downloads。回收应用进程后，从原任务保存或取消。",
+    "write": "独立 UID、独立进程的测试文档提供器保留 128 字节半成品，用于核对回收、续写、完成状态恢复、失败和重试。",
+    "roundTrip": "重新读取 Downloads 实际文件，逐字节核对原快照，然后通过应用的 v2 解析器和导入仓储恢复到已有测试账本。",
+    "environment": "专项运行于 Android 9 模拟器。Android 17 测试模拟器未获得 ADB 授权，未计入结果。第三方或云端提供器和分享接收端另行验收。"
+  },
+  "reproduction": {
+    "setup": "使用专用 AVD。两个 Debug APK 安装后启动应用并等待首次建账本完成。可按实际 AVD 名称和端口替换下列参数。",
+    "commands": [
+      ".\\gradlew.bat test assembleDebug assembleDebugAndroidTest --max-workers=1 --console=plain",
+      "& $adb -s $serial install -r app/build/outputs/apk/debug/app-debug.apk",
+      "& $adb -s $serial install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+      "& $adb -s $serial shell am start -W -n com.yuanbao.ledger/.MainActivity",
+      "python tools/verify_export_generation_restore.py --serial $serial --expected-avd $avd --formats csv --ledger-backup --output app/build/reports/backup-generation --adb $adb",
+      "python tools/verify_csv_process_restore.py --serial $serial --expected-avd $avd --ledger-backup --output app/build/reports/backup-picker --adb $adb",
+      "python tools/verify_export_write_restore.py --serial $serial --expected-avd $avd --formats csv --ledger-backup --output app/build/reports/backup-write --adb $adb"
+    ]
+  },
+  "generation": {
+    "timestamp": "2026-11-27T03:12:56.916241+00:00",
+    "avd": "$avd",
+    "serial": "$serial",
+    "api": "28",
+    "cases": [
+      {
+        "format": "v2 backup",
+        "mode": "early",
+        "worker_event": "PAUSED|DefaultDispatcher-worker-3|25",
+        "pid_before": "10755",
+        "pid_after": "11104",
+        "provider_pid": "6101",
+        "breakpoint": {
+          "type": "com.yuanbao.ledger.ui.ExportSnapshotFile",
+          "method": "create",
+          "line": 25
+        },
+        "original_task": {
+          "record": "4e4f7ab",
+          "component": "com.yuanbao.ledger/.MainActivity",
+          "task": 13
+        },
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "staging_bytes": 0,
+        "staging_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "same_task": true,
+        "old_pid_disappeared": true,
+        "snapshot_published_before_kill": false,
+        "feedback": "CSV生成已中断，请重新导出",
+        "retry_and_cancel_passed": false,
+        "image": null,
+        "data_rows": null,
+        "retry_target": {
+          "id": "doc-e1fcb011-3a3a-4085-a9c9-6b59de3732e3",
+          "name": "v2 备份进程恢复 20261127-111034-439060_JPY_账本8_2026-11-27_031116.csv",
+          "mode": "normal",
+          "uri": "<test-document-uri>",
+          "size": 577,
+          "exists": true,
+          "deleted": false,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 1,
+          "sha256": "b338fb8defa6770629b7e66b12c037ea601c86650369c41d5466e2db96799e27"
+        },
+        "own_cache_cleaned": true,
+        "target": null,
+        "passed": true
+      },
+      {
+        "format": "v2 backup",
+        "mode": "partial",
+        "worker_event": "PAUSED|DefaultDispatcher-worker-3|29",
+        "pid_before": "11465",
+        "pid_after": "11830",
+        "provider_pid": "6101",
+        "breakpoint": {
+          "type": "com.yuanbao.ledger.ui.ExportSnapshotFile",
+          "method": "create",
+          "line": 29
+        },
+        "original_task": {
+          "record": "9f5da2a",
+          "component": "com.yuanbao.ledger/.MainActivity",
+          "task": 14
+        },
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "staging_bytes": 577,
+        "staging_sha256": "b338fb8defa6770629b7e66b12c037ea601c86650369c41d5466e2db96799e27",
+        "same_task": true,
+        "old_pid_disappeared": true,
+        "snapshot_published_before_kill": false,
+        "feedback": "CSV生成已中断，请重新导出",
+        "retry_and_cancel_passed": false,
+        "image": null,
+        "data_rows": null,
+        "retry_target": {
+          "id": "doc-8e945bbb-7065-46af-a8ad-28e35d86957e",
+          "name": "v2 备份进程恢复 20261127-111034-439060_JPY_账本8_2026-11-27_031208.csv",
+          "mode": "normal",
+          "uri": "<test-document-uri>",
+          "size": 577,
+          "exists": true,
+          "deleted": false,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 1,
+          "sha256": "b338fb8defa6770629b7e66b12c037ea601c86650369c41d5466e2db96799e27"
+        },
+        "own_cache_cleaned": true,
+        "target": null,
+        "passed": true
+      },
+      {
+        "format": "v2 backup",
+        "mode": "completed",
+        "worker_event": "PAUSED|DefaultDispatcher-worker-2|29",
+        "pid_before": "12112",
+        "pid_after": "12473",
+        "provider_pid": "6101",
+        "breakpoint": {
+          "type": "com.yuanbao.ledger.ui.ExportSnapshotFile",
+          "method": "create",
+          "line": 29
+        },
+        "original_task": {
+          "record": "bd1f238",
+          "component": "com.yuanbao.ledger/.MainActivity",
+          "task": 15
+        },
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "staging_bytes": 577,
+        "staging_sha256": "b338fb8defa6770629b7e66b12c037ea601c86650369c41d5466e2db96799e27",
+        "same_task": true,
+        "old_pid_disappeared": true,
+        "snapshot_published_before_kill": true,
+        "feedback": "账本备份已导出",
+        "retry_and_cancel_passed": false,
+        "image": null,
+        "data_rows": null,
+        "retry_target": null,
+        "own_cache_cleaned": true,
+        "target": {
+          "id": "doc-030b8536-21fb-4bed-af10-9420b09e9810",
+          "name": "v2 备份进程恢复 20261127-111034-439060_JPY_账本8_2026-11-27_031233.csv",
+          "mode": "normal",
+          "uri": "<test-document-uri>",
+          "size": 577,
+          "exists": true,
+          "deleted": false,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 1,
+          "sha256": "b338fb8defa6770629b7e66b12c037ea601c86650369c41d5466e2db96799e27"
+        },
+        "passed": true
+      }
+    ],
+    "passed": true,
+    "fixture": {
+      "originalLedgerId": 1,
+      "fixtureLedgerId": 8,
+      "rows": 2,
+      "bytes": 577,
+      "sha256": "b338fb8defa6770629b7e66b12c037ea601c86650369c41d5466e2db96799e27",
+      "ledgerName": "v2 备份进程恢复 20261127-111034-439060",
+      "categories": 2,
+      "assets": 2,
+      "snapshots": 2
+    },
+    "fixture_cleanup": {
+      "markerFound": true,
+      "restoredLedgerId": 1,
+      "removedLedgers": 2
+    }
+  },
+  "picker": {
+    "timestamp": "2026-11-27T03:14:48.330003+00:00",
+    "avd": "$avd",
+    "serial": "$serial",
+    "api": "28",
+    "cases": [
+      {
+        "mode": "save",
+        "format": "v2 backup",
+        "pid_before": "12976",
+        "pid_after": "13551",
+        "kill_method": "am kill",
+        "original_task": {
+          "record": "8d872f0",
+          "component": "com.android.documentsui/.picker.PickActivity",
+          "task": 16
+        },
+        "same_system_task": true,
+        "old_pid_disappeared": true,
+        "stopped_with_saved_state": true,
+        "pending_csv_sha256": "e7d011794c8b135c2ad724280377339c203d06b39ca1d92b9d1185b4281fbc42",
+        "pending_csv_removed": true,
+        "data_rows": 2,
+        "pending_csv_bytes": 578,
+        "settings_and_feedback_visible": true,
+        "export_button_enabled": true,
+        "saved_csv_sha256": "e7d011794c8b135c2ad724280377339c203d06b39ca1d92b9d1185b4281fbc42",
+        "saved_csv_bytes": 578,
+        "destination_created": true
+      },
+      {
+        "mode": "cancel",
+        "format": "v2 backup",
+        "pid_before": "13721",
+        "pid_after": "14192",
+        "kill_method": "am kill",
+        "original_task": {
+          "record": "2d3578a",
+          "component": "com.android.documentsui/.picker.PickActivity",
+          "task": 17
+        },
+        "same_system_task": true,
+        "old_pid_disappeared": true,
+        "stopped_with_saved_state": true,
+        "pending_csv_sha256": "e7d011794c8b135c2ad724280377339c203d06b39ca1d92b9d1185b4281fbc42",
+        "pending_csv_removed": true,
+        "data_rows": 2,
+        "pending_csv_bytes": 578,
+        "settings_and_feedback_visible": true,
+        "export_button_enabled": true,
+        "destination_created": false
+      }
+    ],
+    "passed": true,
+    "fixture": {
+      "originalLedgerId": 1,
+      "fixtureLedgerId": 10,
+      "rows": 2,
+      "bytes": 578,
+      "sha256": "e7d011794c8b135c2ad724280377339c203d06b39ca1d92b9d1185b4281fbc42",
+      "ledgerName": "v2 备份进程恢复 20261127-111310-404560",
+      "categories": 2,
+      "assets": 2,
+      "snapshots": 2
+    },
+    "fixture_cleanup": {
+      "markerFound": true,
+      "restoredLedgerId": 1,
+      "removedLedgers": 2
+    },
+    "import_round_trip": {
+      "sourceLedgerId": 10,
+      "targetLedgerId": 11,
+      "sha256": "e7d011794c8b135c2ad724280377339c203d06b39ca1d92b9d1185b4281fbc42",
+      "bills": 2,
+      "assets": 2,
+      "snapshots": 2,
+      "targetNamePreserved": true,
+      "sourceUnchanged": true,
+      "recognizedAsImported": true
+    }
+  },
+  "write": {
+    "timestamp": "2026-11-27T03:05:22.081969+00:00",
+    "avd": "$avd",
+    "serial": "$serial",
+    "api": "28",
+    "cases": [
+      {
+        "format": "v2 backup",
+        "mode": "interrupted",
+        "pid_before": "6735",
+        "pid_after": "7277",
+        "provider_pid": "6101",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "task": {
+          "record": "c7c17fd",
+          "component": "com.yuanbao.ledger/.MainActivity",
+          "task": 8
+        },
+        "same_task": true,
+        "old_pid_disappeared": true,
+        "app_uid": 10086,
+        "provider_uid": 10087,
+        "checkpoint_at_death": "WRITING",
+        "checkpoint_after_restore": "SUCCESS",
+        "source_sha256": "970e7853373d0f5b56b52c321cbbb4fe9d6764e57f7caeca3296e5d08d6655c1",
+        "source_bytes": 577,
+        "partial_bytes": 128,
+        "data_rows": 2,
+        "image": null,
+        "target": {
+          "id": "doc-4294319d-14a5-4b82-a6b9-a2f0ce47fa10",
+          "name": "v2 备份进程恢复 20261127-110222-473656_JPY_账本4_2026-11-27_030248.csv",
+          "mode": "pause",
+          "uri": "<test-document-uri>",
+          "size": 577,
+          "exists": true,
+          "deleted": false,
+          "blocked": false,
+          "opens": 2,
+          "active": 0,
+          "releases": 2,
+          "writes": 2,
+          "sha256": "970e7853373d0f5b56b52c321cbbb4fe9d6764e57f7caeca3296e5d08d6655c1"
+        },
+        "retry_target": null,
+        "snapshot_removed": true,
+        "feedback": "账本备份已导出",
+        "export_button_enabled": true,
+        "passed": true
+      },
+      {
+        "format": "v2 backup",
+        "mode": "completed",
+        "pid_before": "7436",
+        "pid_after": "7889",
+        "provider_pid": "6101",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "task": {
+          "record": "1f8e9a3",
+          "component": "com.yuanbao.ledger/.MainActivity",
+          "task": 9
+        },
+        "same_task": true,
+        "old_pid_disappeared": true,
+        "app_uid": 10086,
+        "provider_uid": 10087,
+        "checkpoint_at_death": "SUCCESS",
+        "checkpoint_after_restore": "SUCCESS",
+        "source_sha256": "970e7853373d0f5b56b52c321cbbb4fe9d6764e57f7caeca3296e5d08d6655c1",
+        "source_bytes": 577,
+        "partial_bytes": 128,
+        "data_rows": 2,
+        "image": null,
+        "target": {
+          "id": "doc-b4b3a1d5-4f63-44d6-9172-d09727d93f05",
+          "name": "v2 备份进程恢复 20261127-110222-473656_JPY_账本4_2026-11-27_030333.csv",
+          "mode": "pause",
+          "uri": "<test-document-uri>",
+          "size": 577,
+          "exists": true,
+          "deleted": false,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 1,
+          "sha256": "970e7853373d0f5b56b52c321cbbb4fe9d6764e57f7caeca3296e5d08d6655c1"
+        },
+        "retry_target": null,
+        "snapshot_removed": true,
+        "feedback": "账本备份已导出",
+        "export_button_enabled": true,
+        "passed": true
+      },
+      {
+        "format": "v2 backup",
+        "mode": "failed",
+        "pid_before": "8044",
+        "pid_after": "8507",
+        "provider_pid": "6101",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "task": {
+          "record": "3b1662",
+          "component": "com.yuanbao.ledger/.MainActivity",
+          "task": 10
+        },
+        "same_task": true,
+        "old_pid_disappeared": true,
+        "app_uid": 10086,
+        "provider_uid": 10087,
+        "checkpoint_at_death": "FAILED",
+        "checkpoint_after_restore": "FAILED",
+        "source_sha256": "970e7853373d0f5b56b52c321cbbb4fe9d6764e57f7caeca3296e5d08d6655c1",
+        "source_bytes": 577,
+        "partial_bytes": 128,
+        "data_rows": 2,
+        "image": null,
+        "target": {
+          "id": "doc-2d701d84-4200-45ef-98fb-04b1e0354881",
+          "name": "v2 备份进程恢复 20261127-110222-473656_JPY_账本4_2026-11-27_030409.csv",
+          "mode": "pause",
+          "uri": "<test-document-uri>",
+          "size": 0,
+          "exists": false,
+          "deleted": true,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 1,
+          "sha256": ""
+        },
+        "retry_target": {
+          "id": "doc-24a8dae2-b300-4f86-bce5-c45859598b44",
+          "name": "v2 备份进程恢复 20261127-110222-473656_JPY_账本4_2026-11-27_030427.csv",
+          "mode": "normal",
+          "uri": "<test-document-uri>",
+          "size": 577,
+          "exists": true,
+          "deleted": false,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 1,
+          "sha256": "970e7853373d0f5b56b52c321cbbb4fe9d6764e57f7caeca3296e5d08d6655c1"
+        },
+        "snapshot_removed": true,
+        "feedback": "导出失败，请重试",
+        "export_button_enabled": true,
+        "passed": true
+      },
+      {
+        "format": "v2 backup",
+        "mode": "missing",
+        "pid_before": "8808",
+        "pid_after": "9260",
+        "provider_pid": "6101",
+        "kill_method": "am kill",
+        "stopped_with_saved_state": true,
+        "task": {
+          "record": "791a69b",
+          "component": "com.yuanbao.ledger/.MainActivity",
+          "task": 11
+        },
+        "same_task": true,
+        "old_pid_disappeared": true,
+        "app_uid": 10086,
+        "provider_uid": 10087,
+        "checkpoint_at_death": "WRITING",
+        "checkpoint_after_restore": "FAILED",
+        "source_sha256": "970e7853373d0f5b56b52c321cbbb4fe9d6764e57f7caeca3296e5d08d6655c1",
+        "source_bytes": 577,
+        "partial_bytes": 128,
+        "data_rows": 2,
+        "image": null,
+        "target": {
+          "id": "doc-db89f9fe-88b0-4f47-ae5b-d9c467eca762",
+          "name": "v2 备份进程恢复 20261127-110222-473656_JPY_账本4_2026-11-27_030453.csv",
+          "mode": "pause",
+          "uri": "<test-document-uri>",
+          "size": 0,
+          "exists": false,
+          "deleted": true,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 1,
+          "sha256": ""
+        },
+        "retry_target": {
+          "id": "doc-7bcee105-8aed-4611-a788-58f412828f10",
+          "name": "v2 备份进程恢复 20261127-110222-473656_JPY_账本4_2026-11-27_030510.csv",
+          "mode": "normal",
+          "uri": "<test-document-uri>",
+          "size": 577,
+          "exists": true,
+          "deleted": false,
+          "blocked": false,
+          "opens": 1,
+          "active": 0,
+          "releases": 1,
+          "writes": 1,
+          "sha256": "970e7853373d0f5b56b52c321cbbb4fe9d6764e57f7caeca3296e5d08d6655c1"
+        },
+        "snapshot_removed": true,
+        "feedback": "导出失败，请重试",
+        "export_button_enabled": true,
+        "passed": true
+      }
+    ],
+    "passed": true,
+    "fixture": {
+      "originalLedgerId": 1,
+      "fixtureLedgerId": 4,
+      "rows": 2,
+      "bytes": 577,
+      "sha256": "970e7853373d0f5b56b52c321cbbb4fe9d6764e57f7caeca3296e5d08d6655c1",
+      "ledgerName": "v2 备份进程恢复 20261127-110222-473656",
+      "categories": 2,
+      "assets": 2,
+      "snapshots": 2
+    },
+    "fixture_cleanup": {
+      "markerFound": true,
+      "restoredLedgerId": 1,
+      "removedLedgers": 2
+    }
+  }
+}

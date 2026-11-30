@@ -17,7 +17,7 @@ import sys
 import time
 import traceback
 import xml.etree.ElementTree as ET
-from verify_csv_process_restore import CsvAudit
+from verify_csv_process_restore import BACKUP_ACTION, BACKUP_SAVED, CsvAudit
 from verify_report_process_restore import Audit, PACKAGE
 
 CONTROL = 'content://com.yuanbao.ledger.test.export-control'
@@ -36,6 +36,24 @@ def png_dimensions(data):
 class WriteAudit(Audit):
     csv_fixture = None
     report_fixture = None
+
+    def csv_fixture_scope(self):
+        assert 'csv' in self.args.formats, 'The CSV fixture requires --formats csv'
+        self.csv_fixture = CsvAudit(self.args)
+        if self.args.ledger_backup:
+            assert self.args.formats == ['csv'], 'The v2 backup audit requires only --formats csv'
+            return self.csv_fixture.seeded_fixture('backup')
+        return self.csv_fixture.paged_fixture()
+
+    def export_action(self, format):
+        if format == 'png':
+            return '保存图片'
+        return BACKUP_ACTION if self.args.ledger_backup else '数据导出'
+
+    def saved_feedback(self, format):
+        if format == 'png':
+            return '报告图片已保存'
+        return BACKUP_SAVED if self.args.ledger_backup else '账单已导出'
 
     def control(self, method, arg=None, abort=False):
         command = 'content call --uri ' + CONTROL + ' --method ' + shlex.quote(method)
@@ -105,7 +123,7 @@ class WriteAudit(Audit):
         if format == 'csv':
             self.tap(self.node(text='设置'))
             self.node(description='设置列表')
-            self.tap(self.node(text='数据导出'))
+            self.tap(self.node(text=self.export_action(format)))
         else:
             self.tap(self.node(text='账单'))
             if self.report_fixture is not None:
@@ -233,7 +251,9 @@ class WriteAudit(Audit):
         assert self.cache_missing(source) == (mode != 'interrupted')
         self.shell('am start -W --activity-reorder-to-front -n ' + PACKAGE + '/.MainActivity')
         self.wait('original application task resumed', lambda: self.resumed_activity() == task)
-        action, success, failure = ('数据导出', '账单已导出', '导出失败，请重试') if format == 'csv' else ('保存图片', '报告图片已保存', '保存失败，请重试')
+        action = self.export_action(format)
+        success = self.saved_feedback(format)
+        failure = '导出失败，请重试' if format == 'csv' else '保存失败，请重试'
         expected = success if mode in ('interrupted', 'completed') else failure
         self.node(text=expected)
         new_pid = self.pid()
@@ -252,7 +272,8 @@ class WriteAudit(Audit):
         assert self.node(text=action).get('enabled') == 'true'
         self.screenshot(f'{format}-{mode}-restored')
         retried = self.retry(format, action, success, original, source_hash, result, directory) if mode in ('failed', 'missing') else None
-        evidence = {'format': format, 'mode': mode, 'pid_before': old_pid, 'pid_after': new_pid, 'provider_pid': provider_pid, 'kill_method': kill_method, 'stopped_with_saved_state': True,
+        evidence = {'format': 'v2 backup' if format == 'csv' and self.args.ledger_backup else format,
+                    'mode': mode, 'pid_before': old_pid, 'pid_after': new_pid, 'provider_pid': provider_pid, 'kill_method': kill_method, 'stopped_with_saved_state': True,
                     'task': task, 'same_task': True, 'old_pid_disappeared': True, 'app_uid': int(app_uid), 'provider_uid': int(provider_uid),
                     'checkpoint_at_death': checkpoint_at_death, 'checkpoint_after_restore': outcome,
                     'source_sha256': source_hash, 'source_bytes': source_size, 'partial_bytes': partial['size'],
@@ -266,16 +287,12 @@ class WriteAudit(Audit):
         assert self.args.serial.startswith('emulator-') and avd == self.args.expected_avd
         settings = {key: self.shell('settings get system ' + key) for key in ('accelerometer_rotation', 'user_rotation')}
         cases = []
-        if self.args.paged_fixture:
-            assert 'csv' in self.args.formats, 'The paged fixture requires CSV'
-            self.csv_fixture = CsvAudit(self.args)
+        fixture_scope = nullcontext()
+        if self.args.paged_fixture or self.args.ledger_backup:
+            fixture_scope = self.csv_fixture_scope()
         elif self.args.populated_report:
             assert 'png' in self.args.formats, 'The populated report fixture requires PNG'
             self.report_fixture = CsvAudit(self.args)
-        fixture_scope = nullcontext()
-        if self.csv_fixture is not None:
-            fixture_scope = self.csv_fixture.paged_fixture()
-        elif self.report_fixture is not None:
             fixture_scope = self.report_fixture.seeded_fixture('report')
         try:
             with fixture_scope:
@@ -325,4 +342,5 @@ if __name__ == '__main__':
     fixtures = parser.add_mutually_exclusive_group()
     fixtures.add_argument('--paged-fixture', action='store_true', help='Seed the same isolated paged ledger used by the CSV picker audit.')
     fixtures.add_argument('--populated-report', action='store_true', help='Seed month-report income and expenses in an isolated ledger.')
+    fixtures.add_argument('--ledger-backup', action='store_true', help='Exercise the v2 backup action with an isolated ledger (use --formats csv).')
     WriteAudit(parser.parse_args()).run()

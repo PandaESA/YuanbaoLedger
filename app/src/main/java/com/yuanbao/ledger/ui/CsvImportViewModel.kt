@@ -2,7 +2,9 @@ package com.yuanbao.ledger.ui
 
 import android.content.Context
 import android.net.Uri
+import android.os.Bundle
 import android.util.Log
+import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.yuanbao.ledger.data.repository.CsvCategoryChoice
@@ -31,6 +33,9 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import java.time.LocalDate
 import javax.inject.Inject
+
+private const val IMPORT_SESSION = "csvImportSession"
+private const val RESELECT_CSV = "请核对目标账本并重新选择 CSV 文件。已导入的文件会提示重复。"
 
 internal enum class CsvImportPhase(val label: String) {
     READING("正在读取并校验 CSV…"), CHECKING("正在核对账本和类别…"), WRITING("正在导入数据…")
@@ -69,11 +74,42 @@ internal data class CsvImportState(
 @HiltViewModel
 internal class CsvImportViewModel @Inject constructor(
     @ApplicationContext private val context: Context,
-    private val repository: CsvImportRepository
+    private val repository: CsvImportRepository,
+    savedState: SavedStateHandle
 ) : ViewModel() {
-    private val mutableState = MutableStateFlow(CsvImportState())
+    private val mutableState = MutableStateFlow(restoreSession(savedState[IMPORT_SESSION]))
     val state = mutableState.asStateFlow()
     private var file: ParsedBillCsv? = null
+
+    init {
+        savedState.setSavedStateProvider(IMPORT_SESSION) { saveSession(state.value) }
+    }
+
+    private fun saveSession(current: CsvImportState) = Bundle().apply {
+        when (val target = current.target) {
+            is CsvImportTarget.Existing -> {
+                putLong("ledgerId", target.id)
+                putString("name", target.name)
+                putString("currency", target.currency)
+            }
+            is CsvImportTarget.New -> {
+                putString("name", target.name)
+                putString("currency", target.currency)
+            }
+            null -> Unit
+        }
+        // The parsed file, review, and approval can be rebuilt only by choosing the file again.
+        putBoolean("reselect", current.phase == CsvImportPhase.READING || current.preview != null ||
+            current.result != null || current.error == RESELECT_CSV)
+    }
+
+    private fun restoreSession(bundle: Bundle?): CsvImportState {
+        val name = bundle?.getString("name") ?: return CsvImportState()
+        val currency = bundle.getString("currency") ?: return CsvImportState()
+        val target = if (bundle.containsKey("ledgerId")) CsvImportTarget.Existing(bundle.getLong("ledgerId"), name, currency)
+            else CsvImportTarget.New(name, currency)
+        return CsvImportState(target = target, error = RESELECT_CSV.takeIf { bundle.getBoolean("reselect") })
+    }
 
     fun selectTarget(target: CsvImportTarget) {
         if (state.value.phase != null || (state.value.target == target && state.value.error == null)) return
