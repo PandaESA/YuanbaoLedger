@@ -4,17 +4,17 @@
 
 ## AndroidX 与 Material 图标
 
-AndroidX 包括 Compose、Material 3、Material 向量图标、Room、Navigation、Activity、Lifecycle、WebKit 和 Graphics Path。上游版权归 The Android Open Source Project 及相应贡献者，采用 Apache-2.0。Graphics Path 1.0.1 自带四种 ABI 的原生库，其原生源码亦保留 Android Open Source Project 的 Apache-2.0 版权头。项目使用上游发布制品。[AndroidX](https://developer.android.com/jetpack/androidx) · [Material 图标](https://github.com/google/material-design-icons/blob/master/LICENSE)
+AndroidX 包括 Compose、Material 3、Material 向量图标、Room、SQLite、Annotation、Navigation、Activity、Lifecycle、WebKit 和 Graphics Path。上游版权归 The Android Open Source Project 及相应贡献者，采用 Apache-2.0。AndroidX SQLite 的 framework 实现使用 Android 平台的 SQLite。Graphics Path 1.0.1 自带四种 ABI 的原生库，其原生源码亦保留 Android Open Source Project 的 Apache-2.0 版权头。项目使用上游发布制品。[AndroidX](https://developer.android.com/jetpack/androidx) · [Room 2.7.2](https://developer.android.com/jetpack/androidx/releases/room#2.7.2) · [SQLite 2.5.1](https://developer.android.com/jetpack/androidx/releases/sqlite#2.5.1) · [Annotation 1.9.1](https://developer.android.com/jetpack/androidx/releases/annotation#1.9.1) · [Material 图标](https://github.com/google/material-design-icons/blob/master/LICENSE)
 
 ## Kotlin、协程和序列化
 
-Kotlin 标准库的版权归 JetBrains s.r.o. 及 Kotlin Programming Language contributors。Kotlin 协程、序列化及 JetBrains Annotations 的上游版权由 JetBrains s.r.o. 等相应权利人保留，采用 Apache-2.0。[Kotlin 标准库](https://github.com/JetBrains/kotlin/tree/v2.0.21/license) · [Kotlin 协程](https://github.com/Kotlin/kotlinx.coroutines/tree/1.7.3) · [Kotlin 序列化](https://github.com/Kotlin/kotlinx.serialization/tree/v1.6.3) · [JetBrains Annotations](https://github.com/JetBrains/java-annotations)
+Kotlin 标准库的版权归 JetBrains s.r.o. 及 Kotlin Programming Language contributors。Kotlin 协程、序列化及 JetBrains Annotations 的上游版权由 JetBrains s.r.o. 等相应权利人保留，采用 Apache-2.0。[Kotlin 标准库 2.1.21](https://github.com/JetBrains/kotlin/tree/v2.1.21/license) · [Kotlin 协程 1.7.3](https://github.com/Kotlin/kotlinx.coroutines/tree/1.7.3) · [Kotlin 序列化 1.6.3](https://github.com/Kotlin/kotlinx.serialization/tree/v1.6.3) · [JetBrains Annotations](https://github.com/JetBrains/java-annotations)
 
-Kotlin JVM 标准库含源自 GWT 的集合代码（Copyright 2007 Google Inc.）和源自 Guava 的无符号整数实现（Copyright 2011 The Guava Authors），适用 Apache-2.0。部分 JVM 数学函数源自 Boost（Copyright Eric Ford & Hubert Holin 2001），适用下附 Boost Software License 1.0。[Kotlin 2.0.21 第三方归属](https://github.com/JetBrains/kotlin/blob/v2.0.21/license/README.md)
+Kotlin JVM 标准库含源自 GWT 的集合代码（Copyright 2007 Google Inc.）和源自 Guava 的无符号整数实现（Copyright 2011 The Guava Authors），适用 Apache-2.0。部分 JVM 数学函数源自 Boost（Copyright Eric Ford & Hubert Holin 2001），适用下附 Boost Software License 1.0。APK 中的 `kotlin.time` 包含源自 ThreeTen Backport 的代码，适用下附 BSD 3-Clause 许可。[Kotlin 2.1.21 第三方归属](https://github.com/JetBrains/kotlin/blob/v2.1.21/license/README.md)
 
 ## 依赖注入与其他库
 
-- Dagger 和 Hilt 2.52 的上游版权归 The Dagger Authors，采用 Apache-2.0。[Dagger 2.52 许可证](https://github.com/google/dagger/blob/dagger-2.52/LICENSE.txt)
+- Dagger 和 Hilt 2.56.2 的上游版权归 The Dagger Authors，采用 Apache-2.0。[Dagger 2.56.2 许可证](https://github.com/google/dagger/blob/dagger-2.56.2/LICENSE.txt)
 - Jakarta Dependency Injection 2.0.1 采用 Apache-2.0。制品内的完整上游 NOTICE 附于下文。[Eclipse Jakarta Dependency Injection](https://github.com/eclipse-ee4j/injection-api)
 - javax.inject 1 为 JSR-330 API。Copyright (C) 2009 The JSR-330 Expert Group。采用 Apache-2.0。[版本源码](https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1-sources.jar)
 - Guava ListenableFuture 1.0。Copyright (C) 2007 The Guava Authors。采用 Apache-2.0。[版本源码](https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/1.0/listenablefuture-1.0-sources.jar)
@@ -32,7 +32,7 @@ GuardedBy、Immutable、NotThreadSafe 和 ThreadSafe 四个 Java Concurrency in 
 
 ## 随 Release 解析的组件版本
 
-以下 Maven 坐标来自两套工具链一致的 Release 运行时依赖图，其中包括用于版本约束的 BOM 和元数据变体。构建、测试和 Release 的完整依赖证据见仓库清单。[逐组件依赖审核](docs/open-source-audit/dependencies.csv)
+以下 Maven 坐标来自当前 `releaseRuntimeClasspath` 的解析结果，其中包括用于版本约束的 BOM、多平台元数据和兼容制品。Room 2.7.2 的 `room-ktx` 为兼容入口，其实现随 `room-runtime-android` 提供。`dagger-lint-aar` 携带构建期 Lint 检查。Kotlin 的 `kotlin-stdlib-jdk7` 和 `kotlin-stdlib-jdk8` 1.8.20 是兼容制品，JVM 标准库实现由 `kotlin-stdlib` 2.1.21 提供。[首发逐组件依赖审核](docs/open-source-audit/dependencies.csv)
 
 ### androidx.activity
 
@@ -43,8 +43,8 @@ GuardedBy、Immutable、NotThreadSafe 和 ThreadSafe 四个 Java Concurrency in 
 ### androidx.annotation
 
 - androidx.annotation:annotation-experimental:1.4.1
-- androidx.annotation:annotation-jvm:1.8.1
-- androidx.annotation:annotation:1.8.1
+- androidx.annotation:annotation-jvm:1.9.1
+- androidx.annotation:annotation:1.9.1
 
 ### androidx.arch.core
 
@@ -193,9 +193,11 @@ GuardedBy、Immutable、NotThreadSafe 和 ThreadSafe 四个 Java Concurrency in 
 
 ### androidx.room
 
-- androidx.room:room-common:2.6.1
-- androidx.room:room-ktx:2.6.1
-- androidx.room:room-runtime:2.6.1
+- androidx.room:room-common-jvm:2.7.2
+- androidx.room:room-common:2.7.2
+- androidx.room:room-ktx:2.7.2
+- androidx.room:room-runtime-android:2.7.2
+- androidx.room:room-runtime:2.7.2
 
 ### androidx.savedstate
 
@@ -204,8 +206,10 @@ GuardedBy、Immutable、NotThreadSafe 和 ThreadSafe 四个 Java Concurrency in 
 
 ### androidx.sqlite
 
-- androidx.sqlite:sqlite-framework:2.4.0
-- androidx.sqlite:sqlite:2.4.0
+- androidx.sqlite:sqlite-android:2.5.1
+- androidx.sqlite:sqlite-framework-android:2.5.1
+- androidx.sqlite:sqlite-framework:2.5.1
+- androidx.sqlite:sqlite:2.5.1
 
 ### androidx.startup
 
@@ -233,10 +237,10 @@ GuardedBy、Immutable、NotThreadSafe 和 ThreadSafe 四个 Java Concurrency in 
 
 ### com.google.dagger
 
-- com.google.dagger:dagger-lint-aar:2.52
-- com.google.dagger:dagger:2.52
-- com.google.dagger:hilt-android:2.52
-- com.google.dagger:hilt-core:2.52
+- com.google.dagger:dagger-lint-aar:2.56.2
+- com.google.dagger:dagger:2.56.2
+- com.google.dagger:hilt-android:2.56.2
+- com.google.dagger:hilt-core:2.56.2
 
 ### com.google.guava
 
@@ -252,10 +256,10 @@ GuardedBy、Immutable、NotThreadSafe 和 ThreadSafe 四个 Java Concurrency in 
 
 ### org.jetbrains.kotlin
 
-- org.jetbrains.kotlin:kotlin-stdlib-common:2.0.21
-- org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.22
-- org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.22
-- org.jetbrains.kotlin:kotlin-stdlib:2.0.21
+- org.jetbrains.kotlin:kotlin-stdlib-common:2.1.21
+- org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.20
+- org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.20
+- org.jetbrains.kotlin:kotlin-stdlib:2.1.21
 
 ### org.jetbrains.kotlinx
 
@@ -380,4 +384,40 @@ SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE
 FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
+```
+
+## ThreeTen Backport BSD 3-Clause 许可原文
+
+[Kotlin 2.1.21 随附的 ThreeTen Backport 许可](https://github.com/JetBrains/kotlin/blob/v2.1.21/license/third_party/threetenbp_license.txt)
+
+```text
+Copyright (c) 2007-present, Stephen Colebourne & Michael Nascimento Santos.
+
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice,
+  this list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of JSR-310 nor the names of its contributors
+  may be used to endorse or promote products derived from this software
+  without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
