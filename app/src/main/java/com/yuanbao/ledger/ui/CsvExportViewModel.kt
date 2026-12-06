@@ -7,12 +7,18 @@ import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.yuanbao.ledger.data.repository.CsvLedgerBackupRepository
+import com.yuanbao.ledger.domain.CsvImportException
 import com.yuanbao.ledger.domain.Ledger
 import com.yuanbao.ledger.domain.TransactionRepository
+import com.yuanbao.ledger.domain.backupExportError
+import com.yuanbao.ledger.domain.validateLedgerBackupExport
 import com.yuanbao.ledger.domain.writeLedgerBackupCsv
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import java.io.File
+import java.io.IOException
+import java.io.OutputStreamWriter
+import java.nio.charset.CharacterCodingException
 import java.time.LocalDate
 import javax.inject.Inject
 import kotlinx.coroutines.CancellationException
@@ -77,20 +83,34 @@ internal class CsvExportViewModel @Inject constructor(
         viewModelScope.launch {
             try {
                 withContext(Dispatchers.IO) {
-                    val backup = if (includeBackup) requireNotNull(backups).snapshot(ledger.id) else null
-                    // Save the name before publishing so recovery of a completed snapshot uses the same source metadata.
-                    if (backup != null) withContext(Dispatchers.Main) { update(state.value.copy(filename = backup.filename())) }
                     val operation = currentCoroutineContext()
-                    ExportSnapshotFile.create(file) { output ->
+                    if (includeBackup) {
+                        ExportSnapshotFile.create(file, validate = { partial ->
+                            partial.inputStream().use { validateLedgerBackupExport(it, operation::ensureActive) }
+                            operation.ensureActive()
+                        }) { output ->
+                            val backup = requireNotNull(backups).snapshot(ledger.id, forExport = true)
+                            // Record the filename before publishing the validated snapshot.
+                            withContext(Dispatchers.Main) { update(state.value.copy(filename = backup.filename())) }
+                            val writer = OutputStreamWriter(output, Charsets.UTF_8.newEncoder()).buffered()
+                            writeLedgerBackupCsv(writer, backup.backup, backup.bills, operation::ensureActive)
+                            writer.flush()
+                        }
+                    } else ExportSnapshotFile.create(file) { output ->
                         val writer = output.bufferedWriter(Charsets.UTF_8)
-                        if (backup == null) transactions.writeCsvSnapshot(ledger.id, ledger.currencyCode, writer) { operation.ensureActive() }
-                        else writeLedgerBackupCsv(writer, backup.backup, backup.bills)
+                        transactions.writeCsvSnapshot(ledger.id, ledger.currencyCode, writer, operation::ensureActive)
                         operation.ensureActive()
                         writer.flush()
                     }
                 }
                 update(state.value.copy(phase = CsvExportPhase.READY, path = file.absolutePath))
             } catch (cancelled: CancellationException) { ExportSnapshotFile.discard(file); throw cancelled }
+            catch (invalid: CsvImportException) { ExportSnapshotFile.discard(file); fail(invalid.message.orEmpty()) }
+            catch (_: CharacterCodingException) { ExportSnapshotFile.discard(file); fail(backupExportError("文件包含无效字符，请核对账本内容").message.orEmpty()) }
+            catch (_: IOException) {
+                ExportSnapshotFile.discard(file)
+                fail(if (includeBackup) "无法生成账本备份，请检查可用存储空间后重试" else "无法生成CSV，请重试")
+            }
             catch (_: Exception) { ExportSnapshotFile.discard(file); fail("无法生成CSV，请重试") }
         }
     }
@@ -128,8 +148,9 @@ internal class CsvExportViewModel @Inject constructor(
                 finish(writeStatus(ExportWriteResult.SUCCESS))
             } catch (cancelled: CancellationException) { throw cancelled }
             catch (error: Exception) {
-                discardSnapshot = (error as? ExportDocumentWriteException)?.snapshotMayBeDiscarded ?: false
-                fail(if ((error as? ExportDocumentWriteException)?.partialDocumentMayRemain == true) writeStatus(ExportWriteResult.INCOMPLETE) else "导出失败，请重试")
+                val writeError = error as? ExportDocumentWriteException
+                discardSnapshot = writeError?.snapshotMayBeDiscarded ?: false
+                fail(writeStatus(if (writeError?.partialDocumentMayRemain == true) ExportWriteResult.INCOMPLETE else ExportWriteResult.FAILED))
             }
             finally { if (discardSnapshot) file.delete() }
         }
@@ -137,7 +158,7 @@ internal class CsvExportViewModel @Inject constructor(
     private fun writeStatus(result: ExportWriteResult): String = when (result) {
         ExportWriteResult.SUCCESS -> if (state.value.backup) "账本备份已导出" else "账单已导出"
         ExportWriteResult.INCOMPLETE -> "导出失败，目标文件可能不完整，请重新导出"
-        else -> "导出失败，请重试"
+        else -> if (state.value.backup) "导出失败，请检查保存位置的可用空间后重试" else "导出失败，请重试"
     }
 
     private fun pendingFile(): File? = state.value.path?.let { path ->

@@ -13,7 +13,7 @@ internal object ExportSnapshotFile {
         File(File(context.cacheDir, directory), "$prefix${UUID.randomUUID()}.$extension")
     fun pending(file: File): File = File(file.path + ".part")
 
-    fun create(file: File, producer: (OutputStream) -> Unit): File {
+    inline fun create(file: File, validate: (File) -> Unit = {}, producer: (OutputStream) -> Unit): File {
         val directory = requireNotNull(file.parentFile)
         check(directory.isDirectory || directory.mkdirs()) { "无法创建导出目录" }
         directory.listFiles()?.filter { it.isFile && System.currentTimeMillis() - it.lastModified() > TTL }?.forEach { it.delete() }
@@ -26,6 +26,7 @@ internal object ExportSnapshotFile {
                 output.flush()
                 output.fd.sync()
             }
+            validate(partial)
             Os.rename(partial.path, file.path)
             committed = true
             return file

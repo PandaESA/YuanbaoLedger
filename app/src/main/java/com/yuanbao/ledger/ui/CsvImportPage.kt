@@ -108,6 +108,9 @@ internal fun CsvImportPage(
                     if (preview != null) item {
                         ImportSection("文件预览") {
                             if (source != null) {
+                                if (preview.requiresLegacyRecovery) {
+                                    Text("旧版大备份可整份恢复，请选择新建账本或没有账单的账本。")
+                                }
                                 Text("来源账本 · ${source.name}（编号 ${source.sourceId}）")
                                 val targetName = when (val target = state.target) {
                                     is CsvImportTarget.Existing -> target.name

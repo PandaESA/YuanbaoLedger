@@ -107,7 +107,7 @@ public final class BlockingDocumentsProvider extends DocumentsProvider {
             else if(column.equals(DocumentsContract.Document.COLUMN_DISPLAY_NAME)) value=d==null?"Ledger test exports":d.name;
             else if(column.equals(DocumentsContract.Document.COLUMN_MIME_TYPE)) value=d==null?DocumentsContract.Document.MIME_TYPE_DIR:d.mime;
             else if(column.equals(DocumentsContract.Document.COLUMN_SIZE)) value=d==null?0L:d.file.length();
-            else if(column.equals(DocumentsContract.Document.COLUMN_FLAGS)) value=d==null?DocumentsContract.Document.FLAG_DIR_SUPPORTS_CREATE:DocumentsContract.Document.FLAG_SUPPORTS_WRITE|(d.mode.equals("fail_no_delete")?0:DocumentsContract.Document.FLAG_SUPPORTS_DELETE);
+            else if(column.equals(DocumentsContract.Document.COLUMN_FLAGS)) value=d==null?DocumentsContract.Document.FLAG_DIR_SUPPORTS_CREATE:DocumentsContract.Document.FLAG_SUPPORTS_WRITE|(d.mode.endsWith("_no_delete")?0:DocumentsContract.Document.FLAG_SUPPORTS_DELETE);
             else if(column.equals(DocumentsContract.Document.COLUMN_LAST_MODIFIED)) value=d==null?0L:d.file.lastModified();
             row.add(column,value);
         }
@@ -122,7 +122,7 @@ public final class BlockingDocumentsProvider extends DocumentsProvider {
     }
     @Override public void deleteDocument(String id) throws FileNotFoundException {
         Doc d=doc(id);
-        if(d.mode.equals("fail_no_delete")) throw new UnsupportedOperationException("Fixture refuses deletion");
+        if(d.mode.endsWith("_no_delete")) throw new UnsupportedOperationException("Fixture refuses deletion");
         if(d.file.exists() && !d.file.delete()) throw new FileNotFoundException("Cannot remove fixture");
         d.deleted=true;
     }
@@ -141,7 +141,10 @@ public final class BlockingDocumentsProvider extends DocumentsProvider {
                         d.writes.incrementAndGet();
                         if(d.firstWrite.compareAndSet(false,true) && (d.mode.equals("pause") || d.mode.startsWith("fail"))) {
                             output.seek(offset);output.write(data,0,Math.max(1,Math.min(128,size/2)));output.getFD().sync();
-                            if(d.mode.startsWith("fail")) throw new ErrnoException("fixture-write",OsConstants.EIO);
+                            if(d.mode.startsWith("fail")) {
+                                int errno = d.mode.startsWith("fail_enospc") ? OsConstants.ENOSPC : OsConstants.EIO;
+                                throw new ErrnoException("fixture-write", errno);
+                            }
                             d.blocked=true;
                             boolean released=d.gate.block(45000);d.blocked=false;
                             if(!released || d.abort) throw new ErrnoException("fixture-interrupted",OsConstants.EIO);

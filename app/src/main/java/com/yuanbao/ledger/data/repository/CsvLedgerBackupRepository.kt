@@ -11,6 +11,8 @@ import com.yuanbao.ledger.domain.CsvCategory
 import com.yuanbao.ledger.domain.CsvImportException
 import com.yuanbao.ledger.domain.CsvLedgerBackup
 import com.yuanbao.ledger.domain.CsvLedgerInfo
+import com.yuanbao.ledger.domain.LedgerBackupLimits
+import com.yuanbao.ledger.domain.backupExportError
 import java.time.LocalDateTime
 import java.time.format.DateTimeFormatter
 import javax.inject.Inject
@@ -26,8 +28,17 @@ internal data class CsvBackupExport(val backup: CsvLedgerBackup, val bills: List
 }
 
 internal class CsvLedgerBackupRepository @Inject constructor(private val database: AppDatabase) {
-    suspend fun snapshot(ledgerId: Long): CsvBackupExport = database.withTransaction {
+    suspend fun snapshot(ledgerId: Long, forExport: Boolean = false): CsvBackupExport = database.withTransaction {
         val ledger = database.csvImportDao().ledger(ledgerId) ?: throw CsvImportException("所选账本已不存在")
+        if (forExport) {
+            val size = database.csvImportDao().backupBillSize(ledgerId)
+            if (size.billCount > LedgerBackupLimits.BILLS) throw backupExportError("每份最多 10 万笔账单")
+            // A UTF-16 code unit encodes to at most three UTF-8 bytes. The writer checks exact lengths.
+            if (size.largestNoteBytes > 3L * LedgerBackupLimits.FIELD) {
+                throw backupExportError("单个字段最多 65,536 个字符，请核对长备注或名称")
+            }
+            if (size.noteBytes > 3L * LedgerBackupLimits.CHARACTERS) throw backupExportError("CSV 最多 800 万个字符，账本内容过大")
+        }
         val bills = database.csvImportDao().backupBills(ledgerId)
         val used = bills.mapTo(mutableSetOf()) { it.categoryId }
         val categoryRows = TransactionType.entries.flatMap { database.categoryDao().getManagedForLedger(ledgerId, it) }

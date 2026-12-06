@@ -67,11 +67,13 @@ class CsvLedgerBackupDataTest {
 
     @Test fun backupUsesNewDraftNameAndSupportsSettingsOnly() = runBlocking {
         withDatabase { db, _, importer ->
-            val file = file("HKD")
+            val ledgerNote = "  备份备注\n保留空白  "
+            val file = readTransactionCsv("元宝记账CSV,v2\n账本,20,来源账本,HKD,\"$ledgerNote\",FF112233\n".byteInputStream())
             val draft = CsvImportTarget.New(name = "我填写的新账本")
             val result = importer.commit(draft, file, emptyMap(), importer.review(draft, file, emptyMap()), false)
             assertEquals("我填写的新账本", db.csvImportDao().ledger(result.ledgerId)?.name)
             assertEquals("HKD", db.csvImportDao().ledger(result.ledgerId)?.currencyCode)
+            assertEquals(ledgerNote, db.csvImportDao().ledger(result.ledgerId)?.note)
             assertEquals(0, result.totals.count)
             db.openHelper.readableDatabase.query("SELECT count(*) FROM ledgers").use { it.moveToFirst(); assertEquals(2, it.getInt(0)) }
         }

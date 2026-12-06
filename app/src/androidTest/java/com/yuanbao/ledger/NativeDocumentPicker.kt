@@ -17,7 +17,9 @@ internal class NativeDocumentPicker(private val automation: UiAutomation) {
 
     fun awaitOpen(): String = await("system document picker") { pickerRoot()?.packageName?.toString() }
 
-    fun selectDownloads() {
+    fun selectDownloads() = selectRoot("Downloads", "下载内容", "下载")
+
+    fun selectRoot(vararg labels: String) {
         val toggle = await("storage navigation") {
             find { it.contentDescription?.toString() in listOf("Show roots", "显示根目录") }
         }
@@ -26,22 +28,21 @@ internal class NativeDocumentPicker(private val automation: UiAutomation) {
         automation.waitForIdle(500, 5_000)
         fun roots() = pickerRoot()?.findAccessibilityNodeInfosByViewId(rootsId)?.firstOrNull { it.isVisibleToUser }
         await("storage roots", ::roots)
-        val downloadLabels = listOf("Downloads", "下载内容", "下载")
-        fun downloadsRow(drawer: AccessibilityNodeInfo) = downloadLabels.asSequence()
+        fun rootRow(drawer: AccessibilityNodeInfo) = labels.asSequence()
             .flatMap { label -> drawer.findAccessibilityNodeInfosByText(label).asSequence() }
-            .firstOrNull { it.isVisibleToUser && it.text?.toString() in downloadLabels }
+            .firstOrNull { it.isVisibleToUser && it.text?.toString() in labels }
 
         val bounds = Rect()
         repeat(2) { attempt ->
             var drawer = roots() ?: return@repeat
-            var visible = downloadsRow(drawer)
+            var visible = rootRow(drawer)
             for (scroll in 0 until 4) {
                 if (visible != null || !drawer.performAction(AccessibilityNodeInfo.ACTION_SCROLL_FORWARD)) break
                 automation.waitForIdle(300, 5_000)
                 drawer = await("storage roots", ::roots)
-                visible = downloadsRow(drawer)
+                visible = rootRow(drawer)
             }
-            val row = checkNotNull(visible) { "Downloads is missing from the system storage drawer" }
+            val row = checkNotNull(visible) { "${labels.first()} is missing from the system storage drawer" }
             assertTrue(row.refresh())
             row.getBoundsInScreen(bounds)
             assertFalse(bounds.isEmpty)
@@ -53,11 +54,11 @@ internal class NativeDocumentPicker(private val automation: UiAutomation) {
             val deadline = SystemClock.uptimeMillis() + 5_000
             while (roots() != null && SystemClock.uptimeMillis() < deadline) SystemClock.sleep(50)
         }
-        assertTrue("Storage drawer must close after selecting Downloads at ${bounds.toShortString()}", roots() == null)
+        assertTrue("Storage drawer must close after selecting ${labels.first()} at ${bounds.toShortString()}", roots() == null)
     }
 
     fun openImport(name: String) {
-        require(name.matches(Regex("00-lf-[0-9a-f]{8}-(bills|backup)\\.csv")))
+        require(name.matches(Regex("(00-lf-[0-9a-f]{8}-(bills|backup)|ledger-csv-recreate-[a-z0-9-]+)\\.csv")))
         awaitOpen()
         fun file() = find { it.text?.toString() == name }
         if (file() == null) selectDownloads()

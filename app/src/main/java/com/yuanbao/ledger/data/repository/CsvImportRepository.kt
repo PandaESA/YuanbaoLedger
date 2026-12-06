@@ -16,15 +16,14 @@ import com.yuanbao.ledger.domain.CsvBillTotals
 import com.yuanbao.ledger.domain.CsvCategory
 import com.yuanbao.ledger.domain.CsvImportException
 import com.yuanbao.ledger.domain.CsvLedgerBackup
+import com.yuanbao.ledger.domain.CsvReportTotals
 import com.yuanbao.ledger.domain.LEDGER_CURRENCIES
 import com.yuanbao.ledger.domain.Ledger
 import com.yuanbao.ledger.domain.LedgerInput
 import com.yuanbao.ledger.domain.ParsedBillCsv
 import com.yuanbao.ledger.domain.csvLabel
 import com.yuanbao.ledger.domain.ledgerCurrency
-import java.time.DayOfWeek
 import java.time.LocalDate
-import java.time.temporal.TemporalAdjusters.previousOrSame
 import javax.inject.Inject
 
 internal sealed interface CsvImportTarget {
@@ -126,11 +125,13 @@ internal class CsvImportRepository @Inject constructor(
         if (replacing && !replaceAssets) throw CsvImportException("请在导入页确认替换目标账本的资产账户和历史")
         val skipped = if (skipDuplicates) reviewed.duplicateLines.toHashSet() else emptySet()
         val included = file.bills.filterNot { it.line in skipped }
-        validateReportTotals(included, existing)
+        val totals = CsvReportTotals(included)
+        existing.forEach { totals.addExisting(it.occurredAt, it.type, it.amountInFen) }
 
         val ledgerId = targetId ?: createLedger(target as CsvImportTarget.New, backup)
-        if (backup != null && current != null) {
-            database.ledgerDao().updateDetails(ledgerId, current.name, backup.info.note, backup.info.coverColor, currency)
+        if (backup != null) {
+            val name = current?.name ?: checkNotNull(dao.ledger(ledgerId)).name
+            database.ledgerDao().updateDetails(ledgerId, name, backup.info.note, backup.info.coverColor, currency)
         }
         val neededCategories = included.mapTo(mutableSetOf()) { it.category }
         val originalCategories = backup?.categories.orEmpty().associateBy { it.key }
@@ -165,6 +166,9 @@ internal class CsvImportRepository @Inject constructor(
         val current = id?.let { dao.ledger(it) ?: throw CsvImportException("目标账本已不存在，请重新选择") }
         val backup = file.backup
         if (backup != null) {
+            if (file.requiresLegacyRecovery && current != null && dao.hasBills(current.id)) {
+                throw CsvImportException("旧版大备份请恢复到新建账本，或选择没有账单的账本。")
+            }
             if (current != null && current.currencyCode != backup.info.currency && database.ledgerDao().hasAmounts(current.id)) {
                 throw CsvImportException("备份币种为 ${backup.info.currency}，含金额的目标账本使用 ${current.currencyCode}。请选择同币种或空账本。")
             }
@@ -226,7 +230,7 @@ internal class CsvImportRepository @Inject constructor(
         val name = target.name.ifBlank { info?.name.orEmpty() }
         val code = info?.currency ?: target.currency
         if (name.isBlank() || code !in LEDGER_CURRENCIES) throw CsvImportException("请填写新账本名称并选择币种")
-        return ledgers.createLedger(LedgerInput(name = name, note = info?.note.orEmpty(),
+        return ledgers.createLedger(LedgerInput(name = name,
             coverColor = info?.coverColor ?: LedgerInput(name).coverColor, currencyCode = code))
     }
 
@@ -270,28 +274,4 @@ private fun compareBills(
         bill.line
     }
     return CsvImportReview(duplicateLines)
-}
-
-private fun validateReportTotals(bills: List<CsvBill>, existing: List<CsvExistingBill>) {
-    val annual = mutableMapOf<Pair<Int, TransactionType>, Long>()
-    val weekly = mutableMapOf<Pair<LocalDate, TransactionType>, Long>()
-    val monday = previousOrSame(DayOfWeek.MONDAY)
-    fun add(current: Long, amount: Long, period: String, type: TransactionType): Long =
-        try { Math.addExact(current, amount) } catch (_: ArithmeticException) {
-            throw CsvImportException("$period 的${type.csvLabel}合计超出账本可统计范围")
-        }
-
-    bills.forEach { bill ->
-        val type = bill.category.type
-        val year = bill.date.year to type
-        val week = bill.date.with(monday) to type
-        annual[year] = add(annual[year] ?: 0, bill.amountInFen, "${year.first} 年", type)
-        weekly[week] = add(weekly[week] ?: 0, bill.amountInFen, "${week.first} 所在周", type)
-    }
-    existing.forEach { bill ->
-        val year = bill.occurredAt.year to bill.type
-        val week = bill.occurredAt.with(monday) to bill.type
-        annual[year]?.let { annual[year] = add(it, bill.amountInFen, "${year.first} 年", bill.type) }
-        weekly[week]?.let { weekly[week] = add(it, bill.amountInFen, "${week.first} 所在周", bill.type) }
-    }
 }

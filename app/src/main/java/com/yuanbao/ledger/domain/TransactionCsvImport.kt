@@ -10,8 +10,10 @@ import java.math.BigInteger
 import java.nio.charset.CharacterCodingException
 import java.security.DigestInputStream
 import java.security.MessageDigest
+import java.time.DayOfWeek
 import java.time.LocalDate
 import java.time.format.DateTimeParseException
+import java.time.temporal.TemporalAdjusters.previousOrSame
 
 internal data class CsvCategory(val type: TransactionType, val name: String, val sourceId: Long? = null)
 
@@ -25,7 +27,12 @@ internal data class CsvBill(
     val updatedAt: Long? = null
 )
 
-internal data class ParsedBillCsv(val fingerprint: String, val bills: List<CsvBill>, val backup: CsvLedgerBackup? = null)
+internal data class ParsedBillCsv(
+    val fingerprint: String,
+    val bills: List<CsvBill>,
+    val backup: CsvLedgerBackup? = null,
+    val requiresLegacyRecovery: Boolean = false
+)
 
 internal data class CsvBillTotals(val count: Int, val income: BigInteger, val expense: BigInteger) {
     companion object {
@@ -46,23 +53,57 @@ internal data class CsvBillTotals(val count: Int, val income: BigInteger, val ex
 
 internal class CsvImportException(message: String) : Exception(message)
 
-private val csvDate = Regex("[0-9]{4}-[0-9]{2}-[0-9]{2}")
-private const val MAX_BILLS = 100_000
-private const val MAX_FIELD_LENGTH = 65_536
+/** Verify SQLite's signed sums for periods affected by the incoming bills. */
+internal class CsvReportTotals(bills: List<CsvBill>, checkCancelled: () -> Unit = {}) {
+    private val annual = mutableMapOf<Pair<Int, TransactionType>, Long>()
+    private val weekly = mutableMapOf<Pair<LocalDate, TransactionType>, Long>()
+    private val monday = previousOrSame(DayOfWeek.MONDAY)
 
+    init {
+        for (bill in bills) {
+            checkCancelled()
+            val type = bill.category.type
+            val year = bill.date.year to type
+            val week = bill.date.with(monday) to type
+            annual[year] = add(annual[year] ?: 0, bill.amountInFen) { "${year.first} 年的${type.csvLabel}" }
+            weekly[week] = add(weekly[week] ?: 0, bill.amountInFen) { "${week.first} 所在周的${type.csvLabel}" }
+        }
+    }
+
+    fun addExisting(date: LocalDate, type: TransactionType, amount: Long) {
+        val year = date.year to type
+        val week = date.with(monday) to type
+        annual[year]?.let { annual[year] = add(it, amount) { "${year.first} 年的${type.csvLabel}" } }
+        weekly[week]?.let { weekly[week] = add(it, amount) { "${week.first} 所在周的${type.csvLabel}" } }
+    }
+
+    private inline fun add(current: Long, amount: Long, period: () -> String): Long = try {
+        Math.addExact(current, amount)
+    } catch (_: ArithmeticException) {
+        throw CsvImportException("${period()}合计超出账本可统计范围")
+    }
+}
+
+private val csvDate = Regex("[0-9]{4}-[0-9]{2}-[0-9]{2}")
 /** Parse the same five columns the exporter writes, including quoted newlines and quotes. */
-internal fun readTransactionCsv(input: InputStream, checkCancelled: () -> Unit = {}): ParsedBillCsv {
+internal fun readTransactionCsv(
+    input: InputStream,
+    allowLegacyBackup: Boolean = true,
+    checkCancelled: () -> Unit = {}
+): ParsedBillCsv {
     val digest = MessageDigest.getInstance("SHA-256")
     val bills = ArrayList<CsvBill>()
     var backup: CsvLedgerBackup? = null
+    var requiresLegacyRecovery = false
     try {
         InputStreamReader(DigestInputStream(input, digest), Charsets.UTF_8.newDecoder()).buffered().use { reader ->
             val rows = CsvRows(reader)
             val header = rows.next()
             if (header?.fields?.firstOrNull() == LEDGER_BACKUP_MARKER) {
                 if (header.fields != listOf(LEDGER_BACKUP_MARKER, LEDGER_BACKUP_VERSION)) header.invalid("不支持的账本备份版本")
-                rows.maxColumns = 7
-                backup = readLedgerBackup(rows, bills, checkCancelled)
+                rows.useBackupLimits(allowLegacyBackup)
+                backup = readLedgerBackup(rows, bills, allowLegacyBackup, checkCancelled)
+                requiresLegacyRecovery = rows.exceedsStandardLimits || bills.size > LedgerBackupLimits.BILLS
                 return@use
             }
             if (header?.fields != TRANSACTION_CSV_HEADER.split(',')) {
@@ -72,7 +113,7 @@ internal fun readTransactionCsv(input: InputStream, checkCancelled: () -> Unit =
                 checkCancelled()
                 val row = rows.next() ?: break
                 if (row.fields == listOf("")) continue
-                if (bills.size == MAX_BILLS) throw CsvImportException("一次最多导入 10 万笔账单")
+                if (bills.size == LedgerBackupLimits.BILLS) throw CsvImportException("一次最多导入 10 万笔账单")
                 bills += row.toBill()
             }
         }
@@ -81,10 +122,15 @@ internal fun readTransactionCsv(input: InputStream, checkCancelled: () -> Unit =
     }
     if (bills.isEmpty() && backup == null) throw CsvImportException("文件中没有可导入的账单")
     val hash = digest.digest().joinToString("") { (it.toInt() and 0xff).toString(16).padStart(2, '0') }
-    return ParsedBillCsv(hash, bills, backup)
+    return ParsedBillCsv(hash, bills, backup, requiresLegacyRecovery)
 }
 
-private fun readLedgerBackup(rows: CsvRows, bills: MutableList<CsvBill>, checkCancelled: () -> Unit): CsvLedgerBackup {
+private fun readLedgerBackup(
+    rows: CsvRows,
+    bills: MutableList<CsvBill>,
+    allowLegacyBackup: Boolean,
+    checkCancelled: () -> Unit
+): CsvLedgerBackup {
     val ledger = rows.next() ?: throw CsvImportException("账本备份缺少账本信息")
     ledger.requireFields(6)
     val info = CsvLedgerInfo(ledger.positiveId(1), ledger.nonBlank(2), ledger.fields[3], ledger.fields[4],
@@ -94,6 +140,7 @@ private fun readLedgerBackup(rows: CsvRows, bills: MutableList<CsvBill>, checkCa
     val assets = mutableListOf<CsvBackupAsset>()
     val history = mutableListOf<CsvBackupSnapshot>()
     val totals = mutableMapOf<AssetKind, Long>()
+    val billLimit = if (allowLegacyBackup) LedgerBackupLimits.LEGACY_BILLS else LedgerBackupLimits.BILLS
     while (true) {
         checkCancelled()
         val row = rows.next() ?: break
@@ -111,7 +158,10 @@ private fun readLedgerBackup(rows: CsvRows, bills: MutableList<CsvBill>, checkCa
             }
             "账单" -> {
                 row.requireFields(7)
-                if (bills.size == MAX_BILLS) row.invalid("一次最多导入 10 万笔账单")
+                if (bills.size == billLimit) {
+                    if (allowLegacyBackup) throw legacyBackupLimit("最多 125,000 笔账单")
+                    row.invalid("一次最多导入 10 万笔账单")
+                }
                 val category = categories[row.positiveId(2)] ?: row.invalid("找不到账单对应的类别")
                 val amount = row.money(3)
                 if (amount == 0L) row.invalid("账单金额必须大于 0")
@@ -132,6 +182,9 @@ private fun readLedgerBackup(rows: CsvRows, bills: MutableList<CsvBill>, checkCa
             }
             else -> row.invalid("无法识别记录类型「${fields[0].take(40)}」")
         }
+        if ((rows.exceedsStandardLimits || bills.size > LedgerBackupLimits.BILLS) &&
+            categories.size + assets.size + history.size > LedgerBackupLimits.LEGACY_OTHER_RECORDS
+        ) throw legacyBackupLimit("类别、资产账户与历史快照合计最多 10,000 条")
     }
     return CsvLedgerBackup(info, categories.values.toList(), assets, history)
 }
@@ -171,10 +224,20 @@ private data class CsvRow(val line: Int, val fields: List<String>) {
 }
 
 private class CsvRows(private val reader: Reader) {
-    var maxColumns = 5
+    private var maxColumns = 5
+    private var legacyBackupEnabled = false
     private var character = reader.read().let { if (it == '\uFEFF'.code) reader.read() else it }
     private var physicalLine = 1
     private var consumed = 0
+    private var longestField = 0
+
+    val exceedsStandardLimits: Boolean
+        get() = consumed > LedgerBackupLimits.CHARACTERS || longestField > LedgerBackupLimits.FIELD
+
+    fun useBackupLimits(allowLegacyBackup: Boolean) {
+        maxColumns = 7
+        legacyBackupEnabled = allowLegacyBackup
+    }
 
     fun next(): CsvRow? {
         if (character == -1) return null
@@ -201,6 +264,12 @@ private class CsvRows(private val reader: Reader) {
 
     private fun readField(startLine: Int): String = buildString {
         fun syntax(message: String): Nothing = throw CsvImportException("第 $startLine 行 CSV 格式错误 · $message")
+        val fieldLimit = if (legacyBackupEnabled) LedgerBackupLimits.LEGACY_FIELD else LedgerBackupLimits.FIELD
+        fun checkLength() {
+            if (length <= fieldLimit) return
+            if (legacyBackupEnabled) throw legacyBackupLimit("第 $startLine 行单个字段最多 131,072 个字符")
+            syntax("单个字段内容过长")
+        }
         if (character == '"'.code) {
             advance()
             while (true) {
@@ -221,7 +290,7 @@ private class CsvRows(private val reader: Reader) {
                     '\n'.code -> { append('\n'); advance(); physicalLine++ }
                     else -> { append(character.toChar()); advance() }
                 }
-                if (length > MAX_FIELD_LENGTH) syntax("单个字段内容过长")
+                checkLength()
             }
             if (!atDelimiter()) syntax("结束引号后应为逗号、换行或文件结尾")
         } else {
@@ -229,9 +298,10 @@ private class CsvRows(private val reader: Reader) {
                 if (character == '"'.code) syntax("字段内的双引号必须转义")
                 append(character.toChar())
                 advance()
-                if (length > MAX_FIELD_LENGTH) syntax("单个字段内容过长")
+                checkLength()
             }
         }
+        longestField = maxOf(longestField, length)
     }
 
     private fun atDelimiter(): Boolean = when (character) {
@@ -240,7 +310,12 @@ private class CsvRows(private val reader: Reader) {
     }
 
     private fun advance() {
-        if (++consumed > 8_000_000) throw CsvImportException("CSV 内容过大，请拆成多个文件导入")
+        val limit = if (legacyBackupEnabled) LedgerBackupLimits.LEGACY_CHARACTERS else LedgerBackupLimits.CHARACTERS
+        if (++consumed > limit) {
+            if (legacyBackupEnabled) throw legacyBackupLimit("CSV 最多 1,200 万个字符")
+            if (maxColumns == 7) throw CsvImportException("CSV 最多 800 万个字符")
+            throw CsvImportException("CSV 内容过大，请拆成多个文件导入")
+        }
         character = reader.read()
     }
 }

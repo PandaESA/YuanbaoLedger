@@ -1,6 +1,7 @@
 package com.yuanbao.ledger.ui
 
 import android.content.Context
+import android.database.sqlite.SQLiteFullException
 import android.net.Uri
 import android.os.Bundle
 import android.util.Log
@@ -49,7 +50,8 @@ internal data class CsvImportPreview(
     val sample: List<CsvBill>,
     val ledger: CsvLedgerInfo?,
     val assetCount: Int,
-    val snapshotCount: Int
+    val snapshotCount: Int,
+    val requiresLegacyRecovery: Boolean
 )
 
 internal data class CsvImportState(
@@ -138,13 +140,13 @@ internal class CsvImportViewModel @Inject constructor(
         start(CsvImportPhase.READING) {
             val coroutine = currentCoroutineContext()
             val input = context.contentResolver.openInputStream(uri) ?: throw CsvImportException("无法打开文件，请重新选择")
-            val parsed = readTransactionCsv(input, coroutine::ensureActive)
+            val parsed = readTransactionCsv(input, checkCancelled = coroutine::ensureActive)
             file = parsed
             val bills = parsed.bills
             val backup = parsed.backup
             val preview = CsvImportPreview(CsvBillTotals.from(bills), bills.minOfOrNull { it.date }, bills.maxOfOrNull { it.date },
                 bills.groupingBy { it.category }.eachCount(), bills.take(5), backup?.info, backup?.assets?.size ?: 0,
-                backup?.snapshots?.size ?: 0)
+                backup?.snapshots?.size ?: 0, parsed.requiresLegacyRecovery)
             mutableState.update { it.copy(preview = preview, target = it.target?.withBackup(backup?.info)) }
             loadChoices()
         }
@@ -237,6 +239,9 @@ internal class CsvImportViewModel @Inject constructor(
             try { action() }
             catch (cancelled: CancellationException) { throw cancelled }
             catch (error: CsvImportException) { mutableState.update { it.copy(error = error.message) } }
+            catch (_: SQLiteFullException) {
+                mutableState.update { it.copy(error = "存储空间不足，账本未写入本批数据。请释放空间后重试。") }
+            }
             catch (_: Exception) {
                 Log.e("CsvImport", "CSV import failed during $phase")
                 mutableState.update { it.copy(error = when (phase) {

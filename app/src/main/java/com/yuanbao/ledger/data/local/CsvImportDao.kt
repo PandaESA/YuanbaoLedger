@@ -25,6 +25,8 @@ internal data class CsvExistingBill(
     val note: String
 )
 
+internal data class CsvBackupBillSize(val billCount: Long, val noteBytes: Long, val largestNoteBytes: Long)
+
 @Dao
 internal interface CsvImportDao {
     @Query("SELECT * FROM ledgers WHERE id = :ledgerId")
@@ -32,6 +34,13 @@ internal interface CsvImportDao {
 
     @Query("SELECT * FROM transactions WHERE ledgerId = :ledgerId ORDER BY occurredAt DESC, createdAt DESC, id ASC")
     suspend fun backupBills(ledgerId: Long): List<TransactionEntity>
+
+    @Query("""SELECT COUNT(*) AS billCount, COALESCE(SUM(LENGTH(CAST(note AS BLOB))), 0) AS noteBytes,
+        COALESCE(MAX(LENGTH(CAST(note AS BLOB))), 0) AS largestNoteBytes FROM transactions WHERE ledgerId = :ledgerId""")
+    suspend fun backupBillSize(ledgerId: Long): CsvBackupBillSize
+
+    @Query("SELECT EXISTS(SELECT 1 FROM transactions WHERE ledgerId = :ledgerId)")
+    suspend fun hasBills(ledgerId: Long): Boolean
 
     @Query("""SELECT EXISTS(SELECT 1 FROM assets WHERE ledgerId = :ledgerId)
         OR EXISTS(SELECT 1 FROM asset_snapshots WHERE ledgerId = :ledgerId)""")
