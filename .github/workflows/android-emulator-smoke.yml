@@ -6,7 +6,7 @@ name: Android emulator smoke
 permissions: {}
 jobs:
   smoke:
-    if: github.event.created || github.event.before == '6af6f050f6f2da7c6ac03e94ddc46cbe9ca5019d'
+    if: github.event.created || github.event.before == '6af6f050f6f2da7c6ac03e94ddc46cbe9ca5019d' || github.event.before == '37c484fd6d42e4c7e4cc7d3f23cf0093a01cf73f'
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:
@@ -37,7 +37,7 @@ jobs:
           if [[ ! -w /dev/kvm || ! -r /dev/kvm ]]; then
             sudo setfacl -m "u:$(id -un):rw" /dev/kvm
           fi
-          image='system-images;android-28;default;x86_64'
+          image='system-images;android-35;default;x86_64'
           space "$ANDROID_HOME" 12000
           sdkmanager 'platforms;android-35' 'build-tools;34.0.0' platform-tools emulator "$image" </dev/null
           emulator -accel-check
@@ -66,7 +66,7 @@ jobs:
             done' _ "$pid"
           test "$(adb devices | awk 'NR>1 && NF {print $1, $2}')" = "$ANDROID_SERIAL device"
           device=(adb -s "$ANDROID_SERIAL")
-          test "$("${device[@]}" shell getprop ro.build.version.sdk | tr -d '\r')" = 28
+          test "$("${device[@]}" shell getprop ro.build.version.sdk | tr -d '\r')" = 35
           "${device[@]}" shell input keyevent KEYCODE_WAKEUP
           "${device[@]}" shell wm dismiss-keyguard
           "${device[@]}" install -t app/build/outputs/apk/debug/app-debug.apk
