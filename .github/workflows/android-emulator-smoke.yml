@@ -1,0 +1,93 @@
+name: Android emulator smoke
+'on':
+  push:
+    branches: [ci/android-emulator-smoke]
+    paths: [.github/workflows/android-emulator-smoke.yml]
+permissions: {}
+jobs:
+  smoke:
+    if: github.event.created || github.event.before == '6af6f050f6f2da7c6ac03e94ddc46cbe9ca5019d'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - name: Build and run one UI test
+        shell: bash
+        env:
+          BASE: 6af6f050f6f2da7c6ac03e94ddc46cbe9ca5019d
+          CLASS: com.yuanbao.ledger.LedgerNavigationUiTest
+          METHOD: budgetPageOpensAsFullScreenAndReturnsToDetail
+          ANDROID_SERIAL: emulator-5554
+        run: |
+          set -euo pipefail
+          export JAVA_HOME="${JAVA_HOME_17_X64:?}"
+          export PATH="$JAVA_HOME/bin:$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          java -version
+          git init -q
+          git fetch -q --depth=1 https://github.com/PandaESA/YuanbaoLedger.git "$BASE"
+          git checkout -q --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$BASE"
+
+          space() {
+            local mb
+            mb=$(df -Pm "$1" | awk 'END {print $4}')
+            echo "$1 has $mb MiB free (requires $2)"
+            (( mb >= $2 ))
+          }
+          test -c /dev/kvm
+          if [[ ! -w /dev/kvm || ! -r /dev/kvm ]]; then
+            sudo setfacl -m "u:$(id -un):rw" /dev/kvm
+          fi
+          image='system-images;android-28;default;x86_64'
+          space "$ANDROID_HOME" 12000
+          sdkmanager 'platforms;android-35' 'build-tools;34.0.0' platform-tools emulator "$image" </dev/null
+          emulator -accel-check
+          ./gradlew --no-daemon :app:assembleDebug :app:assembleDebugAndroidTest
+          export ANDROID_AVD_HOME="$RUNNER_TEMP/avds"
+          mkdir -p "$ANDROID_AVD_HOME"
+          space "$ANDROID_AVD_HOME" 7600
+          echo no | avdmanager create avd -n smoke -k "$image" --device pixel
+          log="$RUNNER_TEMP/emulator.log"
+          adb start-server
+          emulator -avd smoke -port 5554 -accel on -no-window -no-audio -no-snapshot \
+            -no-boot-anim -gpu swiftshader_indirect -cores 2 -memory 2048 >"$log" 2>&1 &
+          pid=$!
+          cleanup() {
+            if (( $? != 0 )); then
+              adb devices
+              grep -Ei '^(ERROR|FATAL|PANIC)|not enough space' "$log" | tail -10 || true
+            fi
+            kill "$pid" 2>/dev/null || true
+          }
+          trap cleanup EXIT
+          timeout 360 bash -ec '
+            until [[ $(adb -s "$ANDROID_SERIAL" shell getprop sys.boot_completed 2>/dev/null | tr -d "\r") == 1 ]]; do
+              kill -0 "$1" || exit 1
+              sleep 3
+            done' _ "$pid"
+          test "$(adb devices | awk 'NR>1 && NF {print $1, $2}')" = "$ANDROID_SERIAL device"
+          device=(adb -s "$ANDROID_SERIAL")
+          test "$("${device[@]}" shell getprop ro.build.version.sdk | tr -d '\r')" = 28
+          "${device[@]}" shell input keyevent KEYCODE_WAKEUP
+          "${device[@]}" shell wm dismiss-keyguard
+          "${device[@]}" install -t app/build/outputs/apk/debug/app-debug.apk
+          "${device[@]}" install -t app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+          timeout 180 "${device[@]}" shell am instrument -w -r -e class "$CLASS#$METHOD" \
+            com.yuanbao.ledger.test/androidx.test.runner.AndroidJUnitRunner | tr -d '\r' > "$RUNNER_TEMP/result"
+          awk -v c="$CLASS" -v m="$METHOD" '
+            /^INSTRUMENTATION_STATUS: class=/ {cls=substr($0,index($0,"=")+1)}
+            /^INSTRUMENTATION_STATUS: test=/ {method=substr($0,index($0,"=")+1)}
+            /^INSTRUMENTATION_STATUS: numtests=/ {one=($0=="INSTRUMENTATION_STATUS: numtests=1")}
+            /^INSTRUMENTATION_STATUS_CODE:/ {
+              print
+              if (cls!=c || method!=m || !one) bad=1
+              if ($0=="INSTRUMENTATION_STATUS_CODE: 1" && !started && !passed) started++
+              else if ($0=="INSTRUMENTATION_STATUS_CODE: 0" && started==1 && !passed) passed++
+              else bad=1
+              cls=method=""; one=0
+            }
+            /^OK \(1 test\)$/ {ok++}
+            /^INSTRUMENTATION_CODE:/ {print; finals++; if ($0!="INSTRUMENTATION_CODE: -1") bad=1}
+            /^(INSTRUMENTATION_(FAILED|ABORTED)|FAILURES!!!|INSTRUMENTATION_RESULT: (shortMsg|longMsg)=)/ {bad=1}
+            END {exit !(started==1 && passed==1 && ok==1 && finals==1 && !bad)}
+          ' "$RUNNER_TEMP/result"
+          echo "PASS $CLASS#$METHOD (1 test)"
